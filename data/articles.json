@@ -564,6 +564,53 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "46b6852fdf063f76df52",
+    "category": "technologique",
+    "title": "Aide à domicile : le secteur cherche une issue entre réforme inachevée et contrainte budgétaire - GBV Dillenburg",
+    "summary": "Aide à domicile : le secteur cherche une issue entre réforme inachevée et contrainte budgétaire GBV Dillenburg",
+    "publisher": "GBV Dillenburg",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ycEx4TUFUOHN5aUhLNmprTGdfVDd3SThYOE9lRjY4cXc2a05ZNzJqRjVUTURsZ3p3alZKaEhPSHliaWFKZW53QTRmQVlLdkhqYnU2Q3ZiNWdjYTU2RkwwdS14V1JfZ191dzJxaWQ3OUtYSDEwaHdUdg?oc=5",
+    "publisher_url": "https://www.economiematin.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-05T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:13:12Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:13:11Z"
+  },
+  {
     "id": "3b1764dce7eac50807e0",
     "category": "concurrentielle",
     "title": "Ogeu-les-Bains : l’ADMR de l’Ayguette face à une instabilité des effectifs et un bilan déficitaire - Sud Ouest",
@@ -2068,6 +2115,53 @@
     "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
+    "id": "51a854a8b48fd8c25395",
+    "category": "concurrentielle",
+    "title": "« C’est la solution à adopter si nous souhaitons évoluer » : à Plonévez-du-Faou, l’antenne locale de l’ADMR sur le point de fusionner - Le Télégramme",
+    "summary": "« C’est la solution à adopter si nous souhaitons évoluer » : à Plonévez-du-Faou, l’antenne locale de l’ADMR sur le point de fusionner Le Télégramme",
+    "publisher": "Le Télégramme",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPSTZpeHkySVAzWEJtOUdSYjY1LWlkd0ZZaVMyd3FwcDVyak8wMDRtRWV4VXg3TjB1RjNWQlJTY2JCcHlnTGtOTFFHaUJrakMxSlZ5eW51V1RIQWFvTC03anJyRjhFVWU1a1ZTalk5RG9kU3BWcXZ2aXRLY1FzUUs0emR4NFdrM0sydHZEdjR5WXB5bXZHNngwOHVlRFJJS2RnR0QwSlZNdWFFWUF6QURVT0FBNEdjWkRJZE1wSnQ3YUdkWDJHN2RwV0JrRnBMS051RnpUbF85LXV2QThBNjJxQ05McmRnMHhLMnQ1VW1pcnprenNYUEdybjgwVkU1ZnJudjk0eDFPYk1hMXJYYzBwOFNkVlFuRTdrNHdLZVNYaHFxZw?oc=5",
+    "publisher_url": "https://www.letelegramme.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-18T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:13:11Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:13:10Z"
+  },
+  {
     "id": "fc44c4203f1582bb5e11",
     "category": "concurrentielle",
     "title": "Association - L’A.D.M.R. maille le territoire depuis 80 ans - La Presse du Doubs",
@@ -2818,6 +2912,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "d41f796279861ca950a7",
+    "category": "concurrentielle",
+    "title": "Petits-fils à Agen : l’exigence du cœur et le dynamisme au service de nos aînés - ladepeche.fr",
+    "summary": "Petits-fils à Agen : l’exigence du cœur et le dynamisme au service de nos aînés ladepeche.fr",
+    "publisher": "ladepeche.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2pmLW40S0VMZzVNNHpWSXEtZ2V0NjRQdEVnaUowR1l2eE9Gb1BZVVN4OUlkY0NjNDBuOGxaY0dCMzN2RUxUSmxEYVhJZnNIU2R2MW13b3dQSFc4TFRZVmx5TElFZU9PMzJlcTU1bHE1aHRsSEFadFhhMU5lbVlmMmtQNTFmdVM5eFlLczdQNzQ1VE84UXNHZjJlaHdiLVNLM09GQVNERjBOaTFLQWlrVWh0WmxwZ28zc3paUnBFemFNbjdk?oc=5",
+    "publisher_url": "https://www.ladepeche.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-02T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:13:11Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:13:10Z"
   },
   {
     "id": "ed029f0e9a11cf147823",
@@ -5172,9 +5313,9 @@
   {
     "id": "d636d0116d5830dc76e5",
     "category": "economique",
-    "title": "Aide à domicile : pourquoi la promesse de l’État reste suspendue au recrutement des professionnels - parlons-politique.fr",
-    "summary": "Aide à domicile : pourquoi la promesse de l’État reste suspendue au recrutement des professionnels parlons-politique.fr",
-    "publisher": "parlons-politique.fr",
+    "title": "Aide à domicile : pourquoi la promesse de l’État reste suspendue au recrutement des professionnels - https://www.parlons-politique.fr/",
+    "summary": "Aide à domicile : pourquoi la promesse de l’État reste suspendue au recrutement des professionnels https://www.parlons-politique.fr/",
+    "publisher": "https://www.parlons-politique.fr/",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQME5xSWpzTkt6OGhzaS1zMFB5ZEExZWhLUzZjMWQ4QUJ4YVh1azJLbjlkblQ2NGw3amQ5WlM5ZHBzc3JobDgtZXFQc3ZUMzZtQlZmMmdHU0xZRGIxbTBrUENBRFNrMm8tRHM4SjhVbklueXhlVV82T2NlRnlxSHo2WmZ6azVlcUhXUWhtR2cyMU04MmtqT2h0aVlzcjBadXFaTzJJYzZYUnZOZFpIcVhMZ2E4OC1RWXNNXzVaNlVXUWQzYUV4T0NXckk3YkFxaWVPZXRMLWt4aXRXT1V4LXNEQ1FCbnkzNzQ?oc=5",
     "publisher_url": "https://www.parlons-politique.fr",
@@ -5184,7 +5325,7 @@
     "territory": null,
     "published_at": "2026-09-05T07:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-16T15:08:29Z",
+    "collected_at": "2026-12-16T15:13:10Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -5214,6 +5355,7 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
   },
   {
@@ -7001,6 +7143,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "ab6c6bec0e8193328e04",
+    "category": "technologique",
+    "title": "Aide à domicile : le refus d'agrément de l'avenant 72 suscite colère et inquiétudes - Capgeris",
+    "summary": "Aide à domicile : le refus d'agrément de l'avenant 72 suscite colère et inquiétudes Capgeris",
+    "publisher": "Capgeris",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONWpQaTg1UnNvREFfeWNCSE9qRG42SGZEeWl2ckNiR0dTa1lrUzh6QVBSUWJPTkJlZlR5TDZtT3JmaDkxdmM0SDcwcDV6ZHBYYlo2OWFNbWMwM2hySGFpajhibnQ0ajhTVTRwbWdJTGRiWkE2cDktdnltU2luVTR6el9qOUpydDMxYXhBMi1xZndkM3BBYnZiOUtkRXFKWWcwSVdoMmJDSUlRYUtGeFdDandNVWNrdDBScEkxZlF6R1JsbWE0blVQeEkwRWNuMGZvenBMSnNUQ1FhVzk2aHZjdW5KeGZyeG9G?oc=5",
+    "publisher_url": "https://www.capgeris.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-03-23T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:13:12Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:13:11Z"
   },
   {
     "id": "15b8b2dc93faec08f3c6",

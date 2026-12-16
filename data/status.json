@@ -1,15 +1,15 @@
 {
-  "last_success": "2026-12-16T15:10:58Z",
+  "last_success": "2026-12-16T15:13:11Z",
   "categories": {
     "economique": {
-      "last_success": "2026-12-16T15:08:28Z",
+      "last_success": "2026-12-16T15:13:10Z",
       "sources_consulted": [
         "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28SMIC%20OR%20inflation%20OR%20recrutement%20OR%20vieillissement%20OR%20financement%20OR%20%22pouvoir%20d%E2%80%99achat%22%20OR%20%22co%C3%BBts%20salariaux%22%20OR%20p%C3%A9nurie%29%20%28France%20OR%20Occitanie%20OR%20H%C3%A9rault%29&hl=fr&gl=FR&ceid=FR:fr"
       ],
       "errors": [],
       "feed_name": "Google Actualités RSS (indexation publique)",
       "items_received": 50,
-      "new_or_changed": 50,
+      "new_or_changed": 1,
       "limit": "Le flux agrégateur fournit des métadonnées ; aucune vérification intégrale ou source sociale."
     },
     "reglementaire": {
@@ -17,32 +17,35 @@
       "sources_consulted": [
         "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr"
       ],
-      "errors": [],
+      "errors": [
+        "Google Actualités RSS (indexation publique): HTTPError: HTTP Error 429: Too Many Requests"
+      ],
       "feed_name": "Google Actualités RSS (indexation publique)",
       "items_received": 50,
       "new_or_changed": 50,
-      "limit": "Le flux agrégateur fournit des métadonnées ; aucune vérification intégrale ou source sociale."
+      "limit": "Le flux agrégateur fournit des métadonnées ; aucune vérification intégrale ou source sociale.",
+      "attempted_at": "2026-12-16T15:13:09Z"
     },
     "concurrentielle": {
-      "last_success": "2026-12-16T15:10:22Z",
+      "last_success": "2026-12-16T15:13:10Z",
       "sources_consulted": [
         "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr"
       ],
       "errors": [],
       "feed_name": "Google Actualités RSS (indexation publique)",
       "items_received": 50,
-      "new_or_changed": 49,
+      "new_or_changed": 2,
       "limit": "Le flux agrégateur fournit des métadonnées ; aucune vérification intégrale ou source sociale."
     },
     "technologique": {
-      "last_success": "2026-12-16T15:10:58Z",
+      "last_success": "2026-12-16T15:13:11Z",
       "sources_consulted": [
         "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr"
       ],
       "errors": [],
       "feed_name": "Google Actualités RSS (indexation publique)",
       "items_received": 50,
-      "new_or_changed": 47,
+      "new_or_changed": 2,
       "limit": "Le flux agrégateur fournit des métadonnées ; aucune vérification intégrale ou source sociale."
     }
   },
