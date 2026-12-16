@@ -8,6 +8,7 @@ import html
 import json
 import re
 import sys
+import time
 import unicodedata
 import urllib.error
 import urllib.parse
@@ -96,10 +97,29 @@ def feed_url_for(category):
 def fetch(category):
     feed_url = feed_url_for(category)
     request = urllib.request.Request(feed_url, headers=HEADERS)
-    with urllib.request.urlopen(request, timeout=25) as response:
-        if response.status != 200:
-            raise RuntimeError(f"HTTP {response.status}")
-        raw = response.read(2_000_001)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=25) as response:
+                if response.status != 200:
+                    raise RuntimeError(f"HTTP {response.status}")
+                raw = response.read(2_000_001)
+            break
+        except urllib.error.HTTPError as exc:
+            if (exc.code != 429 and not 500 <= exc.code < 600) or attempt == 2:
+                raise
+            retry_after = exc.headers.get("Retry-After", "")
+            try:
+                delay = float(retry_after)
+            except ValueError:
+                try:
+                    retry_at = email.utils.parsedate_to_datetime(retry_after)
+                    if retry_at.tzinfo is None:
+                        retry_at = retry_at.replace(tzinfo=dt.timezone.utc)
+                    delay = (retry_at - dt.datetime.now(dt.timezone.utc)).total_seconds()
+                except (TypeError, ValueError, OverflowError):
+                    delay = 2 ** (attempt + 1)
+            exc.close()
+            time.sleep(min(max(delay, 1), 30))
     if len(raw) > 2_000_000:
         raise RuntimeError("Flux supérieur à la limite de 2 Mo")
     root = ET.fromstring(raw)

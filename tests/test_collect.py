@@ -1,4 +1,5 @@
 import contextlib
+import email.message
 import io
 import json
 import sys
@@ -6,7 +7,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
-from urllib.error import URLError
+from urllib.error import HTTPError, URLError
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import collect
@@ -99,6 +100,25 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(score["score"], 5)
         self.assertEqual(score["criteria"]["Auteur"]["score"], 1)
         self.assertIn("non vérifiée", score["criteria"]["Date"]["reason"])
+
+    def test_temporary_rate_limit_retries_using_retry_after(self):
+        headers = email.message.Message()
+        headers["Retry-After"] = "1"
+        error = HTTPError("https://news.google.com/rss", 429, "Too Many Requests", headers, io.BytesIO())
+        response = mock.MagicMock()
+        response.status = 200
+        response.read.return_value = b"<rss><channel/></rss>"
+        response.__enter__.return_value = response
+
+        with (
+            mock.patch.object(collect.urllib.request, "urlopen", side_effect=[error, response]) as urlopen,
+            mock.patch.object(collect.time, "sleep") as sleep,
+        ):
+            _, entries = collect.fetch("reglementaire")
+
+        self.assertEqual(entries, [])
+        self.assertEqual(urlopen.call_count, 2)
+        sleep.assert_called_once_with(1)
 
     def test_territory_is_not_assumed_from_search_query(self):
         self.assertIsNone(collect.territory_from("Une mesure pour les services à domicile"))
