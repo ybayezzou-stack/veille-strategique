@@ -1,0 +1,20 @@
+[
+  {"name":"Légifrance","url":"https://www.legifrance.gouv.fr/","kind":"Blanche — officielle","scope":"Droit et textes officiels","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"Journal officiel","url":"https://www.legifrance.gouv.fr/jorf/jo","kind":"Blanche — officielle","scope":"Publications officielles","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"URSSAF","url":"https://www.urssaf.fr/","kind":"Blanche — officielle","scope":"Cotisations et emploi","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"Service-Public.fr","url":"https://www.service-public.fr/","kind":"Blanche — officielle","scope":"Droits et démarches","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"Ministère du Travail","url":"https://travail-emploi.gouv.fr/","kind":"Blanche — officielle","scope":"Emploi, travail et formation","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"Ministère des Solidarités","url":"https://solidarites.gouv.fr/","kind":"Blanche — officielle","scope":"Autonomie et solidarités","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"CNSA","url":"https://www.cnsa.fr/","kind":"Blanche — officielle","scope":"Autonomie et financements","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"Haute Autorité de santé","url":"https://www.has-sante.fr/","kind":"Blanche — officielle","scope":"Qualité et recommandations","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"INSEE","url":"https://www.insee.fr/","kind":"Blanche — officielle","scope":"Statistiques et économie","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"DREES","url":"https://drees.solidarites-sante.gouv.fr/","kind":"Blanche — officielle","scope":"Statistiques sociales et santé","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"France Travail","url":"https://www.francetravail.fr/","kind":"Blanche — officielle","scope":"Emploi et recrutement","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"Département de l’Hérault","url":"https://herault.fr/","kind":"Blanche — officielle","scope":"Aides et politiques locales","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"FEDESAP","url":"https://www.fedesap.org/","kind":"Grise — fédération professionnelle","scope":"Services à la personne","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"FESP","url":"https://www.fesp.fr/","kind":"Grise — fédération professionnelle","scope":"Services à la personne","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"OPCO EP","url":"https://www.opcoep.fr/","kind":"Grise — opérateur de compétences","scope":"Formation professionnelle","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"INPI","url":"https://data.inpi.fr/","kind":"Blanche — officielle","scope":"Entreprises et propriété industrielle","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"BODACC","url":"https://www.bodacc.fr/","kind":"Blanche — officielle","scope":"Annonces légales et entreprises","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"Pappers","url":"https://www.pappers.fr/","kind":"Numérique — données d’entreprise","scope":"Informations publiques d’entreprises","status":"Référentiel — non déclaré consulté automatiquement"}
+]

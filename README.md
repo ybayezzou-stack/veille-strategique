@@ -1,2 +1,51 @@
-# veille-strategique
-Veille stratégique — site web en HTML
+# AZAÉ INTELLIGENCE
+
+**Anticiper, comprendre et mieux décider.** Site de veille publique destiné au suivi des services à la personne, avec un périmètre local Béziers–Clermont-l’Hérault, Hérault, Occitanie et France.
+
+## Site
+
+Le site est une application statique HTML/CSS/JavaScript sans dépendance de serveur. Les pages réglementaire, économique, concurrentielle, technologique, PESTEL, journal des sources, notes de veille, axes de surveillance, analyse personnelle et À propos sont regroupées dans `index.html`. Recherche, filtres, export CSV et impression (enregistrer en PDF depuis le navigateur) sont inclus. Les axes et notes personnelles restent dans le stockage local du navigateur ; ne saisissez pas de données confidentielles.
+
+### Activer GitHub Pages
+
+Dans le dépôt : **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/(root)` → Save**. Le site sera alors disponible sur `https://ybayezzou-stack.github.io/veille-strategique/` après le déploiement. Aucun contenu initial n’est simulé.
+
+## Collectes automatiques
+
+Les workflows séparés de `.github/workflows/` s’exécutent en UTC :
+
+| Veille | Fréquence | Horaire |
+|---|---|---|
+| Réglementaire | Quotidienne | 06:15 |
+| Économique | Lundi | 06:20 |
+| Concurrentielle | Lundi | 06:25 |
+| Technologique | Lundi | 06:30 |
+| Synthèse factuelle | Lundi | 07:00 |
+
+Chaque collecte interroge un flux de recherche **Google Actualités RSS** avec les thèmes configurés dans `scripts/collect.py`, conserve les métadonnées, déduplique les liens, met à jour les éléments modifiés et journalise les erreurs. Les workflows se lancent aussi manuellement depuis **Actions**. Les flux sont un agrégateur, pas une preuve de consultation de la publication intégrale ; vérifiez toujours le lien d’origine avant usage.
+
+La synthèse reprend les éléments collectés au cours des sept derniers jours, classe par veille, cite les liens des flux et indique explicitement les catégories sans nouveauté. Elle ne produit ni analyse stratégique ni préconisation. Les requêtes Google peuvent retourner zéro résultat ou échouer ; l’état réel figure dans `data/status.json`.
+
+## Fiabilité, sources et limites
+
+Le score sur 10 additionne cinq critères de 0 à 2 : auteur, date, sources d’origine, cohérence des métadonnées et intention/nature de l’émetteur. Chaque note est accompagnée d’une justification produite à partir des champs effectivement reçus. L’absence d’auteur, date ou éditeur n’est pas remplacée par une supposition. Les scores modestes et l’avertissement « métadonnées RSS uniquement » sont intentionnels : ils ne garantissent pas la véracité. Les conséquences pratiques et dates d’entrée en vigueur restent « non établies » tant que le flux ne fournit pas de preuve vérifiable.
+
+Le répertoire `data/sources.json` contient des liens de référence à consulter manuellement. Il ne prétend pas que ces organismes sont interrogés par les workflows. Actuellement, seule l’indexation publique de Google Actualités RSS est collectée. Les plateformes sociales, publications LinkedIn privées ou protégées, sites derrière authentification et API payantes ne sont pas collectés. Aucun contournement d’accès n’est tenté. Les flux consultés, dates et erreurs se trouvent dans `data/status.json`.
+
+Aucune clé API, aucun abonnement et aucun service IA ne sont requis. Le site charge Poppins et Inter depuis Google Fonts ; en l’absence de réseau, des polices de repli sont utilisées. L’export PDF utilise l’impression du navigateur.
+
+## Développement local
+
+Servir le dépôt par un serveur HTTP statique (les navigateurs bloquent souvent `fetch()` des fichiers JSON sur `file://`) :
+
+```sh
+python -m http.server 8000
+```
+
+Puis ouvrir `http://localhost:8000`. Les collectes peuvent être testées avec `python scripts/collect.py --category reglementaire` et la synthèse avec `python scripts/summarize.py`. La collecte nécessite un accès réseau sortant à Google Actualités RSS.
+
+## Confidentialité et droits
+
+Le dépôt et les données générées sont publics. N’y placez aucune donnée personnelle, confidentielle, opérationnelle ou appartenant à Azaé. Les articles et marques cités restent la propriété de leurs éditeurs. Les notes des axes/analyse sont conservées seulement dans le navigateur de l’utilisateur.
+
+© 2026 – Azaé Intelligence | Conçu et créé par Yousra Bayezzou

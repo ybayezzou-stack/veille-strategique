@@ -3,45 +3,75 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Espace de veille stratégique">
-  <title>Veille stratégique</title>
-  <style>
-    :root {
-      color-scheme: light;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: #172033;
-      background: #f4f7fb;
-    }
-    body {
-      min-height: 100vh;
-      margin: 0;
-      display: grid;
-      place-items: center;
-    }
-    main {
-      width: min(42rem, calc(100% - 3rem));
-      padding: 3rem;
-      border: 1px solid #e1e8f0;
-      border-radius: 1rem;
-      background: #fff;
-      box-shadow: 0 1rem 3rem rgb(23 32 51 / 8%);
-    }
-    .label {
-      color: #2563eb;
-      font-size: .8rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-    }
-    h1 { margin: .75rem 0; font-size: clamp(2rem, 6vw, 3.25rem); }
-    p { color: #526078; line-height: 1.7; }
-  </style>
+  <meta name="description" content="AZAÉ INTELLIGENCE — veille stratégique automatisée, neutre et sourcée pour les services à la personne.">
+  <meta name="theme-color" content="#f5b4a6">
+  <title>AZAÉ INTELLIGENCE — Anticiper, comprendre et mieux décider</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <span class="label">Espace d’analyse</span>
-    <h1>Veille stratégique</h1>
-    <p>Un espace pour suivre les tendances, repérer les signaux clés et partager des analyses utiles à la décision.</p>
-  </main>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#accueil" aria-label="AZAÉ Intelligence, accueil">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span><strong>AZAÉ</strong><small>INTELLIGENCE</small></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Rétracter le menu" aria-expanded="true">☰</button>
+      <nav class="navigation" aria-label="Navigation principale">
+        <span class="nav-heading">VEILLE</span>
+        <a class="nav-link active" href="#accueil" data-page="accueil"><span>⌂</span>Accueil</a>
+        <a class="nav-link" href="#reglementaire" data-page="reglementaire"><span>§</span>Réglementaire</a>
+        <a class="nav-link" href="#economique" data-page="economique"><span>↗</span>Économique</a>
+        <a class="nav-link" href="#concurrentielle" data-page="concurrentielle"><span>◎</span>Concurrentielle</a>
+        <a class="nav-link" href="#technologique" data-page="technologique"><span>⌘</span>Technologique</a>
+        <span class="nav-heading">ANALYSER</span>
+        <a class="nav-link" href="#pestel" data-page="pestel"><span>◫</span>PESTEL</a>
+        <a class="nav-link" href="#sources" data-page="sources"><span>▤</span>Journal des sources</a>
+        <a class="nav-link" href="#notes" data-page="notes"><span>≡</span>Notes de veille</a>
+        <a class="nav-link" href="#axes" data-page="axes"><span>⌖</span>Axes de surveillance</a>
+        <a class="nav-link" href="#analyse" data-page="analyse"><span>✎</span>Analyse personnelle</a>
+        <span class="nav-heading">PLATEFORME</span>
+        <a class="nav-link" href="#apropos" data-page="apropos"><span>ⓘ</span>À propos</a>
+      </nav>
+      <div class="sidebar-foot">Sources publiques · aucune donnée interne</div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <div><p class="eyebrow">ANTICIPER, COMPRENDRE ET MIEUX DÉCIDER</p><h1 id="page-title">Vue d’ensemble</h1></div>
+        <div class="topbar-status"><span class="live-dot"></span><span id="updated-at">Chargement du journal…</span></div>
+      </header>
+      <section class="filters" aria-label="Filtres de recherche">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Rechercher une actualité, un organisme…" aria-label="Rechercher"></label>
+        <label><span class="sr-only">Territoire</span><select id="territory"><option value="">Tous les territoires</option><option>France</option><option>Occitanie</option><option>Hérault</option><option>Béziers</option><option>Clermont-l’Hérault</option></select></label>
+        <label><span class="sr-only">Date depuis</span><input id="from-date" type="date" aria-label="Date de début"></label>
+        <label><span class="sr-only">Date jusqu’au</span><input id="to-date" type="date" aria-label="Date de fin"></label>
+        <label><span class="sr-only">Fiabilité minimale</span><select id="min-score"><option value="0">Tous les scores</option><option value="4">4/10 et plus</option><option value="6">6/10 et plus</option><option value="8">8/10 et plus</option></select></label>
+        <button id="clear-filters" class="button button-quiet" type="button">Effacer</button>
+      </section>
+      <div id="notice" class="notice" role="status" hidden></div>
+      <section class="page-panel active" id="page-accueil" data-title="Vue d’ensemble">
+        <div class="welcome-card"><div><span class="pill pill-red">VEILLE STRATÉGIQUE · SERVICES À LA PERSONNE</span><h2>Les signaux utiles, sans bruit.</h2><p>Une veille publique et traçable pour suivre les évolutions qui concernent les services à la personne, en France et en Occitanie.</p></div><div class="welcome-ornament" aria-hidden="true">A</div></div>
+        <div class="stats-grid" id="stats"></div>
+        <div class="section-heading"><div><p class="eyebrow">FLUX DE VEILLE</p><h2>Dernières informations</h2></div><div class="export-actions"><button class="button button-outline" data-export="csv" type="button">Exporter CSV</button><button class="button button-primary" data-export="pdf" type="button">Imprimer / PDF</button></div></div>
+        <div id="latest-list" class="article-grid"></div>
+        <div class="section-heading"><div><p class="eyebrow">CYCLE DE VEILLE</p><h2>De la collecte à la décision</h2></div></div>
+        <div class="cycle-grid"><div class="cycle-card"><b>01</b><h3>Cadrer</h3><p>Définir les décisions, questions, périmètres et sources à surveiller.</p></div><div class="cycle-card"><b>02</b><h3>Collecter</h3><p>Interroger les flux RSS programmés et consigner les sources effectivement consultées.</p></div><div class="cycle-card"><b>03</b><h3>Qualifier</h3><p>Dédupliquer, classer et documenter les limites et critères de fiabilité.</p></div><div class="cycle-card"><b>04</b><h3>Diffuser</h3><p>Partager des références vérifiables ; réserver l’interprétation à l’équipe.</p></div></div>
+      </section>
+      <section class="page-panel" id="page-reglementaire" data-title="Veille réglementaire"><div class="page-intro"><p class="eyebrow">SUIVI QUOTIDIEN</p><h2>Veille réglementaire</h2><p>APA, PCH, crédit d’impôt, IDCC 3127, droit du travail, formation, SAD et HAS. Les dates d’entrée en vigueur ne sont affichées que lorsqu’elles sont présentes dans les informations collectées.</p></div><div class="article-grid category-list" data-category="reglementaire"></div></section>
+      <section class="page-panel" id="page-economique" data-title="Veille économique"><div class="page-intro"><p class="eyebrow">SUIVI HEBDOMADAIRE</p><h2>Veille économique</h2><p>Marché, inflation, SMIC, pouvoir d’achat, vieillissement, recrutement, coûts et financements publics.</p></div><div class="article-grid category-list" data-category="economique"></div></section>
+      <section class="page-panel" id="page-concurrentielle" data-title="Veille concurrentielle"><div class="page-intro"><p class="eyebrow">SUIVI HEBDOMADAIRE</p><h2>Veille concurrentielle</h2><p>Signaux publics concernant O2, Shiva, ADMR, Vitalliance, Petits-fils, APEF et Senior Compagnie. Une communication commerciale ou un témoignage reste un signal à vérifier.</p></div><div class="article-grid category-list" data-category="concurrentielle"></div></section>
+      <section class="page-panel" id="page-technologique" data-title="Veille technologique"><div class="page-intro"><p class="eyebrow">SUIVI HEBDOMADAIRE</p><h2>Veille technologique</h2><p>Logiciels métiers, télégestion, téléassistance, IA, domotique, processus administratifs et autonomie.</p></div><div class="article-grid category-list" data-category="technologique"></div></section>
+      <section class="page-panel" id="page-pestel" data-title="Cartographie PESTEL"><div class="page-intro"><p class="eyebrow">REPÈRES DE CLASSEMENT</p><h2>Cartographie PESTEL</h2><p>Classement indicatif des informations collectées. Une même actualité peut concerner plusieurs dimensions ; ce classement n’est pas une analyse ni une préconisation.</p></div><div id="pestel-grid" class="pestel-grid"></div></section>
+      <section class="page-panel" id="page-sources" data-title="Journal des sources"><div class="page-intro"><p class="eyebrow">TRAÇABILITÉ ET MÉTHODE</p><h2>Journal des sources</h2><p>Les scores reposent uniquement sur les métadonnées accessibles dans le flux. Ils ne garantissent pas la véracité. Les sources de référence ci-dessous sont un répertoire, pas une déclaration de consultation.</p></div><div class="score-method"><h3>Barème sur 10 · 5 critères de 0 à 2</h3><p><b>Auteur</b> : identité, rôle ou organisme fourni par le flux. <b>Date</b> : date de publication reconnue. <b>Sources d’origine</b> : éditeur et lien de publication identifiables. <b>Cohérence</b> : titre et résumé présents dans le flux, sans vérification indépendante. <b>Intention</b> : nature de l’éditeur connue ; un score élevé n’exclut aucun biais.</p><p>0 = absent ou non vérifiable ; 1 = partiel/incertain ; 2 = vérifié et satisfaisant. Un flux RSS seul ne permet pas de confirmer le contenu intégral, l’auteur individuel ou les conséquences pratiques.</p></div><div id="source-journal" class="article-grid"></div><h3 class="subheading">Répertoire de sources à surveiller</h3><p class="muted">Ces liens ne sont pas marqués comme consultés par le collecteur RSS.</p><div id="source-directory" class="source-directory"></div></section>
+      <section class="page-panel" id="page-notes" data-title="Notes de veille"><div class="page-intro"><p class="eyebrow">SYNTHÈSE AUTOMATIQUE · CHAQUE LUNDI</p><h2>Notes de veille</h2><p>Récapitulatif factuel de la semaine et liens de référence. Aucun commentaire stratégique n’est généré.</p></div><article id="weekly-note" class="weekly-note"></article><h3 class="subheading">À surveiller</h3><div id="watch-list" class="empty-state"></div></section>
+      <section class="page-panel" id="page-axes" data-title="Axes de surveillance"><div class="page-intro"><p class="eyebrow">CADRAGE DU CYCLE DE VEILLE</p><h2>Axes de surveillance</h2><p>Définissez ici vos décisions et questions de veille. Les notes sont stockées uniquement dans ce navigateur (localStorage), pas dans le dépôt public.</p></div><form id="axis-form" class="local-form"><label>Décision ou objectif<input name="decision" required maxlength="180" placeholder="Ex. anticiper une évolution du cadre d’intervention"></label><label>Information recherchée<input name="query" required maxlength="240" placeholder="Ex. dates d’entrée en vigueur et publics concernés"></label><label>Sources à suivre<input name="sources" maxlength="240" placeholder="Ex. Légifrance, CNSA, Département de l’Hérault"></label><label>Fréquence<select name="frequency"><option>Quotidienne</option><option>Hebdomadaire</option><option>Mensuelle</option></select></label><button class="button button-primary" type="submit">Ajouter un axe</button></form><div id="axis-list" class="local-list"></div></section>
+      <section class="page-panel" id="page-analyse" data-title="Analyse personnelle"><div class="page-intro"><p class="eyebrow">ESPACE PERSONNEL · LOCAL</p><h2>Analyse personnelle</h2><p>Zone réservée à l’analyse humaine et aux préconisations. Le texte reste dans ce navigateur et n’est pas transmis au site ni publié dans GitHub.</p></div><label class="analysis-label">Vos notes<textarea id="personal-analysis" rows="12" maxlength="12000" placeholder="Interprétez les informations vérifiées, explicitez vos hypothèses et distinguez-les des faits…"></textarea></label><p class="muted" id="analysis-saved">Enregistrement local automatique.</p></section>
+      <section class="page-panel" id="page-apropos" data-title="À propos"><div class="page-intro"><p class="eyebrow">À PROPOS</p><h2>AZAÉ INTELLIGENCE</h2><p>Anticiper, comprendre et mieux décider.</p></div><div class="about-card"><h3>Une veille documentée, une décision humaine</h3><p>Cette plateforme de veille stratégique a été conçue et créée par Yousra Bayezzou, Alternante chez Azaé, dans le cadre de son Master Management des Organisations.</p><p>Le périmètre couvre les services à la personne, l’entretien du domicile, le maintien à domicile et l’accompagnement des personnes âgées ou en situation de handicap. Le territoire de référence est Béziers–Clermont-l’Hérault, puis l’Hérault, l’Occitanie et la France.</p><p>Les collectes interrogent Google Actualités RSS (indexation publique). Les éditeurs et dates proviennent des métadonnées disponibles ; aucune connexion, restriction d’accès ou contenu privé n’est contourné. LinkedIn et autres réseaux sociaux ne sont pas aspirés. Aucun contenu inaccessible n’est présenté comme consulté.</p><p>Le site est statique et public. N’y ajoutez aucune donnée personnelle, confidentielle ou interne à l’entreprise. Les contenus et marques des tiers restent la propriété de leurs ayants droit.</p><h3>Fonctionnalités et limites</h3><p>La collecte RSS ne nécessite pas de clé d’API. Il n’y a pas de résumé généré par IA ni de vérification automatique des articles ; l’IA, les API sous abonnement et les réseaux sociaux ne sont pas activés. L’export PDF utilise la fonction d’impression du navigateur. Les axes et analyses sont enregistrés localement sur l’appareil.</p></div></section>
+      <footer class="site-footer">© 2026 – Azaé Intelligence | Conçu et créé par Yousra Bayezzou <span>Veille publique · score indicatif · décision humaine</span></footer>
+    </main>
+  </div>
+  <script src="app.js" defer></script>
 </body>
 </html>
