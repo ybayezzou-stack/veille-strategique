@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: veille-economique
+  group: veille-data
   cancel-in-progress: false
 jobs:
   collect:
@@ -16,12 +16,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-      - name: Collecter les métadonnées RSS économiques
+      - id: collect
+        name: Collecter les métadonnées RSS économiques
+        continue-on-error: true
         run: python scripts/collect.py --category economique
       - name: Enregistrer les résultats s’ils ont changé
+        if: always() && steps.collect.outcome != ''
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/articles.json data/status.json
           git diff --cached --quiet || git commit -m 'Actualiser la veille économique'
           git push
+      - name: Signaler l’échec de collecte
+        if: steps.collect.outcome == 'failure'
+        run: exit 1

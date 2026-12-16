@@ -8,7 +8,7 @@ Le site est une application statique HTML/CSS/JavaScript sans dépendance de ser
 
 ### Activer GitHub Pages
 
-Dans le dépôt : **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/(root)` → Save**. Le site sera alors disponible sur `https://ybayezzou-stack.github.io/veille-strategique/` après le déploiement. Aucun contenu initial n’est simulé.
+Dans **Settings → Pages**, choisissez **GitHub Actions** comme source. Le workflow `Deploy GitHub Pages` publie le site lors d’un push sur `main`, chaque jour à 07:45 UTC (pour republier les données écrites par les Actions), ou lorsqu’il est lancé manuellement. L’adresse prévue est `https://ybayezzou-stack.github.io/veille-strategique/`. Aucun contenu initial n’est simulé.
 
 ## Collectes automatiques
 
@@ -32,7 +32,7 @@ Le score sur 10 additionne cinq critères de 0 à 2 : auteur, date, sources d’
 
 Le répertoire `data/sources.json` contient des liens de référence à consulter manuellement. Il ne prétend pas que ces organismes sont interrogés par les workflows. Actuellement, seule l’indexation publique de Google Actualités RSS est collectée. Les plateformes sociales, publications LinkedIn privées ou protégées, sites derrière authentification et API payantes ne sont pas collectés. Aucun contournement d’accès n’est tenté. Les flux consultés, dates et erreurs se trouvent dans `data/status.json`.
 
-Aucune clé API, aucun abonnement et aucun service IA ne sont requis. Le site charge Poppins et Inter depuis Google Fonts ; en l’absence de réseau, des polices de repli sont utilisées. L’export PDF utilise l’impression du navigateur.
+Aucune clé API, aucun abonnement et aucun service IA ne sont requis. Poppins et Inter sont utilisées si elles sont déjà installées ; aucun service de polices tiers n’est appelé. L’export PDF utilise l’impression du navigateur. Les workflows de collecte nécessitent l’autorisation d’écriture des Actions pour mettre à jour le journal : **Settings → Actions → General → Workflow permissions → Read and write permissions**.
 
 ## Développement local
 

@@ -1,0 +1,109 @@
+import contextlib
+import io
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+from urllib.error import URLError
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import collect
+
+
+class CollectionTests(unittest.TestCase):
+    def setUp(self):
+        self.temp_dir = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp_dir.cleanup)
+        self.data_dir = Path(self.temp_dir.name)
+        self.articles_path = self.data_dir / "articles.json"
+        self.status_path = self.data_dir / "status.json"
+        self.articles_path.write_text("[]", encoding="utf-8")
+        self.status_path.write_text('{"last_success":null,"categories":{}}', encoding="utf-8")
+        self.item = {
+            "id": "article-1",
+            "category": "reglementaire",
+            "title": "Nouvelle règle nationale",
+            "summary": "Résumé transmis par le flux RSS.",
+            "publisher": "Éditeur",
+            "publisher_url": "https://example.fr/",
+            "url": "https://news.google.com/article",
+            "published_at": "2026-12-16T12:00:00Z",
+            "collected_at": "2026-12-16T13:00:00Z",
+            "reliability": {"score": 5, "criteria": {}},
+        }
+
+    def run_collection(self, result):
+        with (
+            mock.patch.object(collect, "DATA", self.data_dir),
+            mock.patch.object(collect, "fetch", return_value=result),
+            mock.patch.object(sys, "argv", ["collect.py", "--category", "reglementaire"]),
+            contextlib.redirect_stdout(io.StringIO()),
+        ):
+            collect.main()
+
+    def test_existing_unchanged_items_keep_their_collection_date(self):
+        url = "https://news.google.com/rss"
+        self.run_collection((url, [dict(self.item)]))
+        first = json.loads(self.articles_path.read_text(encoding="utf-8"))[0]["collected_at"]
+
+        updated_feed_item = dict(self.item, collected_at="2026-12-17T13:00:00Z")
+        self.run_collection((url, [updated_feed_item]))
+
+        stored = json.loads(self.articles_path.read_text(encoding="utf-8"))[0]
+        status = json.loads(self.status_path.read_text(encoding="utf-8"))
+        self.assertEqual(stored["collected_at"], first)
+        self.assertNotIn("changed", stored)
+        self.assertEqual(status["categories"]["reglementaire"]["new_or_changed"], 0)
+
+    def test_modified_feed_item_is_updated_and_counted_once(self):
+        url = "https://news.google.com/rss"
+        self.run_collection((url, [dict(self.item)]))
+        revised = dict(self.item, title="Titre mis à jour", summary="Résumé révisé.")
+
+        self.run_collection((url, [revised]))
+
+        stored = json.loads(self.articles_path.read_text(encoding="utf-8"))
+        status = json.loads(self.status_path.read_text(encoding="utf-8"))
+        self.assertEqual(len(stored), 1)
+        self.assertEqual(stored[0]["title"], "Titre mis à jour")
+        self.assertTrue(stored[0]["changed"])
+        self.assertEqual(status["categories"]["reglementaire"]["new_or_changed"], 1)
+
+    def test_collection_failure_is_recorded_without_success_timestamp(self):
+        with (
+            mock.patch.object(collect, "DATA", self.data_dir),
+            mock.patch.object(collect, "fetch", side_effect=URLError("blocked")),
+            mock.patch.object(sys, "argv", ["collect.py", "--category", "reglementaire"]),
+            contextlib.redirect_stderr(io.StringIO()),
+        ):
+            with self.assertRaises(URLError):
+                collect.main()
+
+        status = json.loads(self.status_path.read_text(encoding="utf-8"))
+        category = status["categories"]["reglementaire"]
+        self.assertIsNone(status["last_success"])
+        self.assertIsNone(category["last_success"])
+        self.assertTrue(category["errors"])
+
+    def test_score_uses_only_observed_feed_metadata(self):
+        score = collect.score_item(
+            "https://example.fr/",
+            "Éditeur",
+            None,
+            "2026-12-16T12:00:00Z",
+            "Titre",
+            "Résumé",
+        )
+        self.assertEqual(score["score"], 5)
+        self.assertEqual(score["criteria"]["Auteur"]["score"], 1)
+        self.assertIn("non vérifiée", score["criteria"]["Date"]["reason"])
+
+    def test_territory_is_not_assumed_from_search_query(self):
+        self.assertIsNone(collect.territory_from("Une mesure pour les services à domicile"))
+        self.assertEqual(collect.territory_from("Une agence de Béziers"), "Béziers")
+
+
+if __name__ == "__main__":
+    unittest.main()

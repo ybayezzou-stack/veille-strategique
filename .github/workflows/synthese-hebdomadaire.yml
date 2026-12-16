@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: synthese-hebdomadaire
+  group: veille-data
   cancel-in-progress: false
 jobs:
   summarize:

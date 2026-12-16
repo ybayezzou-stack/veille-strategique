@@ -16,5 +16,13 @@
   {"name":"OPCO EP","url":"https://www.opcoep.fr/","kind":"Grise — opérateur de compétences","scope":"Formation professionnelle","status":"Référentiel — non déclaré consulté automatiquement"},
   {"name":"INPI","url":"https://data.inpi.fr/","kind":"Blanche — officielle","scope":"Entreprises et propriété industrielle","status":"Référentiel — non déclaré consulté automatiquement"},
   {"name":"BODACC","url":"https://www.bodacc.fr/","kind":"Blanche — officielle","scope":"Annonces légales et entreprises","status":"Référentiel — non déclaré consulté automatiquement"},
-  {"name":"Pappers","url":"https://www.pappers.fr/","kind":"Numérique — données d’entreprise","scope":"Informations publiques d’entreprises","status":"Référentiel — non déclaré consulté automatiquement"}
+  {"name":"Pappers","url":"https://www.pappers.fr/","kind":"Numérique — données d’entreprise","scope":"Informations publiques d’entreprises","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"O2","url":"https://www.o2.fr/","kind":"Grise — communication de l’entreprise","scope":"Veille concurrentielle","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"Shiva","url":"https://www.shiva.fr/","kind":"Grise — communication de l’entreprise","scope":"Veille concurrentielle","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"ADMR","url":"https://www.admr.org/","kind":"Grise — communication de l’organisation","scope":"Veille concurrentielle","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"Vitalliance","url":"https://www.vitalliance.fr/","kind":"Grise — communication de l’entreprise","scope":"Veille concurrentielle","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"Petits-fils","url":"https://www.petits-fils.com/","kind":"Grise — communication de l’entreprise","scope":"Veille concurrentielle","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"APEF","url":"https://www.apef.fr/","kind":"Grise — communication de l’entreprise","scope":"Veille concurrentielle","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"Senior Compagnie","url":"https://www.senior-compagnie.fr/","kind":"Grise — communication de l’entreprise","scope":"Veille concurrentielle","status":"Référentiel — non déclaré consulté automatiquement"},
+  {"name":"LinkedIn — publications publiques","url":"https://www.linkedin.com/","kind":"Humaine — communication ou témoignage à vérifier","scope":"Signaux sociaux","status":"Consultation manuelle uniquement — non collecté automatiquement"}
 ]
