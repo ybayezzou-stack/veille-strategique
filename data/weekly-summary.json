@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:13:12Z",
+  "generated_at": "2026-12-16T15:15:41Z",
   "period_start": "2026-12-09",
   "period_end": "2026-12-16",
   "categories": {
@@ -663,6 +663,53 @@
         "first_collected_at": "2026-12-16T15:09:05Z"
       },
       {
+        "id": "86eddd2b707fcf4ba890",
+        "category": "reglementaire",
+        "title": "Salon des services à la personne 2026 : un nouveau congrès et un Grand Oral avant la présidentielle - Aladom",
+        "summary": "Salon des services à la personne 2026 : un nouveau congrès et un Grand Oral avant la présidentielle Aladom",
+        "publisher": "Aladom",
+        "author": null,
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXMzNkdsQ0dZV194b2VucmxTMlNWdlNPVVJiaWc0ZjU1Sk51cGo2Mk1BT3FSYlBOU2FjeWpBQktfcThwbXBIb1NSRF8xSkFnRGp5eVJUaWNTaFNZenNOdnk5Z0VTS1dDSDVaNW9vYkd6ZTFMOFNsSXlEU3Rfd21oOE96VVNTandlYjhKUFJueGhlN0tSSzFIYWdNMGNBQnBkMVVVRFlQWXIwRS1fZk9PanZ2ZEQxVGNmek5BSlgyaWxHVjF2bDFtQktlOEs0REVWUzg1bVMyUHBkb05MaUwtci1hWVdNeEhX?oc=5",
+        "publisher_url": "https://www.aladom.fr",
+        "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+        "feed_name": "Google Actualités RSS (indexation publique)",
+        "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+        "territory": null,
+        "published_at": "2026-11-26T08:00:00Z",
+        "effective_date": null,
+        "collected_at": "2026-12-16T15:09:05Z",
+        "audiences": null,
+        "practical_consequences": null,
+        "reliability": {
+          "score": 5,
+          "criteria": {
+            "Auteur": {
+              "score": 1,
+              "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+            },
+            "Date": {
+              "score": 1,
+              "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+            },
+            "Sources d’origine": {
+              "score": 1,
+              "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+            },
+            "Cohérence": {
+              "score": 1,
+              "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+            },
+            "Intention": {
+              "score": 1,
+              "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+            }
+          },
+          "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+        },
+        "source_metadata_only": true,
+        "first_collected_at": "2026-12-16T15:09:05Z"
+      },
+      {
         "id": "dce1249751a6d8ebe950",
         "category": "reglementaire",
         "title": "Cyberattaque chez Opco EP, un acteur majeur de la formation professionnelle en France - FrenchBreaches",
@@ -1227,6 +1274,53 @@
         "first_collected_at": "2026-12-16T15:09:05Z"
       },
       {
+        "id": "9a5fae347b959dc596ab",
+        "category": "reglementaire",
+        "title": "Le Crédit d'impôt pourrait augmenter pour les familles monoparentales - Aladom",
+        "summary": "Le Crédit d'impôt pourrait augmenter pour les familles monoparentales Aladom",
+        "publisher": "Aladom",
+        "author": null,
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM0d1RFVNeWFyU05jeTBGRkphWER6ekNmOUlMZkFIR3lWcDVVTmJ5a2ZGT1VCOVVxYzI5WkNXQzEwS20teVAzM3N0WDFJWi1RZFhGZ0gyZ0hJSExPT2dhZUttOEp1YlItamhTRmRMQkt6RjVYZGwyU2Z3SlRBMXZRTkl4bG1vY0tZQlNhVDF6TTNKYzlaUXg3NXloaE02Vm9TRXY2STI1ZFVVV0g0RzhfREt0QmNfTDQ0M0stVjBtZDFEZjFCQ1ZwUmFlVDU?oc=5",
+        "publisher_url": "https://www.aladom.fr",
+        "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+        "feed_name": "Google Actualités RSS (indexation publique)",
+        "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+        "territory": null,
+        "published_at": "2026-10-27T07:00:00Z",
+        "effective_date": null,
+        "collected_at": "2026-12-16T15:14:56Z",
+        "audiences": null,
+        "practical_consequences": null,
+        "reliability": {
+          "score": 5,
+          "criteria": {
+            "Auteur": {
+              "score": 1,
+              "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+            },
+            "Date": {
+              "score": 1,
+              "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+            },
+            "Sources d’origine": {
+              "score": 1,
+              "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+            },
+            "Cohérence": {
+              "score": 1,
+              "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+            },
+            "Intention": {
+              "score": 1,
+              "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+            }
+          },
+          "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+        },
+        "source_metadata_only": true,
+        "first_collected_at": "2026-12-16T15:14:56Z"
+      },
+      {
         "id": "64f5917b79ad631d19bc",
         "category": "reglementaire",
         "title": "Le crédit d'impôt SAP est préservé à l'Assemblée. Le budget 2027 poursuit son long chemin. - Aladom",
@@ -1752,6 +1846,53 @@
         "author": null,
         "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOa3VaYjhOUlNBX0E1azJBNEZPLUwyZU5ZWE1rWmdlQWFtY1FoTTZqd2ctdEtocTNZNkdnTXdaUjIxYy03Rmx3VDRsRi15SFZqYlVIajFxQ3lPVk5YNVJmLVZNcGI0UXIzaklJM21xdzdNaTFGYzlKZTAtM2xnVG8wMGdKNGE3ZHdMWE9JbTA3RFg4SjBPMU9qeHhrTlQ4OEdIWTlDOC1uTEdqUDRFTU5rWVJKUGs0ZlVWODAweldVWmthSTItNUFhRnlRTjhOSkMzWHdMWWgzbk5UT3drMjE2OV85YkdHYTkyU1daWnl6N2VOb2JQdkdXZXJR?oc=5",
         "publisher_url": "https://www.leparisien.fr",
+        "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+        "feed_name": "Google Actualités RSS (indexation publique)",
+        "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+        "territory": null,
+        "published_at": "2026-10-07T07:00:00Z",
+        "effective_date": null,
+        "collected_at": "2026-12-16T15:09:05Z",
+        "audiences": null,
+        "practical_consequences": null,
+        "reliability": {
+          "score": 5,
+          "criteria": {
+            "Auteur": {
+              "score": 1,
+              "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+            },
+            "Date": {
+              "score": 1,
+              "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+            },
+            "Sources d’origine": {
+              "score": 1,
+              "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+            },
+            "Cohérence": {
+              "score": 1,
+              "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+            },
+            "Intention": {
+              "score": 1,
+              "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+            }
+          },
+          "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+        },
+        "source_metadata_only": true,
+        "first_collected_at": "2026-12-16T15:09:05Z"
+      },
+      {
+        "id": "348a7f96237fe02b2379",
+        "category": "reglementaire",
+        "title": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" - Le Media Social",
+        "summary": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" Le Media Social",
+        "publisher": "Le Media Social",
+        "author": null,
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ29ERHlKMnBnVTEybFE1R0hrTkNPbzdYWHphaTJUcVZ1UTI2RkEtYlRCV0RIYXlNUkNna1VISWpQc1RqaEpac0JndTctV0hSZmpfY0pvQjN2NmRtN21pVDlXUGNZc3ZlQ1gyUHltUUt1b3czazRHQ084WVVMT1NsaHVTVUVxOFhOaWFrek80OHBLVUdnRzljVXNRczZGZndtN1dTRVpzRWhnLXZILUQzOFNNRVp3UQ?oc=5",
+        "publisher_url": "https://www.lemediasocial.fr",
         "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
         "feed_name": "Google Actualités RSS (indexation publique)",
         "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
@@ -7203,53 +7344,6 @@
         "first_collected_at": "2026-12-16T15:10:58Z"
       },
       {
-        "id": "86eddd2b707fcf4ba890",
-        "category": "technologique",
-        "title": "Salon des services à la personne 2026 : un nouveau congrès et un Grand Oral avant la présidentielle - Aladom",
-        "summary": "Salon des services à la personne 2026 : un nouveau congrès et un Grand Oral avant la présidentielle Aladom",
-        "publisher": "Aladom",
-        "author": null,
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXMzNkdsQ0dZV194b2VucmxTMlNWdlNPVVJiaWc0ZjU1Sk51cGo2Mk1BT3FSYlBOU2FjeWpBQktfcThwbXBIb1NSRF8xSkFnRGp5eVJUaWNTaFNZenNOdnk5Z0VTS1dDSDVaNW9vYkd6ZTFMOFNsSXlEU3Rfd21oOE96VVNTandlYjhKUFJueGhlN0tSSzFIYWdNMGNBQnBkMVVVRFlQWXIwRS1fZk9PanZ2ZEQxVGNmek5BSlgyaWxHVjF2bDFtQktlOEs0REVWUzg1bVMyUHBkb05MaUwtci1hWVdNeEhX?oc=5",
-        "publisher_url": "https://www.aladom.fr",
-        "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
-        "feed_name": "Google Actualités RSS (indexation publique)",
-        "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
-        "territory": null,
-        "published_at": "2026-11-26T08:00:00Z",
-        "effective_date": null,
-        "collected_at": "2026-12-16T15:09:05Z",
-        "audiences": null,
-        "practical_consequences": null,
-        "reliability": {
-          "score": 5,
-          "criteria": {
-            "Auteur": {
-              "score": 1,
-              "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
-            },
-            "Date": {
-              "score": 1,
-              "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
-            },
-            "Sources d’origine": {
-              "score": 1,
-              "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
-            },
-            "Cohérence": {
-              "score": 1,
-              "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
-            },
-            "Intention": {
-              "score": 1,
-              "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
-            }
-          },
-          "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
-        },
-        "source_metadata_only": true,
-        "first_collected_at": "2026-12-16T15:09:05Z"
-      },
-      {
         "id": "36e6f3ffb10985c1fa59",
         "category": "technologique",
         "title": "Des vélos à assistance électrique pour un service d'aide à domicile - Gironde.FR",
@@ -7483,53 +7577,6 @@
         },
         "source_metadata_only": true,
         "first_collected_at": "2026-12-16T15:10:58Z"
-      },
-      {
-        "id": "348a7f96237fe02b2379",
-        "category": "technologique",
-        "title": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" - Le Media Social",
-        "summary": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" Le Media Social",
-        "publisher": "Le Media Social",
-        "author": null,
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ29ERHlKMnBnVTEybFE1R0hrTkNPbzdYWHphaTJUcVZ1UTI2RkEtYlRCV0RIYXlNUkNna1VISWpQc1RqaEpac0JndTctV0hSZmpfY0pvQjN2NmRtN21pVDlXUGNZc3ZlQ1gyUHltUUt1b3czazRHQ084WVVMT1NsaHVTVUVxOFhOaWFrek80OHBLVUdnRzljVXNRczZGZndtN1dTRVpzRWhnLXZILUQzOFNNRVp3UQ?oc=5",
-        "publisher_url": "https://www.lemediasocial.fr",
-        "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
-        "feed_name": "Google Actualités RSS (indexation publique)",
-        "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
-        "territory": null,
-        "published_at": "2026-10-07T07:00:00Z",
-        "effective_date": null,
-        "collected_at": "2026-12-16T15:09:05Z",
-        "audiences": null,
-        "practical_consequences": null,
-        "reliability": {
-          "score": 5,
-          "criteria": {
-            "Auteur": {
-              "score": 1,
-              "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
-            },
-            "Date": {
-              "score": 1,
-              "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
-            },
-            "Sources d’origine": {
-              "score": 1,
-              "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
-            },
-            "Cohérence": {
-              "score": 1,
-              "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
-            },
-            "Intention": {
-              "score": 1,
-              "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
-            }
-          },
-          "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
-        },
-        "source_metadata_only": true,
-        "first_collected_at": "2026-12-16T15:09:05Z"
       },
       {
         "id": "211a9de8eb232401e614",
@@ -9418,6 +9465,53 @@
   ],
   "watch_list": [
     {
+      "id": "9a5fae347b959dc596ab",
+      "category": "reglementaire",
+      "title": "Le Crédit d'impôt pourrait augmenter pour les familles monoparentales - Aladom",
+      "summary": "Le Crédit d'impôt pourrait augmenter pour les familles monoparentales Aladom",
+      "publisher": "Aladom",
+      "author": null,
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM0d1RFVNeWFyU05jeTBGRkphWER6ekNmOUlMZkFIR3lWcDVVTmJ5a2ZGT1VCOVVxYzI5WkNXQzEwS20teVAzM3N0WDFJWi1RZFhGZ0gyZ0hJSExPT2dhZUttOEp1YlItamhTRmRMQkt6RjVYZGwyU2Z3SlRBMXZRTkl4bG1vY0tZQlNhVDF6TTNKYzlaUXg3NXloaE02Vm9TRXY2STI1ZFVVV0g0RzhfREt0QmNfTDQ0M0stVjBtZDFEZjFCQ1ZwUmFlVDU?oc=5",
+      "publisher_url": "https://www.aladom.fr",
+      "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+      "feed_name": "Google Actualités RSS (indexation publique)",
+      "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+      "territory": null,
+      "published_at": "2026-10-27T07:00:00Z",
+      "effective_date": null,
+      "collected_at": "2026-12-16T15:14:56Z",
+      "audiences": null,
+      "practical_consequences": null,
+      "reliability": {
+        "score": 5,
+        "criteria": {
+          "Auteur": {
+            "score": 1,
+            "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+          },
+          "Date": {
+            "score": 1,
+            "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+          },
+          "Sources d’origine": {
+            "score": 1,
+            "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+          },
+          "Cohérence": {
+            "score": 1,
+            "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+          },
+          "Intention": {
+            "score": 1,
+            "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+          }
+        },
+        "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+      },
+      "source_metadata_only": true,
+      "first_collected_at": "2026-12-16T15:14:56Z"
+    },
+    {
       "id": "46b6852fdf063f76df52",
       "category": "technologique",
       "title": "Aide à domicile : le secteur cherche une issue entre réforme inachevée et contrainte budgétaire - GBV Dillenburg",
@@ -9808,53 +9902,6 @@
       "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
       "territory": null,
       "published_at": "2026-11-27T08:00:00Z",
-      "effective_date": null,
-      "collected_at": "2026-12-16T15:10:58Z",
-      "audiences": null,
-      "practical_consequences": null,
-      "reliability": {
-        "score": 5,
-        "criteria": {
-          "Auteur": {
-            "score": 1,
-            "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
-          },
-          "Date": {
-            "score": 1,
-            "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
-          },
-          "Sources d’origine": {
-            "score": 1,
-            "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
-          },
-          "Cohérence": {
-            "score": 1,
-            "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
-          },
-          "Intention": {
-            "score": 1,
-            "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
-          }
-        },
-        "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
-      },
-      "source_metadata_only": true,
-      "first_collected_at": "2026-12-16T15:10:58Z"
-    },
-    {
-      "id": "36e6f3ffb10985c1fa59",
-      "category": "technologique",
-      "title": "Des vélos à assistance électrique pour un service d'aide à domicile - Gironde.FR",
-      "summary": "Des vélos à assistance électrique pour un service d'aide à domicile Gironde.FR",
-      "publisher": "Gironde.FR",
-      "author": null,
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZG1LLW16cWEwYUdlT2NZQmYzbnFHQXYyMDAwNkFlWHNsQU54dmNKUEp3ODVtUHplNUtnbFVHZ1k5TmM0b1VCV0tfdEJiY2hoNklUMHdIRlYwYVk2V0pORENQUzJjNDdIUkhzZ1RtMVNQMFJLcm1aT1BJY3lKOTZiR25KdmFhY0VDZGNpbDJjWXFmNGM1eG1iMk1jRUw?oc=5",
-      "publisher_url": "https://www.gironde.fr",
-      "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
-      "feed_name": "Google Actualités RSS (indexation publique)",
-      "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
-      "territory": null,
-      "published_at": "2026-11-18T08:00:00Z",
       "effective_date": null,
       "collected_at": "2026-12-16T15:10:58Z",
       "audiences": null,
