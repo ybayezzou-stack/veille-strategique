@@ -12,17 +12,15 @@ Dans **Settings → Pages → Build and deployment**, choisissez **Deploy from a
 
 ## Collectes automatiques
 
-Les workflows séparés de `.github/workflows/` s’exécutent en UTC :
+Le workflow `.github/workflows/collectes-veille.yml` orchestre les catégories en UTC pour éviter les conflits d’écriture :
 
 | Veille | Fréquence | Horaire |
 |---|---|---|
 | Réglementaire | Quotidienne | 06:15 |
-| Économique | Lundi | 06:20 |
-| Concurrentielle | Lundi | 06:25 |
-| Technologique | Lundi | 06:30 |
-| Synthèse factuelle | Lundi | 07:00 |
+| Économique, concurrentielle, technologique | Lundi | 06:15, après la collecte réglementaire |
+| Synthèse factuelle | Lundi | À la fin des collectes |
 
-Chaque collecte interroge un flux de recherche **Google Actualités RSS** avec les thèmes configurés dans `scripts/collect.py`, conserve les métadonnées, déduplique les liens, met à jour les éléments modifiés et journalise les erreurs. Les workflows se lancent aussi manuellement depuis **Actions**. Les flux sont un agrégateur, pas une preuve de consultation de la publication intégrale ; vérifiez toujours le lien d’origine avant usage.
+Chaque collecte interroge un flux de recherche **Google Actualités RSS** avec les thèmes configurés dans `scripts/collect.py`, conserve les métadonnées, déduplique les liens, met à jour les éléments modifiés et journalise les erreurs. Les catégories sont lancées l’une après l’autre dans un seul workflow. Le lancement manuel depuis **Actions** permet de choisir une catégorie ou toutes. Les flux sont un agrégateur, pas une preuve de consultation de la publication intégrale ; vérifiez toujours le lien d’origine avant usage.
 
 La synthèse reprend les éléments collectés au cours des sept derniers jours, classe par veille, cite les liens des flux et indique explicitement les catégories sans nouveauté. Elle ne produit ni analyse stratégique ni préconisation. Les requêtes Google peuvent retourner zéro résultat ou échouer ; l’état réel figure dans `data/status.json`.
 

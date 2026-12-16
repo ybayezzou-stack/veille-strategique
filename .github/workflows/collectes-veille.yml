@@ -1,0 +1,73 @@
+name: Collectes de veille AZAÉ
+on:
+  schedule:
+    - cron: '15 6 * * *'
+  workflow_dispatch:
+    inputs:
+      category:
+        description: Catégorie à collecter
+        type: choice
+        options:
+          - toutes
+          - reglementaire
+          - economique
+          - concurrentielle
+          - technologique
+        default: toutes
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: azae-veille-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - id: collect
+        name: Collecter les catégories prévues
+        continue-on-error: true
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SELECTED_CATEGORY: ${{ inputs.category || 'toutes' }}
+        run: |
+          set +e
+          categories=()
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            if [ "$(date -u +%u)" = "1" ]; then
+              categories=(reglementaire economique concurrentielle technologique)
+            else
+              categories=(reglementaire)
+            fi
+          else
+            case "$SELECTED_CATEGORY" in
+              toutes) categories=(reglementaire economique concurrentielle technologique) ;;
+              reglementaire|economique|concurrentielle|technologique) categories=("$SELECTED_CATEGORY") ;;
+              *) echo "Catégorie invalide: $SELECTED_CATEGORY" >&2; exit 2 ;;
+            esac
+          fi
+          failed=0
+          for category in "${categories[@]}"; do
+            python scripts/collect.py --category "$category" || failed=1
+          done
+          if [ "$EVENT_NAME" = "schedule" ] && [ "$(date -u +%u)" = "1" ] || [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$SELECTED_CATEGORY" = "toutes" ]; then
+            python scripts/summarize.py || failed=1
+          fi
+          exit "$failed"
+      - name: Enregistrer les résultats s’ils ont changé
+        if: always() && steps.collect.outcome != 'skipped'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/articles.json data/status.json data/weekly-summary.json notes/latest-weekly.md
+          git diff --cached --quiet || git commit -m 'Actualiser les collectes de veille'
+          git push
+      - name: Signaler les échecs de collecte
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
