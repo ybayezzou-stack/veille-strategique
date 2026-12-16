@@ -1599,14 +1599,14 @@
   },
   {
     "id": "86eddd2b707fcf4ba890",
-    "category": "technologique",
+    "category": "reglementaire",
     "title": "Salon des services à la personne 2026 : un nouveau congrès et un Grand Oral avant la présidentielle - Aladom",
     "summary": "Salon des services à la personne 2026 : un nouveau congrès et un Grand Oral avant la présidentielle Aladom",
     "publisher": "Aladom",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXMzNkdsQ0dZV194b2VucmxTMlNWdlNPVVJiaWc0ZjU1Sk51cGo2Mk1BT3FSYlBOU2FjeWpBQktfcThwbXBIb1NSRF8xSkFnRGp5eVJUaWNTaFNZenNOdnk5Z0VTS1dDSDVaNW9vYkd6ZTFMOFNsSXlEU3Rfd21oOE96VVNTandlYjhKUFJueGhlN0tSSzFIYWdNMGNBQnBkMVVVRFlQWXIwRS1fZk9PanZ2ZEQxVGNmek5BSlgyaWxHVjF2bDFtQktlOEs0REVWUzg1bVMyUHBkb05MaUwtci1hWVdNeEhX?oc=5",
     "publisher_url": "https://www.aladom.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
@@ -3055,6 +3055,53 @@
     "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
+    "id": "9a5fae347b959dc596ab",
+    "category": "reglementaire",
+    "title": "Le Crédit d'impôt pourrait augmenter pour les familles monoparentales - Aladom",
+    "summary": "Le Crédit d'impôt pourrait augmenter pour les familles monoparentales Aladom",
+    "publisher": "Aladom",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM0d1RFVNeWFyU05jeTBGRkphWER6ekNmOUlMZkFIR3lWcDVVTmJ5a2ZGT1VCOVVxYzI5WkNXQzEwS20teVAzM3N0WDFJWi1RZFhGZ0gyZ0hJSExPT2dhZUttOEp1YlItamhTRmRMQkt6RjVYZGwyU2Z3SlRBMXZRTkl4bG1vY0tZQlNhVDF6TTNKYzlaUXg3NXloaE02Vm9TRXY2STI1ZFVVV0g0RzhfREt0QmNfTDQ0M0stVjBtZDFEZjFCQ1ZwUmFlVDU?oc=5",
+    "publisher_url": "https://www.aladom.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-27T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:14:56Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:14:56Z"
+  },
+  {
     "id": "64f5917b79ad631d19bc",
     "category": "reglementaire",
     "title": "Le crédit d'impôt SAP est préservé à l'Assemblée. Le budget 2027 poursuit son long chemin. - Aladom",
@@ -4137,14 +4184,14 @@
   },
   {
     "id": "348a7f96237fe02b2379",
-    "category": "technologique",
+    "category": "reglementaire",
     "title": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" - Le Media Social",
     "summary": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" Le Media Social",
     "publisher": "Le Media Social",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ29ERHlKMnBnVTEybFE1R0hrTkNPbzdYWHphaTJUcVZ1UTI2RkEtYlRCV0RIYXlNUkNna1VISWpQc1RqaEpac0JndTctV0hSZmpfY0pvQjN2NmRtN21pVDlXUGNZc3ZlQ1gyUHltUUt1b3czazRHQ084WVVMT1NsaHVTVUVxOFhOaWFrek80OHBLVUdnRzljVXNRczZGZndtN1dTRVpzRWhnLXZILUQzOFNNRVp3UQ?oc=5",
     "publisher_url": "https://www.lemediasocial.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
