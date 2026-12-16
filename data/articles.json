@@ -611,6 +611,53 @@
     "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
+    "id": "4c9a45a7bbcdec52e56f",
+    "category": "technologique",
+    "title": "Aide à domicile et autonomie : les six candidats à l'élection présidentielle dévoilent leur programme (salon SAP) - AEF info",
+    "summary": "Aide à domicile et autonomie : les six candidats à l'élection présidentielle dévoilent leur programme (salon SAP) AEF info",
+    "publisher": "AEF info",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNDhFY0JRVTZ1UmJteEttaHZObEhQNWd3RGxxYlZLdnVlMGRoY2xJQW1nQzJKZmx6NWpEbzdCUzVuWWRIZmJVamN2SlVyYjM2YUJvT2U1VWJjQ09GbzZqSDlYcm0tclo1b2ZjeWUtMU5pZEw1aWtwLWFUS2g5RU9fVUZYMldQQjFVMjB4OUpUTXJwV2NtMjRhZzVlNU5wQkNoX1paQU5LSXFkNUtTNERMTm5RajVmdU5zYjU0ajVGX0VmT2lrYjlETmhHVFplc0JSUGNTb01OZkNqSFZwTjdj?oc=5",
+    "publisher_url": "https://www.aefinfo.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-04T10:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "2e09da0320a5c7935de4",
     "category": "concurrentielle",
     "title": "l’ADMR du Montrésorois a fêté ses 40 ans - lanouvellerepublique.fr",
@@ -1034,6 +1081,53 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "b80b7cd057eeff426198",
+    "category": "technologique",
+    "title": "Aide à domicile à Hyères : quelles sont les aides financières disponibles ? - AquitaineOnLine",
+    "summary": "Aide à domicile à Hyères : quelles sont les aides financières disponibles ? AquitaineOnLine",
+    "publisher": "AquitaineOnLine",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkV0M29WZDhHc2laNlVxMVRGR1F5MGdicjhlcmp0N2g1TVk1Y01RT1RVSWJuSG0wa0V1dXdYNGVtNm9YWnVYVEk0LTZSZU1Hclh2ZGZnMTBEUVcwUHBONzB6d0JlUlBRSzlOZHp5RDJydHRNNDJLeWJDOHVfb0hJc0VCNFZVOTRwLU01VC1uV0xsbXBIXzNxMmJNTGZxYUU?oc=5",
+    "publisher_url": "https://www.aquitaineonline.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-30T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "16743c3dc69e140aa037",
     "category": "concurrentielle",
     "title": "ADMR : fuite de données personnelles et médicales confirmée - FrenchBreaches",
@@ -1173,6 +1267,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "ee455f6ed86cd42cab1c",
+    "category": "technologique",
+    "title": "Aide à domicile : les seniors devront payer jusqu’à 65 € de plus par mois en 2027 - Paris Normandie",
+    "summary": "Aide à domicile : les seniors devront payer jusqu’à 65 € de plus par mois en 2027 Paris Normandie",
+    "publisher": "Paris Normandie",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOam9PT1BWSHMwU18wMmd0dGZSU2VJNkFHNXZsX0dhYWpDVHZMNVhmUnZhLVlLcEMtcGpsWUlpQlByejU0aXlKOUFZYVhiUlpoeGROMWs3bjFxQkVaWFZkWmVRaFB3dC1RSlpzUUZ4Umg4U3k1c3NseGpzanNMOVJhZGJ4d2s5RThWTERCekFNa3hyYV93V1ZtX05FbGc0LVFWcWo4UnNfcmxGZlh5SUtvMElqS2piaWo3UV83Z1Z1TDBEdzJ3MGlYOTI2VzlIZ19UUFE?oc=5",
+    "publisher_url": "https://www.paris-normandie.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-28T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "5510e223ad5ce58b0bf8",
@@ -1316,6 +1457,53 @@
     "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
+    "id": "e9e127f6807a62e7307b",
+    "category": "technologique",
+    "title": "Aide à domicile des seniors : le reste à charge de l'APA va augmenter en 2027 pour une partie des bénéficiaires - Capital.fr",
+    "summary": "Aide à domicile des seniors : le reste à charge de l'APA va augmenter en 2027 pour une partie des bénéficiaires Capital.fr",
+    "publisher": "Capital.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQc1YxSjNUOUNuSXJNMVZkRVJZemtyVjJLeU9RVUtuSWtVYVZYM2lqVGVST3RwUmZOWmZ0bUk0SHBZQjU1SDdaVE50ZE5ST21SUlRKN2JONXpGcGw2b092TTNwM0l5X2c5MldybG1XaFNQUnlocF95WVJNcWJ6VUFmN2pVTzZMWnBMZGZvdW1kLWVoRWZlSlV1bFNwQXM2bElrNW9yZnk4QVJqbTJJVEJ4VW42bnE2T2d5N3NUb05tTVFDbk5OV0E3Y0JfT0JBdHFXcVRDWkw2NVM5dTRkQVE2ZzljYWdjT1JTUy1j?oc=5",
+    "publisher_url": "https://www.capital.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-27T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "c97ad2d01f7817609a5e",
     "category": "reglementaire",
     "title": "Services autonomie à domicile : la réforme progresse, mais les questions demeurent - Le Media Social",
@@ -1364,14 +1552,14 @@
   },
   {
     "id": "86eddd2b707fcf4ba890",
-    "category": "reglementaire",
+    "category": "technologique",
     "title": "Salon des services à la personne 2026 : un nouveau congrès et un Grand Oral avant la présidentielle - Aladom",
     "summary": "Salon des services à la personne 2026 : un nouveau congrès et un Grand Oral avant la présidentielle Aladom",
     "publisher": "Aladom",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXMzNkdsQ0dZV194b2VucmxTMlNWdlNPVVJiaWc0ZjU1Sk51cGo2Mk1BT3FSYlBOU2FjeWpBQktfcThwbXBIb1NSRF8xSkFnRGp5eVJUaWNTaFNZenNOdnk5Z0VTS1dDSDVaNW9vYkd6ZTFMOFNsSXlEU3Rfd21oOE96VVNTandlYjhKUFJueGhlN0tSSzFIYWdNMGNBQnBkMVVVRFlQWXIwRS1fZk9PanZ2ZEQxVGNmek5BSlgyaWxHVjF2bDFtQktlOEs0REVWUzg1bVMyUHBkb05MaUwtci1hWVdNeEhX?oc=5",
     "publisher_url": "https://www.aladom.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
@@ -1833,6 +2021,53 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "36e6f3ffb10985c1fa59",
+    "category": "technologique",
+    "title": "Des vélos à assistance électrique pour un service d'aide à domicile - Gironde.FR",
+    "summary": "Des vélos à assistance électrique pour un service d'aide à domicile Gironde.FR",
+    "publisher": "Gironde.FR",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZG1LLW16cWEwYUdlT2NZQmYzbnFHQXYyMDAwNkFlWHNsQU54dmNKUEp3ODVtUHplNUtnbFVHZ1k5TmM0b1VCV0tfdEJiY2hoNklUMHdIRlYwYVk2V0pORENQUzJjNDdIUkhzZ1RtMVNQMFJLcm1aT1BJY3lKOTZiR25KdmFhY0VDZGNpbDJjWXFmNGM1eG1iMk1jRUw?oc=5",
+    "publisher_url": "https://www.gironde.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-18T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "fc44c4203f1582bb5e11",
     "category": "concurrentielle",
     "title": "Association - L’A.D.M.R. maille le territoire depuis 80 ans - La Presse du Doubs",
@@ -2254,6 +2489,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "d1f83a850fb4320f293c",
+    "category": "technologique",
+    "title": "Perte d’autonomie : le domicile au cœur des 13 propositions de la FESP pour refonder le modèle français - SilverEco",
+    "summary": "Perte d’autonomie : le domicile au cœur des 13 propositions de la FESP pour refonder le modèle français SilverEco",
+    "publisher": "SilverEco",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWGdhaF9SSHd5Yk42SnozZWs5djY3eG5xX0UxN3EySFkwOGdEeFRPRk9MV3ZhQ2ctSHZYU2ljTFZTdk1oa2RjNllPUFNBdUJtMXdVTUtNVUNJMnhsdmYweDZ1NTJuMS12QzlLd3dfS3YyNUZFdlR6LXJoSldRcnVEZXZtMjBLdDZjYUt4ZEl1VXQ4eDZFM1U0RGo5R3piNXZMbk9QSmllU3R5WDRvRWtGekUxY1dCSHA0M2c1VWJkdm50dXJsZGc?oc=5",
+    "publisher_url": "https://www.silvereco.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-11-06T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "74170e794a9e687c235a",
@@ -2773,6 +3055,53 @@
     "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
+    "id": "172c454750c975491479",
+    "category": "technologique",
+    "title": "Aide à domicile : les deux visages d’une même profession - Ash.tm.fr",
+    "summary": "Aide à domicile : les deux visages d’une même profession Ash.tm.fr",
+    "publisher": "Ash.tm.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWIwTDN3dGpWQ1JnVmlKSkhQVXJ1NUlSNHdJY2pVd2ZoYk9zU0dHSVFJYzdmTV9MSUhtUzFJMTBGV3BkNHJDM0hKeTBGcXg3bmxYRFZtczJTRGxXLXo5VWxrY2pWZ01Od0FBNlVlc1hJNzNkMzRkNVlDVXYzQlpDejlPRHRueGVrckxXZmpCRHNKZ3FQeThBTndRa18?oc=5",
+    "publisher_url": "https://www.ash.tm.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-23T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "9c7e5d52293fc6cd51e5",
     "category": "reglementaire",
     "title": "Appel à projets : Accompagnement des Métiers de l’humain : formation, égalité et qualité de vie au travail - DREETS Nouvelle-Aquitaine",
@@ -3102,6 +3431,53 @@
     "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
+    "id": "81f401360a42f08bcad0",
+    "category": "technologique",
+    "title": "Aide à domicile : 250 millions d’euros d’économies sur l’APA, la Fédésap alerte sur la suppression de 12 millions d’heures d’aide - SilverEco",
+    "summary": "Aide à domicile : 250 millions d’euros d’économies sur l’APA, la Fédésap alerte sur la suppression de 12 millions d’heures d’aide SilverEco",
+    "publisher": "SilverEco",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONzdpeTJzemk0djMyT043dW1WRlMyekVQWVZGdDYxOVliUjlLMlFxWXlOeEJxaVlCNWl5WTUzWFBKNnI2OW5JLWdXRm9JVVJpTHFpQ2FsdWJsdmJ1cFd4T3BoUUNiVmxwMDRybWdwNDBXUmplVjM2ZWdHZk10SFpmTEdJNWZ5amFoYS01bEpfVUhzQlV0UlkwNk5Dc0xmcHFEU3JyTjV5LTBUSlVyOWxVWFIweFhyNXpTTkw5ZFMxbl9feGZKN2xjTkowZ0FVdHNKR09QQ3dIWVFSa0c1Nl8xYg?oc=5",
+    "publisher_url": "https://www.silvereco.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-13T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "394d3a5404c1e202cc89",
     "category": "reglementaire",
     "title": "Crédit d'impôt services à la personne : pourquoi casser ce qui marche ? - Aladom",
@@ -3147,6 +3523,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "c5da0d5f2937b05d08b4",
+    "category": "technologique",
+    "title": "« De la naissance à la perte d’autonomie » : ce réseau ouvre trois activités de services à la personne à Clisson - Actu.fr",
+    "summary": "« De la naissance à la perte d’autonomie » : ce réseau ouvre trois activités de services à la personne à Clisson Actu.fr",
+    "publisher": "Actu.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYjVvTXVVUVNRdW5DNEdlYm1SWi1CNTFoNjJpTTBmX3RManY1TUUwTkVHSzNiNF8tYzFkQTFCU3FlcnJPSm01NEd1aUZWamFDZ3A2SF83NjZlYUQwYlk3ZFNPVkYxbG9NYmFxWFJMTW5mYjNpYkFFMDNMb09fS3RaN1llNlZxaEhuRHlRRm9oRzg3LVhnZXFhdXlETlJwTTlHQUtfcmM4aDljWjhZVGZwTk5mSVBoVFZ0Y0ZhU3lDdzRpVXJTeC1qNV84LTd4Q0lXUFZTRHRvRFFEczhzU2E4UlhkZVZiYV9LdlIyTktwZ1JsZzNXcWxweUNB?oc=5",
+    "publisher_url": "https://actu.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-12T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "0e4c8627de444c170958",
@@ -3573,14 +3996,14 @@
   },
   {
     "id": "348a7f96237fe02b2379",
-    "category": "reglementaire",
+    "category": "technologique",
     "title": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" - Le Media Social",
     "summary": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" Le Media Social",
     "publisher": "Le Media Social",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ29ERHlKMnBnVTEybFE1R0hrTkNPbzdYWHphaTJUcVZ1UTI2RkEtYlRCV0RIYXlNUkNna1VISWpQc1RqaEpac0JndTctV0hSZmpfY0pvQjN2NmRtN21pVDlXUGNZc3ZlQ1gyUHltUUt1b3czazRHQ084WVVMT1NsaHVTVUVxOFhOaWFrek80OHBLVUdnRzljVXNRczZGZndtN1dTRVpzRWhnLXZILUQzOFNNRVp3UQ?oc=5",
     "publisher_url": "https://www.lemediasocial.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
@@ -3664,6 +4087,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "211a9de8eb232401e614",
+    "category": "technologique",
+    "title": "Budget 2027 : retraites, EHPAD, aide à domicile... Quelles mesures pour les personnes âgées - SilverEco",
+    "summary": "Budget 2027 : retraites, EHPAD, aide à domicile... Quelles mesures pour les personnes âgées SilverEco",
+    "publisher": "SilverEco",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3cxREpSX0RCdUt6dkxhWi0xdTktX0YtZzdVbTNVWEJsSnVHWnFfeEZYUzdBdFBkQ0JUODNQQlA3b25hYnBHT2E3b2t6SU83NmJtXzM1VUowSkk0VDZPWFVRaTJrR19LbmdGM05rOGpuTW9tdW9JMkxkcUpTOWZiZS1lNHZLSlY0M1dyX29DTE8zZHBjMXVpc2VXWWR2RFM1YjdGRHVSY3JZMWFkeXJR?oc=5",
+    "publisher_url": "https://www.silvereco.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-07T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "53968024eccc3a0f35b6",
@@ -4371,6 +4841,53 @@
     "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
+    "id": "2f429542045612d90e42",
+    "category": "technologique",
+    "title": "Aide à domicile : la \"prime carburant\" prolongée jusqu'à décembre - Ash.tm.fr",
+    "summary": "Aide à domicile : la \"prime carburant\" prolongée jusqu'à décembre Ash.tm.fr",
+    "publisher": "Ash.tm.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS2lES0lOZG55WENPOWpPM2hhWHBPMjJ5WUNPaVh6ZF9iMWQ5c1lVZUNaSUVJbGtuU1ZLSkdmNkI4M0lJQ29Xc0YxSXM3a19FcHZacXJHbWJTUmdDcEdnN2RSQmowWGxYNC1MYUl5aGJBSDU1SVdlRDN2WE43bkxDODhJcFdHSUdVSHd1cjk2X2JobXI4Y1BqRUVpVzQ1MHpxcTNOTXZ3?oc=5",
+    "publisher_url": "https://www.ash.tm.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-09-23T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "4d8086d6169f5a54f7bf",
     "category": "concurrentielle",
     "title": "Face à la hausse des prix des carburants, les aides à domicile d'Ardèche \"ressentent une grande solitude\" - ici.fr",
@@ -4510,6 +5027,100 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "b84a15b4020d73fac8c3",
+    "category": "technologique",
+    "title": "Aide à domicile : le réseau Una appelle à \"concrétiser la promesse de la branche autonomie\" - Banque des Territoires",
+    "summary": "Aide à domicile : le réseau Una appelle à \"concrétiser la promesse de la branche autonomie\" Banque des Territoires",
+    "publisher": "Banque des Territoires",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGUtSzVIUzNFU2YtY1UzdzhRMVJyMHZJV1ROQTN3UllUcHJLR1g2SmRMZXpRTkdnVVowR3h5M1dYNkhueDhoN3ZnMk1FVUZPbXFMTE4xQm9VS09MdTY3NTlaRVpHWUFIR0FOVkVmUVhtTnRmelZWSGZubzR4SlpZdkRyQkttYzY5SmFKRHNSdnpYUVpLcHRRX1p4a3RWY1Rxc1MycnFhamFaaXVHSzc4QlZscGpRV1hIQ3dR?oc=5",
+    "publisher_url": "https://www.banquedesterritoires.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-09-10T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "ae6291c875f4f7d7ac83",
+    "category": "technologique",
+    "title": "L'union nationale de l'aide à domicile adresse ses propositions aux candidats à l'élection présidentielle - AEF info",
+    "summary": "L'union nationale de l'aide à domicile adresse ses propositions aux candidats à l'élection présidentielle AEF info",
+    "publisher": "AEF info",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGptZjlidHJySjdWWERNeXJfemp2bWdtQmVLS1REOV9waWVLOWhsUXdOMERuWnBzT1FiX2NrVThKN1Y5UFJpR2EwZUthU29uLU8xc0NYeFp1MnFFWU16NHJjTkh4bDMtVnNKdUhtUkQtcnh2R1pITXBzOVc1al9fb1pDR1psYWtHZGNzeW1LUEljRjUtTHltYndKcVlnVmphUVFOUzVHRjJhVGJfazUtbGxGU2pNQWphUFdDaFp4SmhhdWFjdG90QVhBdGFYRGE0T2d5SUpzNA?oc=5",
+    "publisher_url": "https://www.aefinfo.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-09-10T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "26205a856e234bcf217e",
@@ -4888,6 +5499,100 @@
     "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
+    "id": "3a58e9ba85d74286897d",
+    "category": "technologique",
+    "title": "Cyberattaque contre Le Lien Autonomie : le service d’aide à domicile victime d’une fuite touchant près de 10 000 personnes et des milliers de documents personnels - FrenchBreaches",
+    "summary": "Cyberattaque contre Le Lien Autonomie : le service d’aide à domicile victime d’une fuite touchant près de 10 000 personnes et des milliers de documents personnels FrenchBreaches",
+    "publisher": "FrenchBreaches",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRW5UR2s1Ny1OcGc1ei1Wd25kN2J6RzNodHM1MDZ2ME5TZC16eDl1NTl0UXNCLWF1RDN3UXhBWTAyLVl6TVVfSzA1LWdfZzlGNGhXSXQ4YzYzS1lDS3lKZXpCWjVmbk5wbkEyVmNFN2tSbWFtTlNIdnVBb2NLT3NKSA?oc=5",
+    "publisher_url": "https://frenchbreaches.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-08-07T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "a61eac9926e233a58f2e",
+    "category": "technologique",
+    "title": "Aide à domicile : la Cour des comptes invite à simplifier la réforme des SAD - Éditions WEKA",
+    "summary": "Aide à domicile : la Cour des comptes invite à simplifier la réforme des SAD Éditions WEKA",
+    "publisher": "Éditions WEKA",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX1htTHFGek1TQWFScUpqN2ZtMmtKMGpNci1RM09PY3RLaDY3WmxRcG5wdWx5Unp2Rmw0cUJSWFlwenhyTENoTmFzRG1QXzVQdU1iUy1icWl1Z2doblNzajFfS3FqSUkwZDBMWXZqeFZaZ3NGNkktcl9WZUNOWE1NY21PMWpMNTJ6S2VYS2lsRHZPVmkxREhvZk9KTTlmTG1xd1JIOGViVmo3S3NtM2tNa0NOaXAyd1hCNmFXWTA2eVBHbU5mcTllaG85cXVSOVh6eVE?oc=5",
+    "publisher_url": "https://www.weka.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-08-03T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "395fa1ffc5829b7878ac",
     "category": "economique",
     "title": "Aide et soins à domicile : la pénurie de personnel atteint un niveau critique - Aladom",
@@ -4933,6 +5638,288 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "0e1ae41cb45e2e2cff1b",
+    "category": "technologique",
+    "title": "La Cour des comptes inflige un camouflet à la réforme de l’aide à domicile - La Gazette des Communes",
+    "summary": "La Cour des comptes inflige un camouflet à la réforme de l’aide à domicile La Gazette des Communes",
+    "publisher": "La Gazette des Communes",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNTnJOZE9RQ09oZ25oM2lHbFhvbUFOWFlkeHdieWpOdkhJa3JaakRLbnNocTlQazV4dE1FSkgzcjY1Zy1KbVo2ZC1sMDFRYl9YbVp2NnhodUQtcXYtc2hWRkhBZEZlYkQyaTNsVXlUMVVZNmFiNThEdWg0TUpKRlFHZmFJUnY5Z19yc1BiaXFiWDNtM2RSNFVhUDR6SVpTUmY3bndjOEZMNElyUWRGbG1FOGtKdWpoMGx5UUkyVkxpOFRZaXI4N3JmVjV0UEtKSkVndmxLZ1pmRGQ3NUxPSzZjZEVmTmNHSFp1REZmaDg1aVNSclN5Q3VMa2RDLU9qbG9BRnJocFRIMmFra3BCZTd6b1VOVWJlZnN0eUE?oc=5",
+    "publisher_url": "https://www.lagazettedescommunes.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-07-13T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "831e9278b97b8185b412",
+    "category": "technologique",
+    "title": "Revaloriser le métier d’aide à domicile avec Click&Care - Groupe Caisse des Dépôts",
+    "summary": "Revaloriser le métier d’aide à domicile avec Click&Care Groupe Caisse des Dépôts",
+    "publisher": "Groupe Caisse des Dépôts",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObVM4RWlmWlgyV2JTZmpPNGw5ZjJSYW5zU0Q0U0x0TXpMdzVGTkFoNVY0QzdybHVFaXh2c2x3T0VCanBrM0kySVZNWHZSdGJ5RVllZTVuM0t2TlNsdUZ1Q2RPckVxcDhTYmVpVk9JejFrcDl5ZVllZWQ4ckQ5NzRkSE9VY3ZzVlVOaWl4dDNMcGFHM3dhRE9XQTJXMmswdVdtMXFMeQ?oc=5",
+    "publisher_url": "http://www.caissedesdepots.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-07-09T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "2f95b15506cf9c14b380",
+    "category": "technologique",
+    "title": "Aide à domicile : la Cour des comptes plaide pour la simplification… au risque de la dérégulation ? - Banque des Territoires",
+    "summary": "Aide à domicile : la Cour des comptes plaide pour la simplification… au risque de la dérégulation ? Banque des Territoires",
+    "publisher": "Banque des Territoires",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObmFPT0VaeHRJeXRDdkJoT2hJQ1RmTWcwVGs5RmoydnJBeTFJYWUxYllzdWt3MjdNQjNza0RmcFJmWG85UU1WTFVhREo1M2FEejE4dDRyYXN5d2FRbnN2ajBDQjJKd2p6NjFRTHo2aExsalRkeEdxRzU0akM5OWxKM0hBd2R1cjluVDl4TEJGbl9WczdDYnpmRmlYTExnWWVkLXp2LWNVZDR1SDlYSGdPREU1Z29Qd25NTUc5MHd6eC1iYWY2RTIw?oc=5",
+    "publisher_url": "https://www.banquedesterritoires.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-07-09T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "9c20bdc48ec8640fa23b",
+    "category": "technologique",
+    "title": "Aide à domicile : le modèle des prix administrés vacille - l'Opinion",
+    "summary": "Aide à domicile : le modèle des prix administrés vacille l'Opinion",
+    "publisher": "l'Opinion",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGdES01INlpoREM2SDFINWY3bENMdHVWZjdCOFZpT3RaeExGVDgwNEpuUS05OURSbzFIZlhuaVIxOHZpbDB2R1lCdWxLSlRQcDR2aXJMYVd0N1hfa2pnSUE1MkZRbHdlYWp4bEdVRl9yb1lWN0l0VVBPcVJlcUt2Q2FucU9qSGJsaW96Y3BHYUs?oc=5",
+    "publisher_url": "https://www.lopinion.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-07-09T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "cffb550855838cd94e00",
+    "category": "technologique",
+    "title": "L’Aide à domicile en milieu rural recrute d’urgence des bénévoles en Ille-et-Vilaine - Ouest-France",
+    "summary": "L’Aide à domicile en milieu rural recrute d’urgence des bénévoles en Ille-et-Vilaine Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOX2lUcndWd3hxTXV1UHdSa25uOExvMFJvUkdWMXVWeWF4eDdibkwyWTFXeTlBTVB5Yy0wNHJzYWpsOWI2dTlJY0R2dmdVUEVvNW1uVXdMTFlaRDVFYU82LTVaMlg2MDR4LXJHSkQtV09mN20xQjlUNVlGeENFRFhWUk55QUkzNnhhYlhvdmgxXzlSQXJMN3Q4dnRQb1NaUmpvZERub2tnc0gyeUE1OTE2N2tzYWNFRVIxWkpPMDRkaHZkMVdyOWZXSC1HcXZpaW5odi14NGk4UndvaHA0NnZxOFpuTW9mS1dLYWIxYW5BT19Zb1RpZmNHSHlEZEo0a3kyeEpnOVZKRDRlVVk?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-07-09T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "388f7c576922a48158e3",
+    "category": "technologique",
+    "title": "Crise de l’aide à domicile : la Défenseure des droits sonne l’alerte - Faire Face - Mieux vivre le handicap",
+    "summary": "Crise de l’aide à domicile : la Défenseure des droits sonne l’alerte Faire Face - Mieux vivre le handicap",
+    "publisher": "Faire Face - Mieux vivre le handicap",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNUZFM1FfaXF0R2JaUHEwdWNGbXdoVHZKRjgzRlRpOG04djgtdlRoQkVCMDFrMFVVb1VnWFVxWWZkYzB3dnV0MjJCeWxXZVpQZTFtcWlrWWZNeHl6aTZNWFRzT1FqRmFxY21ZamZCekthdXJMcURvMXdOaUhXTFF6NUJEYVVYeGJVQzMtT2xHS0RJdw?oc=5",
+    "publisher_url": "https://www.faire-face.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-07-02T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "04848ca1a681594ba8e5",
@@ -5029,6 +6016,53 @@
     "first_collected_at": "2026-12-16T15:08:28Z"
   },
   {
+    "id": "eed76034834c450c71e2",
+    "category": "technologique",
+    "title": "Xelya et AFIGEC lancent Afilya pour alléger la charge administrative des services à la personne - SilverEco",
+    "summary": "Xelya et AFIGEC lancent Afilya pour alléger la charge administrative des services à la personne SilverEco",
+    "publisher": "SilverEco",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTjVIZ01FVV90QUs4YjBid04yT1dhTDNVY3JOcEtPYzBZbmhDTEkwZjg0Rk5fSHo4QWNUS0lrZ2hseTB3SFdsSFBSaUJtWkNhZ0ZYUXd1ck91REVUdVZaUGlDaVdURWxxMGQzc29TOThENHp2MkNpdFUyQ1RMWFlDYzBPUUFBNzFCelNfR2QxclltRHVNS3FVZ0ZkSm92VWVKeENTLW5GUXRkMGIzUEY0UnhDZVRjUUtYcm1hN09n?oc=5",
+    "publisher_url": "https://www.silvereco.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-06-24T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "768c2896b3dbc9012962",
     "category": "economique",
     "title": "Aide à domicile, auxiliaire de vie, aide-soignant(e), le secteur recrute dans le territoire de Guéméné-Penfao - Ouest-France",
@@ -5074,6 +6108,100 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "ae844975aafbe5fecdd9",
+    "category": "technologique",
+    "title": "Le soutien à la mobilité des professionnels de l'aide à domicile évolue - La Gazette des Communes",
+    "summary": "Le soutien à la mobilité des professionnels de l'aide à domicile évolue La Gazette des Communes",
+    "publisher": "La Gazette des Communes",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQekhhc2ZYQlFmTTNXdi1rWUFnZTBMbzBNdzRiQXRFZG90THpJR1pRZElDNTNEbFNsdEM5Wi1jLWhDUnd3NXg4cG95LUJYcDlLbXBxM0lzcTlhVzdrV3hCUjFRd2xJLUh2Z2JmNVhzU2FrRXZxWi00VDlBLUtzc3Z1bGhtaE1PUVFDUE9nVDZkaTFMb3Q5OGtieEdBNlZzLVN3SHFHTFNDM0s5OGpzQ3dwYlpDTkE3VHc?oc=5",
+    "publisher_url": "https://www.lagazettedescommunes.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-06-15T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "d76b6c2ec093a23b2229",
+    "category": "technologique",
+    "title": "Peut-on cumuler l’APA et le Cesu ? - Cap Retraite",
+    "summary": "Peut-on cumuler l’APA et le Cesu ? Cap Retraite",
+    "publisher": "Cap Retraite",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlVOaDFMUm9QYTg3SkRHYUsxd2hoSzhNZHVydUpMUnRKZG9WVGxOc19JeVpybnhjUjVjNXdpTS0xYjlpaktZTlhjUWIzWDBmTVp5NnVNWGNQbF9tNzRqNTd3N1dWRUFHWHRpdlh2eVJmb2l5bHZTZkw3RWRmc2NTdQ?oc=5",
+    "publisher_url": "https://www.capretraite.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-06-10T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "2150071f8ce6312f7c4c",
@@ -5123,6 +6251,53 @@
     "first_collected_at": "2026-12-16T15:08:28Z"
   },
   {
+    "id": "f23ec6354761f4370d9a",
+    "category": "technologique",
+    "title": "Dérégulation rampante sur les tarifs de l’aide à domicile - La Gazette des Communes",
+    "summary": "Dérégulation rampante sur les tarifs de l’aide à domicile La Gazette des Communes",
+    "publisher": "La Gazette des Communes",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVngySlRpV3lxRlVmWjNzS1ZzSUVabXl4QWRhcHY4N0V3X3FJM0hBSk00WkFtRWVRUk9vRjlva1FyUHZpX1ZwbWw2LVdua3p6TGZ3RUdsWDlHXzhPLTRqVDFQS3FzdTUxWU0zLWRvWl9IbVhqckMxd211SzlrS0lKLWg2MUlHMXF1T1NtcTdROHdwZWZzbGJUY3dxUkVLcm5sZktoMw?oc=5",
+    "publisher_url": "https://www.lagazettedescommunes.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-06-05T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "cfe6b3c8587e3f546cfe",
     "category": "economique",
     "title": "France Travail et l’ADMR signent une convention de partenariat pour recruter et former dans les métiers du domicile - France Travail.org",
@@ -5168,6 +6343,147 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "705088d4465cc65c5335",
+    "category": "technologique",
+    "title": "Revalorisations dans l'aide à domicile : Départements de France dénonce \"un passage en force\" de l'État - Le Media Social",
+    "summary": "Revalorisations dans l'aide à domicile : Départements de France dénonce \"un passage en force\" de l'État Le Media Social",
+    "publisher": "Le Media Social",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdGRtQUFYM29rWUlnQ0prOFg0dmVwYmp0QWw3UlJZMlNkQ1VnV3FhcGVpY0dKVnlFQmhtNERnUy1zckJhVTAtbnMwNWpWcnFWcXF6ZkgyMTFSVDFNdlNfSTBEQjV2dmhOVS1hbTJxTTlHdTRobVF6cFUxcEJUeVFudXJCX2lUZGpablVSLXFlQl8xc3dRLU1TTGkxdjJUVF9WenZ1dU1fdEloNjF5ZndYYjdKclkxQ1hfdjREYi01alFwRHllUHo0elB0aF9kcEdO?oc=5",
+    "publisher_url": "https://www.lemediasocial.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-06-01T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "1d7c57ee7f47775e8c12",
+    "category": "technologique",
+    "title": "L’aide à domicile attend une autre reconnaissance - CFDT Retraités",
+    "summary": "L’aide à domicile attend une autre reconnaissance CFDT Retraités",
+    "publisher": "CFDT Retraités",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ3hENE51Tko2TTAxaDhpc1NJdVpiRkFvZWdnVGRnRUFNQWdzNEprY0JEZlNkcWxURzBWdUN6cmFSTldEOFBIWkpGcGpZdURWX2JSZjlyLS1tVHNtNGJFQnBZVnVRTjFsZnBRcjZEd25VY3Z0VzdrTm5BcDRHNXNGTllLYjZ1cmVwaTVzRFVHOA?oc=5",
+    "publisher_url": "https://www.xn--cfdt-retraits-mhb.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-05-29T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "2ff1995f671e6152657b",
+    "category": "technologique",
+    "title": "Maintien à domicile : les technologies au service de l’autonomie des patients - Bpifrance",
+    "summary": "Maintien à domicile : les technologies au service de l’autonomie des patients Bpifrance",
+    "publisher": "Bpifrance",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFY0dGRRbkNPdEl3cEJwUllHYk00TVMzaXd6b3FucHhGeGNJSDBkQm1DUVZZSGN2ZjdKYlpNMXRFdnJsTnVzRllVckdYdGVKNktYY2dkaWw1M1hlWVZFYVFmX1pKcHVZZGxMYjlITVhpaTVlbk9sbVZHbU8wM3VkU2VMSGdpeHVrYnRpdzJMbDVpQ1VIaUtTZVlYYnVDRmYzb1VtelEtR19laDktQ0lsdHN4cWxFTi04?oc=5",
+    "publisher_url": "https://bigmedia.bpifrance.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-05-19T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "928a51e715d266496c25",
@@ -5217,6 +6533,100 @@
     "first_collected_at": "2026-12-16T15:08:28Z"
   },
   {
+    "id": "6287f9d5e76db628607c",
+    "category": "technologique",
+    "title": "Aide à domicile : faites-vous partie des seniors qui devront régulariser 4 mois de cotisation ? - Capital.fr",
+    "summary": "Aide à domicile : faites-vous partie des seniors qui devront régulariser 4 mois de cotisation ? Capital.fr",
+    "publisher": "Capital.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX0x1TjB1cmp0eVFtNVVCZTRkY0VvQ3ZieExpNkY3UWR6VndUWnNGSllZWFdDQXFyVE5yWjhST0VibXBxRFVHc3c2eWpwVXNRRnNBSlRQTWo2bGI2NjMyZEJNUWtpZGV1VGRtWnJFcmc3NHEwbGp1b1N3QTcxT3FsYUp4eXYwWmRWTU5hOEljb1FIRzhmdDV1MkZzcU4ycWZUai13TnFVUHZsWDBud0lEV0p6bzkzWjI5TDFkMHh3RUNEOUoxNHBnRlRMODFpUXdXeUFJX0hfSQ?oc=5",
+    "publisher_url": "https://www.capital.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-05-03T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "980a1cc9228d8fe8f291",
+    "category": "technologique",
+    "title": "L’UNA BFC s’insurge contre le nouveau décret de l’aide à domicile et sur les financements de l’autonomie - maCommune.info",
+    "summary": "L’UNA BFC s’insurge contre le nouveau décret de l’aide à domicile et sur les financements de l’autonomie maCommune.info",
+    "publisher": "maCommune.info",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYV9JUFhHMXJPcElTS2Y5MjhzRmxNcXFQZURZOVUyZzRNa0NxY2VBVE1jMS0zWm9BTVdHenJzeW5nb08zLTc0Ql9ITFJtTEQ5UzNpZ0NnY052ZmJEQjhnMi1BRDJGMHlfSTl3b2dVVUpHM2tlYmdNSi1nelFPLTd6S2lkSk1vYkwySS1BVGJxdGpxbVVWc3RtXzdIaUw3UWpxTXBXMWJrajNzbmdrSU9NOTl0SlVCTVlQdkdVdklOUFdtVWJnYmF5YmVGUFNKV2hRazYxZGxYSFh6U2RyUHcwVTNR?oc=5",
+    "publisher_url": "https://www.macommune.info",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-04-29T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "2cd7a75626ee42667a6f",
     "category": "economique",
     "title": "Santé et action sociale : des tensions de recrutement persistantes, selon France travail - Le Media Social",
@@ -5264,6 +6674,53 @@
     "first_collected_at": "2026-12-16T15:08:28Z"
   },
   {
+    "id": "324adb8d78b6754dfb27",
+    "category": "technologique",
+    "title": "Aide à domicile : l’âge des particuliers employeurs exonérés de cotisations patronales repoussé de 70 à 80 ans - CFDT Retraités",
+    "summary": "Aide à domicile : l’âge des particuliers employeurs exonérés de cotisations patronales repoussé de 70 à 80 ans CFDT Retraités",
+    "publisher": "CFDT Retraités",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUHdpNl82N2pGVnFBS2hsVmZpQlRObWtGeFM4eWdEcDM0VHBsVXRoT0tvMmZQUjUzMFF1STVEYjJRdGltb3lGTXF0WHNQblFkbzliM21YbU91YXdtUzBnUDdiQlRVd3VxT3Y5Ym1jb0VZQzVQYnQ3eW5sdWFwZ1BsUHJGdmZZN3pDZkotM3pOOVJ1M0pqbWF4bXhIWWxEYUphNkIwM2ZFcVdHTWVNNFZEYjNlTEtXVkk5dDJhSk5KUFFnM3dKTWdoT1JB?oc=5",
+    "publisher_url": "https://www.xn--cfdt-retraits-mhb.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-04-19T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "a54fe589bbd312990f9e",
     "category": "economique",
     "title": "\"Je suis tombée amoureuse de ce métier\" : l'aide à domicile est pourtant toujours en panne de recrutement - ici.fr",
@@ -5309,6 +6766,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "d5a8304deb0735cddb7f",
+    "category": "technologique",
+    "title": "Aide à domicile : l'exonération de cotisations repoussée de 70 à 80 ans - Le Media Social",
+    "summary": "Aide à domicile : l'exonération de cotisations repoussée de 70 à 80 ans Le Media Social",
+    "publisher": "Le Media Social",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV1kzdkFENnlDb2g1T1VWZkJ0M1h0ZWdYeU5MbGlRTURTWmt1S2ljbS1QbHJTNEFxZXdIRHhnS3lKSk1vZ2NkdUEzSEJpaURhMTN0bDZnam44QzcyX3dJQy1IeWx2cTlKaGNZTEZUS1o4UF9hZHIzbUJHN0ExQkktRWcxdUh3UUVtQS01SnNBUElPdFJ4VU0wQjFCRmpwZVhN?oc=5",
+    "publisher_url": "https://www.lemediasocial.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-04-14T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "6e447629788d4e8baa85",
@@ -5452,6 +6956,53 @@
     "first_collected_at": "2026-12-16T15:08:28Z"
   },
   {
+    "id": "1567c518def6ae0c0b95",
+    "category": "technologique",
+    "title": "Un interlocuteur unique pour les services de soins et d’aide à domicile en Vendée - Ouest-France",
+    "summary": "Un interlocuteur unique pour les services de soins et d’aide à domicile en Vendée Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNanU5Y2Z4ZzZzQWplazVadVVuR1VkZEc5MTdyclNWUmNCMkt0S1Jyaml0M21taTlZemkwWU1yNlZvbmtNU0ZRRm1xZlkxU3dObWMydXRIRTQtWThTdUFtbFFXRXBwbTVmc2xLQkxiYmI0UU1ZbUZCZ3JLd1ZJQjhsenBBbFhOd3MzcXJJR0M0VWNZS0FlUWhFZ3VqbEpONUpBaXNfQ1Vya0MwRGJfak1RYXBtVU1CaWhldWJnaklYTnAyLVZCZExTWWpuaERPZmFFRzNtcmpmVzlFTzV2ajNpd0FqQ3RmUQ?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-03-26T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "15b8b2dc93faec08f3c6",
     "category": "economique",
     "title": "Santé, social, services à la personne : ces métiers qui jouent un rôle clé dans notre société recrutent à Clermont-Ferrand - La Montagne",
@@ -5497,6 +7048,100 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "168d11962311eac8c602",
+    "category": "technologique",
+    "title": "Crédit d’impôt services à la personne : ce que les familles peuvent récupérer dès 2026 - Cap Retraite",
+    "summary": "Crédit d’impôt services à la personne : ce que les familles peuvent récupérer dès 2026 Cap Retraite",
+    "publisher": "Cap Retraite",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMV9xRjV4QUU5VnhTS3hnRHNLeFNMY244TTFKZEdrV0xuZm9oRzBhTzd3eVY5cEdLVG9DNWlHN0xpdmNsYmlGWFlINHZHbHhsVExqcG9ZVVdXaFQyQWIyd0pKYXVXX0d0a0tmdWctV2tieTRrVDFzWEZPVW96MHVwTlFEMVNGOXNWWXJvN3o1bTRZZm04cUZOYTc2X0F6YjlsejdJeW53bzBoT0ktYUJIMmpKM01uMlpna1E?oc=5",
+    "publisher_url": "https://www.capretraite.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-03-12T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "e218fe999897d819f2f8",
+    "category": "technologique",
+    "title": "Aide à domicile : une \"complexité administrative\" liée à la diversité des pratiques départementales - Le Media Social",
+    "summary": "Aide à domicile : une \"complexité administrative\" liée à la diversité des pratiques départementales Le Media Social",
+    "publisher": "Le Media Social",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTEpYTTVOUEZ4SXltM1MyaWxOUjRydWhadEhlSklHNS1xSFUyT1ZxN0h4c1BaZmNzTnQ2UktJTDZ0MGt2ZFFuXzlCTTVueHcwQUhaWUlhTGNldXZJZ0FUcnpUc2s1NFozX0hfOGthMkNINXN5Xy1tNXBUUF9aSzdsSkdhSHphVlNLcWVjTVBWX1ZFNk9vYnhIVlpWUFBEOExlRmR3UzQ4dTBWeU1ieGV1WW9ma1RLZlR0V1NTSHhaRHFIbmZfbmxBWlA4RQ?oc=5",
+    "publisher_url": "https://www.lemediasocial.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-03-10T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "caf63d0b3792af4ff972",
@@ -5734,6 +7379,53 @@
     "first_collected_at": "2026-12-16T15:08:28Z"
   },
   {
+    "id": "49c1c007ffc2a3ce4e89",
+    "category": "technologique",
+    "title": "Un guichet unique pour le soin et l’aide à domicile - Agglo Seine-Eure",
+    "summary": "Un guichet unique pour le soin et l’aide à domicile Agglo Seine-Eure",
+    "publisher": "Agglo Seine-Eure",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdi1aRUdPdEczaDBOYnFWSlZLOTQyODhReEkzZ1ZlMmx2eWFNa0FYME1yNVdqcllFMENUODZyNDB2WWVIZ2xjMEhkZkhWenJqSFdhd0RRSm93Ml9oVGp5eVQwY3VoMDQzX0FXZjB4aTBiTWdpcGw1UmlDS19kWnpKelBCYy1yUQ?oc=5",
+    "publisher_url": "https://www.agglo-seine-eure.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-01-15T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "27d036cff5e768310d5d",
     "category": "economique",
     "title": "Femme de ménage, nounou, aide à domicile... Le salaire minimum que vous devez leur verser à partir de janvier 2026 - Le Particulier",
@@ -5779,6 +7471,100 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "67ca07851d486d5c77d1",
+    "category": "technologique",
+    "title": "Aide à domicile - Pourquoi certains services de soins pourraient disparaître - Actualité - Que Choisir",
+    "summary": "Aide à domicile - Pourquoi certains services de soins pourraient disparaître - Actualité Que Choisir",
+    "publisher": "Que Choisir",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRE9VT0Vka0x2dlVHMW1zcXRPUW8zSDEyNG5vWWFmWXZPeElHejN5Y0FMQ0dGdXMyTGE5LTRheldEdE9XOUhRbmdVRGxZQk96VlVwT2ZaNkFjUzBJR1NhYWhMN3JVVGdmb2ZmTHdFVGJzaFhmLWdpdjRCeVFzTTVJRVduX3FRZHZLSnJ5bGNyRlZRczdIMGJHUEJuUXA1RXdfeU1YbHVldjhPR1BOOUd3Rnl6RURpMlpJUW5CTg?oc=5",
+    "publisher_url": "https://www.quechoisir.org",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-01-09T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "6413644670abcf691f32",
+    "category": "technologique",
+    "title": "Ménage, transport, assistance administrative… Il a créé sa propre entreprise de services à la personne à La Flèche - Ouest-France",
+    "summary": "Ménage, transport, assistance administrative… Il a créé sa propre entreprise de services à la personne à La Flèche Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQWXBWMzdiVFU3azlOUUV5RkxBMjBGSUlZU1JKZmNzSHVMTzQ4WlE0XzN6b3hZaW1UOFRpQzlJTmhhMlNiVU1lM1BxQmZLN3lqTkJGcmNSemZvVE13NDZ6dzZfc29LTy00ZnhpaTNJOU5GZnllakVaTHRXSHJOc2g3elBQWE1ITDdib0l0X2NydXA1MWxlU0pQaEhGU2k5UTlwQnY2R0djUVNORDBhY1NFNVhYdFZGQ1ZwQTFMbHowRkNVOHpxbjBHeWpTekRXZFQ0UGswZk9FY25pQjFUS3c2LXZWUWh3TktadWpTdUdKd0FDSWJmZFZrdmRZaGkxcUFhZVVYZ3IzV2p4dzExQ0J6WHJ1S1BDOXUzOGhmUloxUDBMSEE?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-01-09T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "65a9463446f5e29a7b2f",
@@ -5828,15 +7614,62 @@
     "first_collected_at": "2026-12-16T15:08:28Z"
   },
   {
+    "id": "16286155263f41221cf6",
+    "category": "technologique",
+    "title": "Aide à domicile : les tarifs des SAD non habilités à l’aide sociale peuvent augmenter de 2 % - Le Media Social",
+    "summary": "Aide à domicile : les tarifs des SAD non habilités à l’aide sociale peuvent augmenter de 2 % Le Media Social",
+    "publisher": "Le Media Social",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWNHVFFYbWl2M1cwbTNPeUNMXzBlci1HVUlKQ25jWmZjYXBUbGRFcUJhbjlodEh3V2Vyd3p5aG01RkkxSEVzd3p0RlRKQ3Q1TENLcEl6Qkt2ZmpqT08yQ1RGUGxROE9UMVhzQWRuUHh1eDMtZlNWY1pNbkk0SWdzVDFMVm9FcnpzdGFQaDRuLTJDNjRRLUtxSm9wUHFfVUlIaERyRU9Fb1VrNF9lWTl4N0MySENrcjdK?oc=5",
+    "publisher_url": "https://www.lemediasocial.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-01-06T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "254920e0c6da622d21e8",
-    "category": "economique",
+    "category": "technologique",
     "title": "Services à la personne : l'IA enthousiasme, mais peine à s'imposer - Bpifrance",
     "summary": "Services à la personne : l'IA enthousiasme, mais peine à s'imposer Bpifrance",
     "publisher": "Bpifrance",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMU9HTTllWnVDeWUzNHU1MWF6aDFHVzV4OTA0bS1zR1FVS0xqTjFoNUNkUlRLRFR0UGQ3dDRDWTN6ekRvUUx1Szl2eFFDZ19JdGxJaVhobjE1S0NhcjI4WFM1X3dZeE9TVlJZYmtPcTVoMnE5NVl6QjdNSDJuMXdRdEt1enNVYnRPbnZTTXlsNWlQUDc0b0Q0M3FKeEJvNnhkODlfcVItdS1GZw?oc=5",
     "publisher_url": "https://bigmedia.bpifrance.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28SMIC%20OR%20inflation%20OR%20recrutement%20OR%20vieillissement%20OR%20financement%20OR%20%22pouvoir%20d%E2%80%99achat%22%20OR%20%22co%C3%BBts%20salariaux%22%20OR%20p%C3%A9nurie%29%20%28France%20OR%20Occitanie%20OR%20H%C3%A9rault%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": "France",
@@ -5873,6 +7706,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "75f595288d0cfc2fa5a3",
+    "category": "technologique",
+    "title": "Services à la personne : une IA focalisée sur les cas d’usage, la recette du succès - Le Media Social",
+    "summary": "Services à la personne : une IA focalisée sur les cas d’usage, la recette du succès Le Media Social",
+    "publisher": "Le Media Social",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYnN4MWZWUFF0bldDUjhEVzQyMEZlMEMzSzluZUJNbktPbm5uX01Ja1gzYl9qWmVEaERFOVFGUEUyd0drVERDem5sVm5EWnR0andVbHdPaEhNa3FmRVBZT2gya04xbF90Y0R4NVZ3N1AtZUloOXlpa2VZN1VSMW1adkJuU010RHM0OFp5M2RVNXlVRnZWTmI5UHVoUmYyb2hrRlhqWFpYb1RYeVpwRUJFNnVpR0J0dw?oc=5",
+    "publisher_url": "https://www.lemediasocial.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2025-12-01T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "b4d6c11509d734c4f2f6",
@@ -5967,6 +7847,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "0c5284b0e9aab0d09e7d",
+    "category": "technologique",
+    "title": "Vers une transformation des services d'aide à domicile en équipes locales et autonomes : résultats d’expérimentations - Caisse nationale de solidarité pour l'autonomie (CNSA)",
+    "summary": "Vers une transformation des services d'aide à domicile en équipes locales et autonomes : résultats d’expérimentations Caisse nationale de solidarité pour l'autonomie (CNSA)",
+    "publisher": "Caisse nationale de solidarité pour l'autonomie (CNSA)",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUy0xNVJvOUJBTzJ4SVBDVk5ibHhnMEdZa01SMjRhcmgxOVNBbUVzRTFZUHU5LXNEdEdHX2FXSUt1NUUzVEwxSjY2WGRYRXA1R21fcTM5XzVwV1hTa2JTNWpSWmlpYkd1ZHNzRElJSEpVSHNUcUg1RFhkZTFMU056SlZrYlI1Ty1CRHIxRk16a3Q1MEJlVW1Lakhfek4zVHozODhsUjhpVFlkenNBdGJ3Wnc4eEI?oc=5",
+    "publisher_url": "https://www.cnsa.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Blanche — officielle",
+    "territory": "France",
+    "published_at": "2025-10-06T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "272e56b2a1859b2b32e3",
@@ -6155,6 +8082,147 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "693c8b2479213e5ac97b",
+    "category": "technologique",
+    "title": "Aide à domicile : en 2023, 22 % des SAD ont bénéficié de la dotation qualité - Le Media Social",
+    "summary": "Aide à domicile : en 2023, 22 % des SAD ont bénéficié de la dotation qualité Le Media Social",
+    "publisher": "Le Media Social",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0tQTngzTU1qaFpMUkwweUFabmJZbVBYR0k2a0h1R3pSSDNxdWl0c3VpZkRnTWdqN3NOcU1kczlmclJJU2h3SmxvY25KS3NQM2pFZkwxZHVaOG0zd3dFQzBXV2VEMGhuWUVYdV9zT0xLZEtyTWdMWjRqSFpWdWpKY0lrWldsWFVfV3p2UmRLa0pfWlF4ZU9BREd5Z25WWnFDQkY0dmZwYzVsb1E?oc=5",
+    "publisher_url": "https://www.lemediasocial.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2025-02-27T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "a84eba6c578ce0f1e469",
+    "category": "technologique",
+    "title": "Tarification de l'aide à domicile : \"Ce n'est pas un échec\", selon la CNSA - Le Media Social",
+    "summary": "Tarification de l'aide à domicile : \"Ce n'est pas un échec\", selon la CNSA Le Media Social",
+    "publisher": "Le Media Social",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGxRNzR3T21QRTNLMVNtVmpsOFo5bEV1ZXd4VFJFNkREa0xSWTdRWlpPT1k0ZXJvOE9yNTMyZDRWZ2U2cWdoRkZVQzhlUFhnek1fOUY2bDhUUnlzalhRNmRFaTZaZVB4d1RxNDhyN1psMjdfZS00bDlIWlRabjd4ZVg1ME1JYzRReEtLMi1UcEUzdlpqV2VWWGN5aW1rTEhBYy1KbzZlYWE?oc=5",
+    "publisher_url": "https://www.lemediasocial.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2025-01-29T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
+    "id": "0462a881487a379321eb",
+    "category": "technologique",
+    "title": "Services à la personne. Fin de parcours pour Bulle d’autonomie, à l'origine d'une application pour soulager les aidants - Ouest-France",
+    "summary": "Services à la personne. Fin de parcours pour Bulle d’autonomie, à l'origine d'une application pour soulager les aidants Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQUEdaU0JDUUN1QnpCU3Fwb1gyZXVaTnZWMGNDN2Z5aUt2RXhDbjNmRGRsN1N0MWZJZ054ZzkyWFlESUl4dXNyM3FQNVd2MGYtNTJIQ3UwTTFJc3MyQjV3cERCVDhsYi1XRi1KTU9WaEIzQ2FZSWJ2ZlJLVGozdlZvLXBPNWdrS2ItNDFKbG10LXBGbXlnX1ZTQ2M1eWUzQnlxbGI3UTZLTEQ2MlgwSkIwU3Q2QXlFUmREcUpMbldsTmdCQkY1T2FEVmF0bnVTN1dDc0U3QVNXZnFDY0sxTzFtUkhKWFYtUkNLZW02V2pDcm44ak05dU96OVJra1l2RVA4TFVzbTF0SGJrREx1TFZ5ZUlQWHI2UTNKVTJ4dVNZeUpLd0ZYbWhfdmQ1ZEtlMVJDWjhqQ3JtR3g?oc=5",
+    "publisher_url": "https://agence-api.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2024-10-31T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "9ea851381a340ab43bfe",
@@ -6439,6 +8507,53 @@
     "first_collected_at": "2026-12-16T15:08:28Z"
   },
   {
+    "id": "de732b237079860d3a53",
+    "category": "technologique",
+    "title": "Réforme de l’aide à domicile : « C’est du grand n’importe quoi » (UNA) - Ash.tm.fr",
+    "summary": "Réforme de l’aide à domicile : « C’est du grand n’importe quoi » (UNA) Ash.tm.fr",
+    "publisher": "Ash.tm.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeUx1ZHlGUVVMeVFBYjdqYW1aNjQ0dU4wRDNTM3RrdWxYODBzd3QtcHdiaGttUXFHRGRWaE5xY29RYWs0alNhQTcxT2dFWmo4OXptNXZWWDl3Y0RyV0VZRjVjYnM5S2dhRVBBUEgwLUJBbzQtNWtJZnVaUFN6Xy0wR3ZEcEZYazBmUko1SFkxenBhZzJoLWZzOENtZXZkQnZ4bzNtUG5Kemx4M01QWWhTLQ?oc=5",
+    "publisher_url": "https://www.ash.tm.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2024-02-05T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
+  },
+  {
     "id": "06ba46b7f69da23a1399",
     "category": "economique",
     "title": "Attractivité : l’ADMR déploie son « Académie » de formation - Ash.tm.fr",
@@ -6484,6 +8599,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "de386e5232e946b4b3c3",
+    "category": "technologique",
+    "title": "Aide à domicile : jusqu'à neuf heures par mois consacrées au lien social - Le Media Social",
+    "summary": "Aide à domicile : jusqu'à neuf heures par mois consacrées au lien social Le Media Social",
+    "publisher": "Le Media Social",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbldPU1VoT2ZWRU5WV0VQM2pPOVA5cVFydTVyS1NhZDdHTGFBV2JjMThuTUZEUDVUSjVoSFp2S3RObkFodEFpekZxR2dYallJUDNFMnVtZ2Fvc2xJbGFSN1lsNUJLcVFybW9Xb0tldXBlOTlobWdrMmJwYmhwRG5FOFJ1R1NDcEZwTFFJdlNuYUlNX0h6SG1NSG9lb0h5eHRuN25KM3pnZElCdw?oc=5",
+    "publisher_url": "https://www.lemediasocial.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2024-01-09T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "84e546be082b98069dc5",
@@ -6625,6 +8787,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "9ee43ffc43af364923bf",
+    "category": "technologique",
+    "title": "La réforme des services d’aide à domicile est lancée - Éditions WEKA",
+    "summary": "La réforme des services d’aide à domicile est lancée Éditions WEKA",
+    "publisher": "Éditions WEKA",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVmFoREs4bTF4OWh4UjhhWDlDaExOU0VZN3h6dDNUaHI3eTljdV9pNW5TZUVxbFZhbDRUTm9TSlVFM3Y4bHdfSkhGU29nX25EaHNfSENwc1Riek5pZGExTlU4dFBZMERhdnpBOEluVWZ3bm5SUjhuaWRvdVAxVVJwVmJjdDdaY1JwMk9oeldhUmJDcUI5NkNKckJzMkk4ZmZudGRxTkFCQWNmNmRNNm1HMTdiLXA?oc=5",
+    "publisher_url": "https://www.weka.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2023-08-30T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:58Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
     "id": "c0400dc4688d114418d7",

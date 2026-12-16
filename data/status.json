@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-16T15:10:22Z",
+  "last_success": "2026-12-16T15:10:58Z",
   "categories": {
     "economique": {
       "last_success": "2026-12-16T15:08:28Z",
@@ -32,6 +32,17 @@
       "feed_name": "Google Actualités RSS (indexation publique)",
       "items_received": 50,
       "new_or_changed": 49,
+      "limit": "Le flux agrégateur fournit des métadonnées ; aucune vérification intégrale ou source sociale."
+    },
+    "technologique": {
+      "last_success": "2026-12-16T15:10:58Z",
+      "sources_consulted": [
+        "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr"
+      ],
+      "errors": [],
+      "feed_name": "Google Actualités RSS (indexation publique)",
+      "items_received": 50,
+      "new_or_changed": 47,
       "limit": "Le flux agrégateur fournit des métadonnées ; aucune vérification intégrale ou source sociale."
     }
   },
