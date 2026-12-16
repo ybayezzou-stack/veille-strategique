@@ -1,5 +1,52 @@
 [
   {
+    "id": "c01696b99819a2f35aaa",
+    "category": "reglementaire",
+    "title": "Virement du fisc en janvier 2027 : ces Français pourtant éligibles au crédit d'impôt ne toucheront rien avant l'été - Maison & Travaux",
+    "summary": "Virement du fisc en janvier 2027 : ces Français pourtant éligibles au crédit d'impôt ne toucheront rien avant l'été Maison & Travaux",
+    "publisher": "Maison & Travaux",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPdWxsY1dRdVo4b184UnhMTzBrWXV0czJtZzdfbkVVVzZFUXd5TlBYM1lyOWlaeVRKc1RhQmRIYmlZSElUS2k2Vm14eDgzcUx0bVFiT1VtXzNPYTIzdUZUUDFNZjhmbHY5UGRNU0ZHVHNJYWhJaklvRFV3Q1JsWUFNV05tVGVONVFiTTJCTC1XelBhdnBJUVZxdkFXV0hzTHFIYThMcWlrblBQSnZQelpvbk1RN0Jyd0o1UVY0Z0czYXBJcHplS2VIT0Rqa2N5VUppbXBYaW42ZXI1dUhsY0VCVW9XbFZyZXpWT0VUdnAyLUlZODJVZ2xXVlAyUVRHZzNl?oc=5",
+    "publisher_url": "https://www.maison-travaux.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-12-14T16:30:29Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
     "id": "1da08078f1a17668f008",
     "category": "economique",
     "title": "Services à la personne en Île-de-France : une demande… - www.cci-paris-idf.fr",
@@ -45,6 +92,805 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "05dfec41ab5960cd5285",
+    "category": "reglementaire",
+    "title": "Réforme de l'APA à domicile : ce qui change au 1er janvier 2027 - Aladom",
+    "summary": "Réforme de l'APA à domicile : ce qui change au 1er janvier 2027 Aladom",
+    "publisher": "Aladom",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOcnpVX0ZOcGdVLTFoenU0NzhiVzdaNHVMTGZBZ1RJcGlobUdhTkZjZEtISVFuZUo5RzR6eUYwdFVFY1kwU2hMeFVQSWdzajNhNll1bmNFVUc0MUFFLTZIeXo0YlNYWnQ5QkhFaTNaa1o1R0laaFNNTFJNQVlSTlVfYk5jRWdpQ09LVExjbTFZUTNYNkJBclBNY0c3RXlWR3BWdmF6YkQyQWV6QThwb3NIa2pxaFFRRURyZlRSSXIyTDlUQkd0MXpaVGk3SW5FeDEyeW9yaEJHVWo0RE9ndDVXZ3p5WU5QZ0RLaVNISEhSNll6eTUwWmVLWjdNRWY4dHQzZkcwclgzcnNVaDB3RGxESGs0MDZ6bkNma0E?oc=5",
+    "publisher_url": "https://www.aladom.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-09T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "c2b59644da81abfecb49",
+    "category": "reglementaire",
+    "title": "Aide à domicile : plus d'un Français sur deux pourrait y renoncer faute de moyens - Aladom",
+    "summary": "Aide à domicile : plus d'un Français sur deux pourrait y renoncer faute de moyens Aladom",
+    "publisher": "Aladom",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaFRpd3dpc3dtS2FuMk1kUnpDWmNtU2t2bWRVS0xRcmQ3akFmZ1g1NmFKV2RGMW1Gbkl6YUM0OEFTQ3U2N2NDSzhhVGxRMUZ1aVpkRUQ3cEhBNTJTN290RFNGREoybERtWHVIdXpUdlAxVUVocXpzSmIxSTVKLWtQb1R4Q1dXa0FmWWxiTkxnUzZtWTR1U21mS1UxT1NadDNFQ3RyVVlGeXdwQnB2bS1xQ2wtbV9pNnBJa0ZnWGlyS3JBU0J4Mlg1dC1hNUxSaXM?oc=5",
+    "publisher_url": "https://www.aladom.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-12-07T11:00:29Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "ef897ef921e2e84dec97",
+    "category": "reglementaire",
+    "title": "Allocation personnalisée d'autonomie - Le reste à charge va augmenter - Que Choisir",
+    "summary": "Allocation personnalisée d'autonomie - Le reste à charge va augmenter Que Choisir",
+    "publisher": "Que Choisir",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmxHcUdwbF9fbnZLRlBmOUdQcWY2OF82ZHBsdW56QVZoWEVTeEwwRWhhRnoxZk5USlcwdWl5aU9VbkdsRTRQdndKUFplaE4xNEJJTDA4TFRCQV9CbVpzN1p0UHB1aThhOFN2aURWRW84VFhLek1pd2lmRGRGaUdxVXhTcTExR1JMdzB0U3FCQ1l2ZEpRQ1BWYWU2M3NUQVNDY2FlZWFFaWREeElVWjZKa2YxWQ?oc=5",
+    "publisher_url": "https://www.quechoisir.org",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-05T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "90aa6f189a9b2649c0b5",
+    "category": "reglementaire",
+    "title": "Crédit d'impôt emploi à domicile refusé : comment le calculer et le récupérer ? - Reda KOHEN",
+    "summary": "Crédit d'impôt emploi à domicile refusé : comment le calculer et le récupérer ? Reda KOHEN",
+    "publisher": "Reda KOHEN",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMUE3U3ZHaHk1emxRX0RxVENHQ2NSdE5la0NROFFfQjNKZWZxYU9jNHdCSkJwX1gzdWVxUHlpdFhnUml3MjF0N1NSbGY0Q2pyWHlDcUM1UnU1YjhPTnRUSlpQOUVDdUF4ZUh3Vk1KY0VneG5JanFuYWNJQzAtUTlWam5XdkhGWFd2NTVBejB3M2FPM002RnRR?oc=5",
+    "publisher_url": "https://kohenavocats.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-03T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "1ead753696e99baada84",
+    "category": "reglementaire",
+    "title": "La HAS au salon des services à la personne et de l'emploi à domicile - 1 et 2 décembre 2026 - Haute Autorité de Santé",
+    "summary": "La HAS au salon des services à la personne et de l'emploi à domicile - 1 et 2 décembre 2026 Haute Autorité de Santé",
+    "publisher": "Haute Autorité de Santé",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWtTdHJBRW1XWFhpa2xmYmRMVC1ac0NkX2k3ZnJ0VEtLT0lsVUxVOTBvXzVHRTVTWHV3U0cyRzJVNVdfQm1OVVllaVpLNlpBb1kxVjYzNnBUVkR4NDdnU09nWEhVNHZ6cDh2UEtpTTNMZVliOUY4QVdsbk80S1phd0ZGVzZZRWc0aUtwQVBZSmpYNXNDNWVyZlp0LXYyRVJ4QUNyWkRkRktPUm41NjMwNTAwdVVjYnhFZnZabENJNjNULWFkM2licHpZTHY?oc=5",
+    "publisher_url": "https://www.has-sante.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Blanche — officielle",
+    "territory": null,
+    "published_at": "2026-12-02T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "7a6c3f1c3a35e7a11eab",
+    "category": "reglementaire",
+    "title": "APA à domicile : les bénéficiaires appelés à payer davantage en 2027 - Le Media Social",
+    "summary": "APA à domicile : les bénéficiaires appelés à payer davantage en 2027 Le Media Social",
+    "publisher": "Le Media Social",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDVzY2hJcFFBU0psU2FCZnFmVUNiamdxR1Frc21mSEt1MzZqM1BTa3hBMVkwYkxmMHlPTzA0eHZVaVBBODRsTkN0N2dMOGJXa0tPc0prQnBZMzBmZXJuX2tCMGxPNUtWYWptQ2RPaEtJbmhwUWhMeTQya1ZrN2JNb2JjTXJQWXZ2SVZDLWV0ZnM1b0tnQ0tHYXhKc0VqZDhWMFV0cQ?oc=5",
+    "publisher_url": "https://www.lemediasocial.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-01T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "f8a947b790b42158465e",
+    "category": "reglementaire",
+    "title": "Votre enfant a fêté ses 6 ans en 2025 ? Ce détail sur sa date de naissance peut encore vous donner droit au crédit d’impôt jusqu'à 1750€ - Maison & Travaux",
+    "summary": "Votre enfant a fêté ses 6 ans en 2025 ? Ce détail sur sa date de naissance peut encore vous donner droit au crédit d’impôt jusqu'à 1750€ Maison & Travaux",
+    "publisher": "Maison & Travaux",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeF9EakdzOHE2dGRPUjFnQTJIT2dxaDZyU2dZbjN4bEtNRDhRZ29IbC1PRDFpVWNDdFM4eDl4MURRbC1rMjQzU2tEcFo3SlNXTENTZGJ2MnUydWxvd2FRaDFFeXpqdUU4bDg4ZzJUWGI2V0xqYVppbHlQTXlTX1VBaGtjdExhZlRCaXR5YWx6VTM4VUkzMkwwejhMa3NucE9PVmw3M1J2LWhXRDNTZ25zMEtRbW1wN1djb2NjUkl2TnViczJwVURuSHF0Sms1Mi0yLXJ1OTNfdGY?oc=5",
+    "publisher_url": "https://www.maison-travaux.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-01T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "5ef76b6744748600b010",
+    "category": "reglementaire",
+    "title": "Ce crédit d'impôt de 50 % sur les cours particuliers ne vaut qu'à domicile, jusqu'à 12 000 € de dépenses par an - Magicmaman",
+    "summary": "Ce crédit d'impôt de 50 % sur les cours particuliers ne vaut qu'à domicile, jusqu'à 12 000 € de dépenses par an Magicmaman",
+    "publisher": "Magicmaman",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaS1RS0oyQ0VUYmZsaVFCZjdWZkNGbFZhOVpST0syaGJ5di1hVThnSUIyYlRnMkp0VTlNMFlsR3N5djdmRmpkLUZRRHI0S2RmR0ZJTHR0Z2ZJaUc2V3BJRFU4Z1JIbTNRSmRtN3MwdVpoX0F4QTdjODE1TEFZdm5Lb1dZdlI1cmtmVWVpd0pQVERraU9tN29pZnBObklBUWJCNDdvUDlOd2ZpV1hydEF6cFlRODRyMVBaZFNrTy1MbzRodTFOXzMxMDNaR3JJUnd3YThad04tbWxyMmRDMjJDUkNqa3I?oc=5",
+    "publisher_url": "https://www.magicmaman.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-30T10:30:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "0031a81c4191659bd7c5",
+    "category": "reglementaire",
+    "title": "L’alourdissement du reste à charge pour des bénéficiaires de l’APA à domicile est acté - La Gazette des Communes",
+    "summary": "L’alourdissement du reste à charge pour des bénéficiaires de l’APA à domicile est acté La Gazette des Communes",
+    "publisher": "La Gazette des Communes",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQNTNCbTNRNkVuRGRnUlpPaHZ6ZmlpRlZrUXV4ak5pSlN6bkZWTW9HQ3BsVkxiaFJ4MU82Z0VFY3JEYWxHTE9Dem1MRXF3dy1EV3JCck92RnVOdjhTeVdCYkRTR0ZJWXpTUmxTQUpfWnc1bGphNnBGZGRMTjItRUw4X2x4Y3g4R3pvWlNxQ1BaQ21ObXlGYTlBa0x0dkZjQzJwLUR4a0FjNmNld0g0dkVNbW9wdlFrbmtWUko0blB4TTVSVFZJTUg5bVJySHJlWGxPMjBsYk1UTVlvel9rZzhVWHZSbE9TSEVvYzQ2VmFwdG9yVEx2Uk5aS1I3ZjFwZHgyOGp4R054Qkt6dGt4bFJsZ1JvUHNHdXdrR2YwSUhZVEg1X1Y2QmtwRw?oc=5",
+    "publisher_url": "https://www.lagazettedescommunes.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-30T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "8a273581b133a7bf7171",
+    "category": "reglementaire",
+    "title": "Budget 2027 : le maintien à domicile des personnes âgées menacé par les économies sur l'APA ? - Aladom",
+    "summary": "Budget 2027 : le maintien à domicile des personnes âgées menacé par les économies sur l'APA ? Aladom",
+    "publisher": "Aladom",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd3d4SUNDOWV1bV9TSXBqUXVBczlpOEhfeVV3UHBHZWpXWEIzdmd2VUhqVHRhMXhvMVZWUFZrVFY3R0YtS2Y2dkM2UjdyN2Y1S3U3OXpad1UwRFc0ODEwVERYY0FjUFBUbDFHOGJLU29PZm1SSDRtcEo4cTczbzJfYV9URHp0a0VqUVFTUU85bVRpN21nNlAzZV9zQzFaVVdOUG0zTV96Ny1vcVJfQzRsZUNLaEVRWmlJYm5pcTNfZDIybzVKejAwT1JUV0Z4Yk1RTnV3cTUwZjE0TVZW?oc=5",
+    "publisher_url": "https://www.aladom.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-30T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "2966f7c0dd6307b4b241",
+    "category": "reglementaire",
+    "title": "APA et TVA : les conditions d’exonération précisées au BOFiP - L'officiel des métiers",
+    "summary": "APA et TVA : les conditions d’exonération précisées au BOFiP L'officiel des métiers",
+    "publisher": "L'officiel des métiers",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaUQ4ZW1yaGNTSzJmTERHcnh5LW5COU12V00zbWtZZGNKY2ZoSF9uTnlLRXNjS2VyMDdaTGdVYlg2dlEyWmtwSUw5MmNfWGplZ29IVXRlYWVJWXJrV293Z2pORXM2SW9BT3Y4QkU2cm5XYm04dHp1WjRVREF5TkF6eEVYUzlNTU1DMnc?oc=5",
+    "publisher_url": "https://jurismetiers.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-30T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "12257cc857598934d097",
+    "category": "reglementaire",
+    "title": "Emploi à domicile à Paris : Le guide du crédit d'impôt 2024 - Presse Agence",
+    "summary": "Emploi à domicile à Paris : Le guide du crédit d'impôt 2024 Presse Agence",
+    "publisher": "Presse Agence",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZGdJY0xuLVp3MUEyalA0MkVod2hUYkttODVmTGFCeVNGZXFXd291RlRuTlBmUmxWU0JrZGtwSEc2dk1oRWQ2NXVTVVJVUUtCMzFLYkI1N0JPdnVKNHJBS1MzeDhKemZZX01ScEFMWDQwS09lSjNxaHRHZVRySVpqSktFc0NQLWVEcDZYYVFTVHNiZkpJTUcxZzhSb1Y0SFE3OG9waklVYnE?oc=5",
+    "publisher_url": "https://presseagence.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-28T08:07:35Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "c97ad2d01f7817609a5e",
+    "category": "reglementaire",
+    "title": "Services autonomie à domicile : la réforme progresse, mais les questions demeurent - Le Media Social",
+    "summary": "Services autonomie à domicile : la réforme progresse, mais les questions demeurent Le Media Social",
+    "publisher": "Le Media Social",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTY1UGR5cW1SZzFIRHZKQkVod085akxFcVkxVkx4VXBsNE42czN0bktxcUtlcjRWR09ESGNrbmVPUVVXTzlQOU80U0gzNDIzRTNwQ0o3YVVNblg3ZXBKdVFSWmloNXpYSTFTbC00Z2dqTUplRHl6aUNfRFI4X283Nkl2RU8ydWN6VlREc1FBaUpBaWYzMjgzcFlYNkIyX2gxZFhkTmV0Zk5mNVFxV1hsbDV1YklEZw?oc=5",
+    "publisher_url": "https://www.lemediasocial.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-26T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "86eddd2b707fcf4ba890",
+    "category": "reglementaire",
+    "title": "Salon des services à la personne 2026 : un nouveau congrès et un Grand Oral avant la présidentielle - Aladom",
+    "summary": "Salon des services à la personne 2026 : un nouveau congrès et un Grand Oral avant la présidentielle Aladom",
+    "publisher": "Aladom",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXMzNkdsQ0dZV194b2VucmxTMlNWdlNPVVJiaWc0ZjU1Sk51cGo2Mk1BT3FSYlBOU2FjeWpBQktfcThwbXBIb1NSRF8xSkFnRGp5eVJUaWNTaFNZenNOdnk5Z0VTS1dDSDVaNW9vYkd6ZTFMOFNsSXlEU3Rfd21oOE96VVNTandlYjhKUFJueGhlN0tSSzFIYWdNMGNBQnBkMVVVRFlQWXIwRS1fZk9PanZ2ZEQxVGNmek5BSlgyaWxHVjF2bDFtQktlOEs0REVWUzg1bVMyUHBkb05MaUwtci1hWVdNeEhX?oc=5",
+    "publisher_url": "https://www.aladom.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-26T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "dce1249751a6d8ebe950",
+    "category": "reglementaire",
+    "title": "Cyberattaque chez Opco EP, un acteur majeur de la formation professionnelle en France - FrenchBreaches",
+    "summary": "Cyberattaque chez Opco EP, un acteur majeur de la formation professionnelle en France FrenchBreaches",
+    "publisher": "FrenchBreaches",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGp5bm5ORVNXa1pWLWxKSXhDRUlkQ0xNUkhhMVVPcUhlVFhGbDRvLUFfcWxOUWRhRHhiNUg3RC1FdTJEaklHZWRTZ2dyaXlDb29SQmF1WVFsWEV1eVhlTndaZnB0cmwxRDh6VEFZOG1JbXd5MU1LN3RzSGw3WWdaQjNhTTZ2WnUzQ3oySUZ3VFJ2MDlqNlljWm9iblVZdw?oc=5",
+    "publisher_url": "https://frenchbreaches.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-11-26T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "2f3b9231c06f18467482",
+    "category": "reglementaire",
+    "title": "Avance immédiate du crédit d'impôt pour l'emploi à domicile : de nouveaux bénéficiaires ? - www.weblex.fr",
+    "summary": "Avance immédiate du crédit d'impôt pour l'emploi à domicile : de nouveaux bénéficiaires ? www.weblex.fr",
+    "publisher": "www.weblex.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS1FsMTB4eVlJMlR2WWxYbDNJTUZHMElfSWI3YjR5XzdZWDVGZU9mMWZya3JlbVBfT3ZkWlZhSS1BQVFQUW5WdFdnOUpFbDY5V2RJSl93RnlnOXRpaHJPNmVCdTdMZVFocmMzTUNKN0RBRnp2S0toa21OcUdVd1Jfa1hlbzVwWFk5NXEwUjBZcFVqbUJjaW40bzd5RFpYYXhVanM1ckg0d0ZHa21xY1p3UklkWW1wcXNESlBPQmxHX21yQQ?oc=5",
+    "publisher_url": "https://www.weblex.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-25T14:17:10Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "d4d2bf2639608d6c03c8",
+    "category": "reglementaire",
+    "title": "Agrément services à la personne : conditions, auto-entrepreneur, déclaration Nova et recours en cas de refus ou de retrait - Reda KOHEN",
+    "summary": "Agrément services à la personne : conditions, auto-entrepreneur, déclaration Nova et recours en cas de refus ou de retrait Reda KOHEN",
+    "publisher": "Reda KOHEN",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORk9id2NIcjdnRVVVZmJRLXF2WVExbzB0SGZMaXN4VGRzTjlISVc4OEI0MGhBY09wTUpTUXZkRkZodkNJZlo2eHNwdTkzWi1fVmVaelgtdGJ2TndRWkRrYXd4bDRhRlJBQ1FId3l0X0xZTERrdGFaVElPZF9md2RLQ1c3WEttMXhuVUc4WWVEdjRoNGozbEEwMDVzZnI1M1ppNnFkNDJGc3hzdjZNdThOYnlEU0pSUQ?oc=5",
+    "publisher_url": "https://kohenavocats.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-22T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
     "id": "8f054dbfaa0b56be03b5",
@@ -94,6 +940,241 @@
     "first_collected_at": "2026-12-16T15:08:28Z"
   },
   {
+    "id": "06b5bfa16f7915189c9d",
+    "category": "reglementaire",
+    "title": "Niches fiscales : la Cour passe le balai - Deloitte",
+    "summary": "Niches fiscales : la Cour passe le balai Deloitte",
+    "publisher": "Deloitte",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb0lfR3l2bWJwajlNVlgwVG5XNUFnSEtWaTc2Undlczl2LW9OTVhRckJtYmhBZXdnaFZxbFQxcVBMc0NLZVpibDZwc1h3bnJneFlwcnVpMDlHYzg0VU1sY0dZeXYyQkxsNi0teGJ1ZXc5TnBUSlpJZGJsSVBubjlpdDRpeGFPVUZsNEY1ctIBjAFBVV95cUxQb0lfR3l2bWJwajlNVlgwVG5XNUFnSEtWaTc2Undlczl2LW9OTVhRckJtYmhBZXdnaFZxbFQxcVBMc0NLZVpibDZwc1h3bnJneFlwcnVpMDlHYzg0VU1sY0dZeXYyQkxsNi0teGJ1ZXc5TnBUSlpJZGJsSVBubjlpdDRpeGFPVUZsNEY1cg?oc=5",
+    "publisher_url": "https://blog.avocats.deloitte.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-18T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "af688abcadadd9750c3b",
+    "category": "reglementaire",
+    "title": "15e édition de la Semaine de l’industrie - DREETS Nouvelle-Aquitaine",
+    "summary": "15e édition de la Semaine de l’industrie DREETS Nouvelle-Aquitaine",
+    "publisher": "DREETS Nouvelle-Aquitaine",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMm1DR2VUcWVWX2pubndKalFIcVdoRk1waExEc0t5TFZla29Fd0hCdHh1a2RxT3NaSXg2Sm5ZY3BrcHdtVXZKa2hDeWYwLW54Smt5TnJhYVQ0VG5SNzhPcVEtWGtha0Zxc19zTS0xcjFJVV8xekVhWnUzTDBLQTMxcU4yVHFWUm9yWlE?oc=5",
+    "publisher_url": "https://nouvelle-aquitaine.dreets.gouv.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Blanche — officielle",
+    "territory": null,
+    "published_at": "2026-11-16T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "e85dda4e0c3118794873",
+    "category": "reglementaire",
+    "title": "Services à la personne : profitez enfin des 50 % de crédit d'impôt 💶 - l'Essentiel media",
+    "summary": "Services à la personne : profitez enfin des 50 % de crédit d'impôt 💶 l'Essentiel media",
+    "publisher": "l'Essentiel media",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYlRYUzBZZGpPY0V6MGRlVjJoSWRGc3AzWVdTUm8zUkpGVTZTeWtTMTZxZWN6TTZQdXB1ZDhCaGtyVkVGdEJuNE85ZFR1MldCNG5SOXk5aFZPSVo0N05qM1FnY2JEWEM2SjRUX0RvQ3IxVk9nMm5pV290bVJkVkxfcW9Pa2RrZTZYOXdNY2gzaDd6Qkl5MlhNUU9wRi1QcG50TXdyX3pRMC1xUkFfSTVuZTdBYlhYNDhyWkZ1UQ?oc=5",
+    "publisher_url": "https://www.lessentiel.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-16T07:28:47Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "0f75da7940a125045de2",
+    "category": "reglementaire",
+    "title": "Rapport de la Cour des comptes : ce qui est proposé pour les services à la personne et les EHPAD - Aladom",
+    "summary": "Rapport de la Cour des comptes : ce qui est proposé pour les services à la personne et les EHPAD Aladom",
+    "publisher": "Aladom",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTFieUFuUzVKMnNpa2JpcnA2NXMwSU5fZ3ozSEZvZklLYWdLenhJMWlMbUpON0xzNnRWV0FmMWxEa1VUTzNhU2xzc1dPT0ZrVkRveW5zX0VpeGpmSnJKTmRzcmdIdjZYV2Z2QkpwQ1BrSENyb01ILWdzVllZdHBSNnBfVGdPbExHNlVfU0IwS2FaSnpkSll4eVBzbmh2REFQeXFNMGdOc2FNQVZnRFd2bG9LWURoQTRjM3pQQ1o5eWE4c2lHeTQzMW81bGZiY1Fwd3RCUnc0OA?oc=5",
+    "publisher_url": "https://www.aladom.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-10T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "c44007be5d39d5198628",
+    "category": "reglementaire",
+    "title": "Dutreil, TVA à 10 %, crédit d’impôt services à la personne - Fiscalonline",
+    "summary": "Dutreil, TVA à 10 %, crédit d’impôt services à la personne Fiscalonline",
+    "publisher": "Fiscalonline",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORG5ObC1WMm1xQU5rRGxManMzem1ZdURxbnZNNDlFdFN2SDNISkpWVnJLdDZ6YkxPM0hMcUl5RDE5VURLeEZiYXg3NkxTRmNyNEE4VEhMRWxSTDdCU2hiak5NdmZ4Nk9vXzVFWW83U3RuZ3BLSTRUOTVSbEIyLXBjc1Rway0xdEIxYThiMk9KaldzU09TTHBsN1NQUXgxaVJXR3JqWFFrVndyQkFrTVE?oc=5",
+    "publisher_url": "https://fiscalonline.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-09T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
     "id": "54c12bb1e06d7b62f5d5",
     "category": "economique",
     "title": "Prestations sociales : les versements d'octobre de la CTG retardés - franceguyane.fr",
@@ -139,6 +1220,1087 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "74170e794a9e687c235a",
+    "category": "reglementaire",
+    "title": "Bruno Retailleau promet qu'il \"ne touchera pas\" au crédit d'impôt pour les services à la personne s'il est élu - BFM",
+    "summary": "Bruno Retailleau promet qu'il \"ne touchera pas\" au crédit d'impôt pour les services à la personne s'il est élu BFM",
+    "publisher": "BFM",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQQ3h6Um90WjR1WEV5bU9LbWQ5LTJMUDFGUF9RNDd2dTlRaWhhVl95LXA0Z0RSNmoySzF4RmZtT3UtYXRadGlyQkd4Z0swS1F5RGdGdE5lU0lrc3BDZW1Jdi1vTENaVndwU0JNVjQ4YmVmSFZ2VWVmckNFR3UyLUN0S3lidDkzVTliT2J5UU5jZE5iWHdlZ2pFR1NCakNXMWd5bjVpU0hLeWRCdkxXOUVYc2VSWGljVDJxSklBdWdDQ2w5N1gzRk9VTlZJVzdOYlpLbXZaUjQ1anNkbkVpWFllMmo5ZjdUYjZ0cE1qb0U2MnpFRVcxQW85SVlvMnZFVmttZjZ4NGlkb3g4SnFnQVZsand3MFpQV3BDbTc3Qg?oc=5",
+    "publisher_url": "https://www.bfmtv.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-05T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "bdff789973dc13be93f5",
+    "category": "reglementaire",
+    "title": "Crédit d’impôt pour l’emploi à domicile : quelles règles pour les services rendus hors du domicile - Actu-Juridique",
+    "summary": "Crédit d’impôt pour l’emploi à domicile : quelles règles pour les services rendus hors du domicile Actu-Juridique",
+    "publisher": "Actu-Juridique",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMkNFdmFaVXg0WURMbFUzVk5ucW1DR0tUV3ROZ0RUM2IzUUs1ajlaV2F2M192UFFSc1pyUlBJMG1VTC1uQWdhQ2VxbjM5aVhra3YyTWJ5Zjc0Q3dTR3ZDV1BNcGRJNEFxTjFmb3ZyUkl4WktOSWVvREpMUldWbks2WENLa2VUYjNQMVVnUFZqbWZ0emRVSktjS2VwWVFad3BJZFNKcTdBVy1uTkYtb2psY1FWckdJeC1jYU5PM2N1bUNLUEc2bXZZOXBwWXdjUWVmSVhrSlNTQ3VUY3ZoQm1vYTZYLUFyZw?oc=5",
+    "publisher_url": "https://www.actu-juridique.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-04T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "30086134f86718c36aca",
+    "category": "reglementaire",
+    "title": "Prévention du décrochage scolaire, sécurisation des parcours et mobilité des alternants Lancement d’un appel à projets régional FSE+ - DREETS Nouvelle-Aquitaine",
+    "summary": "Prévention du décrochage scolaire, sécurisation des parcours et mobilité des alternants Lancement d’un appel à projets régional FSE+ DREETS Nouvelle-Aquitaine",
+    "publisher": "DREETS Nouvelle-Aquitaine",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcnM0Z0FaaDhzdWtqR0ZhTXgzLWxGTHNGc0pwaVRkVzIzZ0M2eUNXRmwxbXBWX200RUgtZGVISXlqSlVSRmFIdEo4LXFSZ1k5MnJYQnhpUGlGSGh6QmhTMEp5aWVqdldJSW81RUY2d1c1clZtUmRfeDNXcU80TmNLMVJRUm9jTUVOZFUwc3V1RmstRGlFNEpxS09vZl9kbzVqODRmR1pDNW5mQTB4NWU0aG85YVpTQ0xP?oc=5",
+    "publisher_url": "https://nouvelle-aquitaine.dreets.gouv.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Blanche — officielle",
+    "territory": null,
+    "published_at": "2026-11-04T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "868575902e973624ee31",
+    "category": "reglementaire",
+    "title": "GIR 5-6 : pourquoi aucune APA n’est versée et quelles aides prennent le relais en 2026 - Cap Retraite",
+    "summary": "GIR 5-6 : pourquoi aucune APA n’est versée et quelles aides prennent le relais en 2026 Cap Retraite",
+    "publisher": "Cap Retraite",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdHF4eVM1VHFuRU9RbWVsNG5Fa09jQlBLQUZfT2hLVjkwY1RjVmJzSHBYeUo4dERWNHhlc2h3M01peGF0bjNRekdqZTlpby1ReXRya1h1MWtkSndIaVNscTQtUnltb3lCenJIWHFLdWVxR1NFd1BlTG9GODU3MVRmVGJfQ09TZnNLNEFjZzZMRENnbkFKU0p2ZmhCWmhFdDBtTlpLZ3ZHY1hVNUJUQUZNclZ2MDJya01YOVVv?oc=5",
+    "publisher_url": "https://www.capretraite.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-03T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "64f5917b79ad631d19bc",
+    "category": "reglementaire",
+    "title": "Le crédit d'impôt SAP est préservé à l'Assemblée. Le budget 2027 poursuit son long chemin. - Aladom",
+    "summary": "Le crédit d'impôt SAP est préservé à l'Assemblée. Le budget 2027 poursuit son long chemin. Aladom",
+    "publisher": "Aladom",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaU9JUkR0d2s2Z1Y5S19HeTRjMDZCVmo0aGNVV3REY2NlTHNZNzUwemFmS0FodUhHcnQ5VzY2VmhwQWRlWlZmR3MzVXBBOWdtMjk4UUJFY1dVREpNb0E4NEpVN1hXbFlzcUtkQzBlbHIxOFdtVGR4Q2tZSWlLeFlkX1VaUDdBSWhYS0JsNlpRZk1nTFdfdERJZ2cwRUE1Zm9iRTVwcmtFcXJPNGVQWEpyZ0VNTUdBcnJ3akoxUENLcVNRQWZvOTN6RXRkTTV1aDIxTHJhZW5mS25sQQ?oc=5",
+    "publisher_url": "https://www.aladom.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-26T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "9c7e5d52293fc6cd51e5",
+    "category": "reglementaire",
+    "title": "Appel à projets : Accompagnement des Métiers de l’humain : formation, égalité et qualité de vie au travail - DREETS Nouvelle-Aquitaine",
+    "summary": "Appel à projets : Accompagnement des Métiers de l’humain : formation, égalité et qualité de vie au travail DREETS Nouvelle-Aquitaine",
+    "publisher": "DREETS Nouvelle-Aquitaine",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2lKQXNaQlV5bTdjbng1cmxvaHlMcUZyRDZSUWVkVHpleE44ZkZ2ZF9CQmpfczZvWkhGWEc3Q0dacEdfYnNSWXd0OEZxTjA3dU14U2hZU2dKa2Y1VWpUVU5JUWxGYUljc1ZPczc4XzhNWDVqVmJLVXExN3JlbjZRWDhReGhkVFRJYmRjUlBKY1lURHVjOEs0MTJpU0szaXhuZi14UkVOY2V4bDRRUnMyQjFlaVRFWEZo?oc=5",
+    "publisher_url": "https://nouvelle-aquitaine.dreets.gouv.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Blanche — officielle",
+    "territory": null,
+    "published_at": "2026-10-21T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "805c2cf7df64df3b027a",
+    "category": "reglementaire",
+    "title": "Le recours aux services à la personne devrait progresser d’ici 2050 en Nouvelle-Aquitaine - DREETS Nouvelle-Aquitaine",
+    "summary": "Le recours aux services à la personne devrait progresser d’ici 2050 en Nouvelle-Aquitaine DREETS Nouvelle-Aquitaine",
+    "publisher": "DREETS Nouvelle-Aquitaine",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbnpUQ29aM3lhem0yWC1TcllVTUtONHZTNGtDQXY5OGxPUnQ3WU1XUTlyZHVMckx1MzVYTTJSYTVKZGdTUVNIdFVOaTljTnFpR1VMLW1GeWUzYXFJUWpfWllCckpfVVRCVlJwMXFmcUd5MnNJQjZOSjJfX0MwakhvREFuTy1SajRKT2podHRpekZ1bXRZWGlxRm9FYlcwMTBkQU9XQ3NFNVJldjVlUnI3LUtxdENqbnBWUUtKNUhR?oc=5",
+    "publisher_url": "https://nouvelle-aquitaine.dreets.gouv.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Blanche — officielle",
+    "territory": null,
+    "published_at": "2026-10-20T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "ff7c74f5f7422643be33",
+    "category": "reglementaire",
+    "title": "Garde d'enfant, aide à domicile...: les députés augmentent le crédit d'impôt pour les familles monoparentales - LCP-Assemblée nationale",
+    "summary": "Garde d'enfant, aide à domicile...: les députés augmentent le crédit d'impôt pour les familles monoparentales LCP-Assemblée nationale",
+    "publisher": "LCP-Assemblée nationale",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc2dDQVgtLTUyaklzT29RaWFnVDVIZGxpTi1HdnNmRzBEYkdOOFRmS1NBVWJkc192dUxuNThTck5zZ0NZUUowU1IxLU9acFQxM1NVZU5vR0lYeXZMVmQ2alc4dThYSmNYd2IxVDYtdnVXeWh5dDdBa2JXUjFNWGtDSkhEUm4xYkFLcmh3dklPZGhSWWtDTUxmcG1HcV9DckFsYnNXZGhfMTJvUQ?oc=5",
+    "publisher_url": "https://lcp.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-10-15T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "394d3a5404c1e202cc89",
+    "category": "reglementaire",
+    "title": "Crédit d'impôt services à la personne : pourquoi casser ce qui marche ? - Aladom",
+    "summary": "Crédit d'impôt services à la personne : pourquoi casser ce qui marche ? Aladom",
+    "publisher": "Aladom",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORTV2TmtEdkxhdWpFalRwMVd5N0dDOEg2TENWekkxd2ZtZ0dVRmtjb3otRDBVWGtUTUxqWXhyZ3BaZk5ZcEVvRHRYUnROUnVNc2hDcFFndVU5NDA2VTFNaXV6NlVsVkkxRHlzeWxwQ00xVE8wQ0dFc2ZMaHMxOVk5THF0SW9yc1FXME9jYm11cndraFZZZDlWT003MmlsbjlSYkUtWHZZZ0lpUWROcGNhU2NyOHBicldwX3FxVmdPTQ?oc=5",
+    "publisher_url": "https://www.aladom.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-12T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "1bf0acd6c883ab514aeb",
+    "category": "reglementaire",
+    "title": "Crédit d’impôt pour les services à la personne (CISAP) : ce qui pourrait changer (ou pas) dans le budget 2027 - L'Union",
+    "summary": "Crédit d’impôt pour les services à la personne (CISAP) : ce qui pourrait changer (ou pas) dans le budget 2027 L'Union",
+    "publisher": "L'Union",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2VGMU4yUkdRNzdMb0duMWs2bEdrdjEtQldJNWZqRVd3ZFpwOWJteEFXMGN4RG9PQzUwODZxUjZhcEJlTVR2V3JNS3UzWEFWNndlMFhrZTlJdUc0SEUzMDNERU1mQ1JIU3hROWtlbTY2OWI0ZTh6LVFZYUNYY1E2WHhpZkhNMjlQZi1HUHpqaDFMTXIzdnlCYnptLVI1aTZLM191MlRtV1pELTlwQ1dHOXVzTE1TdFlKUW8wdzRnbnl2NGpKT3JVUVZR?oc=5",
+    "publisher_url": "https://www.lunion.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-09T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "e2cc443eec100baf6fb0",
+    "category": "reglementaire",
+    "title": "Budget : vers un sérieux coup de rabot au crédit d’impôt pour les services à la personne ? - l'Opinion",
+    "summary": "Budget : vers un sérieux coup de rabot au crédit d’impôt pour les services à la personne ? l'Opinion",
+    "publisher": "l'Opinion",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb1I5Z29EMEpWbWhGOW53RXpqeVpYMGtxQWRxSzFIdFc4ZTFNSHNkNHFOOERHYUdBY3lEVTRja0pLZW5QZF9TRlYtSU9KVFhvMjdXdFZMT1JqWERZLWVRNVRrbDB6TlZJWnZEYkhkZWJxZHBIMHhOc0lDcURtV1F1d0lFTGc4UnpVVG01R2ZMdUE2Q3I3RnMzdjBnclp3NmZ0dTBxeEtCbGJDdUFWWVBsYXdQdDdFNE5hT3JYZFU1XzhIOFUtSkp5dWFnTmx0SmFHUmdv?oc=5",
+    "publisher_url": "https://www.lopinion.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-08T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "ece1595c949889a59640",
+    "category": "reglementaire",
+    "title": "Budget 2027 : le crédit d’impôt «service à la personne» bientôt raboté ? - Capital.fr",
+    "summary": "Budget 2027 : le crédit d’impôt «service à la personne» bientôt raboté ? Capital.fr",
+    "publisher": "Capital.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOakJoSjRUYkxiVWJqRnVFVGVWY1ZMNUNocVEzSjZkeG9fT3JWc1VlXy00Z0hBT2FUbDFCb0VZajZpZmFLT0FtY25waTV0Y0dvTEtaUFZYVDhGMXkyUVVqMVR1N1hzUVE2MmJjNElERURDVTZpMmtSX0FYcjB0RGF2TUVyUmlrblV4dXlzMERhMHRQdHlGbXNCV0hIUnlyaGNQLWdtM3Vwc0VTeVp1a0xOR0tNUUtoZw?oc=5",
+    "publisher_url": "https://www.capital.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-08T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "66766e55a89cd42b7943",
+    "category": "reglementaire",
+    "title": "Vous employez une femme de ménage ou un jardinier? Le budget 2027 pourrait raboter le crédit d’impôt \"service à la personne\" - RMC",
+    "summary": "Vous employez une femme de ménage ou un jardinier? Le budget 2027 pourrait raboter le crédit d’impôt \"service à la personne\" RMC",
+    "publisher": "RMC",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYndHUW00dU1fSFIzb085UFhpanZBdXdTM1dVMlFNQjh1VWo0WWdGZVBZMWxYaFkzVnBiejZ0SUd0WWRTdEVsVWdST0J1YzM1VndGRjFRLUFCQzhPZWNyMU94cEhWQnhRTTE0UndjcElCLVJQNFVLdTVhVTVqREJ5aEpkSWpIalhmeE5mVUJUVURRRXByU3FtY1A5MTA2Mnl1UFRWaGdwWFFvajFURy1uUE5TaUJPYkhGZnZUTnRFLVFONXBIYzRocDFYSmM4SjNCUHR6WlRrOEtndkRpeGxCZ3BncTF3RlRBcGxmQ282WXExRDZrRW1xbHZuNXJVbEFTbklVa2s5Mi0?oc=5",
+    "publisher_url": "https://rmc.bfmtv.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-08T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "56f0282e27da9d505949",
+    "category": "reglementaire",
+    "title": "Budget 2027: le crédit d'impôt \"services à la personne\" pour le ménage ou le jardinage va-t-il être raboté? - Notre Temps",
+    "summary": "Budget 2027: le crédit d'impôt \"services à la personne\" pour le ménage ou le jardinage va-t-il être raboté? Notre Temps",
+    "publisher": "Notre Temps",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYUtLQ2JWUUJqbGZnTXd3UmNhOVZ2SHp3S3gwemJSS1JNSTdjc2QxNi0yNVZvRDVqeVZXNEtsdGZZWEYzWTB6dEFGaVJEb2NfQWljZTZmN0hlT1FiNC1MZWlnX0VVSV8xbzI4cTRlcVVUWENlcVpIQU5yREYySGdqNGtNR2xuNjhZUm9tUElWRFZjQUtHMnM2Q3EtczFXZUl3N05xLUxkaTZNODl5LUNSM1Btc1ZQbGdRUXI2SVdRYnB6NWJyU2tIeUxIclY0aDhxNFRndTZtdndReVE5andQaVJrcGYxRDdfV2pXd291eVB3eUF0a3R3aWpLUFZhTTVQNjdTUy1fWQ?oc=5",
+    "publisher_url": "https://www.notretemps.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-08T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "1ab818af76a48be59bd3",
+    "category": "reglementaire",
+    "title": "Budget 2027 : faut-il abaisser le taux de crédit d'impôt de certaines activités de services à la personne - Investir Les Echos",
+    "summary": "Budget 2027 : faut-il abaisser le taux de crédit d'impôt de certaines activités de services à la personne Investir Les Echos",
+    "publisher": "Investir Les Echos",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOGczNzRrNVlfY3N5cjlrS0VCZEpNWkdDYUhRQk5BaFlfdUh1dV9uWVZVVHNVdUFoTUdLUlBvMnh6YVlpQ3hSQ2M2cWZQR2szUXJNcFRPUXNTUkFubGdxNmxPM1ZhSkt6Y0NrSFlZeUZIbWp5Q3RTZ29iM1duN1VZd05vc2MwV2VRSlRVV3czenZpTG5YNHZwaDd5TE5UUHNsWlg5RTU0cVRveXU0aFpsbzZHS1NzLW45WHVud21Md0sxb2JXVjM4b3JyODdhc0g2RXE5Ym1OVko0ZWdBRkRWclVGU3lSZHZ5ekM1OWx3?oc=5",
+    "publisher_url": "https://investir.lesechos.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-07T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "e9d02a931c58f1257c37",
+    "category": "reglementaire",
+    "title": "Ménage, jardinage, bricolage… : les députés s’attaquent au crédit d’impôt « services à la personne - Le Parisien",
+    "summary": "Ménage, jardinage, bricolage… : les députés s’attaquent au crédit d’impôt « services à la personne Le Parisien",
+    "publisher": "Le Parisien",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOa3VaYjhOUlNBX0E1azJBNEZPLUwyZU5ZWE1rWmdlQWFtY1FoTTZqd2ctdEtocTNZNkdnTXdaUjIxYy03Rmx3VDRsRi15SFZqYlVIajFxQ3lPVk5YNVJmLVZNcGI0UXIzaklJM21xdzdNaTFGYzlKZTAtM2xnVG8wMGdKNGE3ZHdMWE9JbTA3RFg4SjBPMU9qeHhrTlQ4OEdIWTlDOC1uTEdqUDRFTU5rWVJKUGs0ZlVWODAweldVWmthSTItNUFhRnlRTjhOSkMzWHdMWWgzbk5UT3drMjE2OV85YkdHYTkyU1daWnl6N2VOb2JQdkdXZXJR?oc=5",
+    "publisher_url": "https://www.leparisien.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-07T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "348a7f96237fe02b2379",
+    "category": "reglementaire",
+    "title": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" - Le Media Social",
+    "summary": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" Le Media Social",
+    "publisher": "Le Media Social",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ29ERHlKMnBnVTEybFE1R0hrTkNPbzdYWHphaTJUcVZ1UTI2RkEtYlRCV0RIYXlNUkNna1VISWpQc1RqaEpac0JndTctV0hSZmpfY0pvQjN2NmRtN21pVDlXUGNZc3ZlQ1gyUHltUUt1b3czazRHQ084WVVMT1NsaHVTVUVxOFhOaWFrek80OHBLVUdnRzljVXNRczZGZndtN1dTRVpzRWhnLXZILUQzOFNNRVp3UQ?oc=5",
+    "publisher_url": "https://www.lemediasocial.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-07T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "21455a8c002cd01b0528",
+    "category": "reglementaire",
+    "title": "APA : 250 millions d'euros d'économies sur le dos des personnes âgées aidées à domicile - Aladom",
+    "summary": "APA : 250 millions d'euros d'économies sur le dos des personnes âgées aidées à domicile Aladom",
+    "publisher": "Aladom",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNEVxZlFwN0w0UVJNVHVWRHl5Ml9CT3BpelZSeUx3RUs2RVRnUmhZT055T2JGSzg5VjVqd1JnV2gtdWJHaTByV1BCQUE1bkZKTnoyODRwekxsRmNjREM4d2ZudjNvY0o1VmVNeFFOMjNpajZwQU1sZ3VSdDgwSlY2cGh4TG5GVXVzZE9wUnhNUmNFY04xbTRvemlHTldZUzNjblh1WVlGd0stM3V3X0VBaml6TzViV21h?oc=5",
+    "publisher_url": "https://www.aladom.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-07T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "53968024eccc3a0f35b6",
+    "category": "reglementaire",
+    "title": "Aide au maintien à domicile vs entrée en EHPAD : le calcul financier que les familles doivent faire en 2026 - Cap Retraite",
+    "summary": "Aide au maintien à domicile vs entrée en EHPAD : le calcul financier que les familles doivent faire en 2026 Cap Retraite",
+    "publisher": "Cap Retraite",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRUFzcEMxV0QxWlZiczR6Z0lNLXFsWmJQT1RoeUJEUTRSczRyXzh3cHFYMGFXRGszWVhwcUtMX2dfNWZZUFZpc2JDcjJOa0d2d3hXTWlTMHBrOEZYbmgwT3A5Z3NSa2k5RXRFUTVlYTUyTTBVMUdUdTY3TzBSSU4za0daSFJ3VFVRb1VLSGZtWUs2X2NnQlgyYk1RUXo3Ri1zOWRSaU5CdjY4dW5jMDcxUkQ4WmZoMnVEdTF5cmdfLVowWnhzbGN2ZXc2UW4xbENDd01rRW9MVDg?oc=5",
+    "publisher_url": "https://www.capretraite.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-06T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "99873173c3a80ed2616c",
+    "category": "reglementaire",
+    "title": "APA et PCH : faut-il une prestation autonomie unique ? - Handicap.fr",
+    "summary": "APA et PCH : faut-il une prestation autonomie unique ? Handicap.fr",
+    "publisher": "Handicap.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaERsZDU3dUZubTNrZ05aWXpSNFZlVGpzZ2N4QnBoY1NkQWVCdFZDUFdrNHBIcWtqUXhybmV0NE0xUFpubUlIa2taVUpLdE9EOUZSRUlydGYwd3p6UnR0dTNGNnVoSlZRaE1aZm9lSFh6bkUwaWthUWVEWjZ4VHZHYmNaYUd4T2ljU3dfQkRmNHZxd3p5bjVsd0Zhdw?oc=5",
+    "publisher_url": "https://informations.handicap.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-02T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "a51db27dd1eb9de48912",
+    "category": "reglementaire",
+    "title": "Crédit d’impôt : précisions sur les services à la personne réalisés hors du domicile - Le Figaro",
+    "summary": "Crédit d’impôt : précisions sur les services à la personne réalisés hors du domicile Le Figaro",
+    "publisher": "Le Figaro",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOThwWUpDamQtUE8zbVdUekNyaEdSVDVaZHk0a2RhX0pZb1VkWER3eTB6YUZkUGF2TklKZTVsRXVKVTViaTZHSEVUM1dJNWt0Q21xbWIySERfWVhGbFVPVDFHYnZwRzhEcGJ4dkxUOUt5aEl1RzNjSDB3X3czdTk3ZkQ5R2VKTEwzSVhqTVIzaFFhN3FEZEYxQW5URXhRQ1ljOHUyRFZ3RFdqUUM4bVhDdk4xVVZrNnNIMU5IdXJBajRnWTZCU09QQjl0VHNVWVNKVWZSUHdqTTIwakQ1NU9ZSHdOXzVpNVNZZm9lQnl2ZUI?oc=5",
+    "publisher_url": "https://leparticulier.lefigaro.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-01T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "e3c88228b3ad1768519b",
+    "category": "reglementaire",
+    "title": "Crédit d'impôt en faveur des services à la personne : champ d'application des prestations de services éligibles - LE MONDE DU CHIFFRE",
+    "summary": "Crédit d'impôt en faveur des services à la personne : champ d'application des prestations de services éligibles LE MONDE DU CHIFFRE",
+    "publisher": "LE MONDE DU CHIFFRE",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNHZKVFNYSkFiUFdqdDkzajU3enYyY2d4Unc5bXk3OUZDMklQYlZ6WHBkWHFBUVdxSFppQlBreWtnUndSeVZsUVo4SXFkSE5uRUw4ZjBzakg4U05LWS1QRUZVenhLT05RdEhVSFBkYlY1Znp3SktocHNxeU95OFU2Vi1kT2VmNmkyLXpBVm1iaXZJNzhDSExpSHBnR01VVVJDaGt0MmJ6OTQ2aEpkRlVxRmx2bG5qN3BXWkY5QVdvVlBrN2JqY01oQ3oxb0liT212enUwT2V6RUdWTEdqQ2d0V1V1enY4M0g0d1VhQTBtMWo4TnBJNVpFaXVZWWV5YTFRaExaQ2hjNzVvOGlXeFVhMWJzcw?oc=5",
+    "publisher_url": "https://www.lemondeduchiffre.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-09-30T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "79b8fec6a823bad82deb",
+    "category": "reglementaire",
+    "title": "Le crédit d’impôt booste le secteur de l’aide à la personne, 25 postes à pourvoir à Auriol - Petites Affiches",
+    "summary": "Le crédit d’impôt booste le secteur de l’aide à la personne, 25 postes à pourvoir à Auriol Petites Affiches",
+    "publisher": "Petites Affiches",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelZrdS1zUDg1Q0RfWGtvYWZPcUpMSHZQbW9teEZqcVVwRWx3NTl6S252TmxndEhndlhzVkpwMGtJYXgwQ1FBaTlLa2dhLUJQWFZ2N3lXQUNXMDRfRnI4QlNudXhJNnhhY3JTVWRqS2J4TDc3cUJyWjlzVzRScXloMUpBZ3dYOGwwdUV6MFV1c2NDSnR6TkpqOTVtcTlfdw?oc=5",
+    "publisher_url": "https://www.petitesaffiches.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-09-29T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
     "id": "fc1239b0f6875b6b3b8c",
@@ -188,6 +2350,100 @@
     "first_collected_at": "2026-12-16T15:08:28Z"
   },
   {
+    "id": "3691dcee92a6fec35ddb",
+    "category": "reglementaire",
+    "title": "Les campagnes nationales de l’inspection du travail - DREETS Nouvelle-Aquitaine",
+    "summary": "Les campagnes nationales de l’inspection du travail DREETS Nouvelle-Aquitaine",
+    "publisher": "DREETS Nouvelle-Aquitaine",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUDNYQ3hpRi02RnVQc1pld1YzTXltcExIRmYweEJwNzBWWUQ4a1QwUzRySG1uY2w3aHE3LUFxYVhfQmdQWl9mVEdzMFV4eVdJZnFtTnlhSnlLd01NNnpWRW9seHMxZVloSVpwczlzbWc2SEZ3VXNMTFF0T29tdVBFdThOR3QycmNvTWFpM19uMENWZmJFX0dHag?oc=5",
+    "publisher_url": "https://nouvelle-aquitaine.dreets.gouv.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Blanche — officielle",
+    "territory": "France",
+    "published_at": "2026-09-18T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "301e661408b89d37f61c",
+    "category": "reglementaire",
+    "title": "Frank Nataf : \"Le vieillissement en bonne santé et à domicile est un enjeu d’équilibre des comptes publics\" - Ash.tm.fr",
+    "summary": "Frank Nataf : \"Le vieillissement en bonne santé et à domicile est un enjeu d’équilibre des comptes publics\" Ash.tm.fr",
+    "publisher": "Ash.tm.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaExXUThFRnFsRUVZeDFrS2R3Nlc1X3N5Y1ZUR216dy02akp1S0tha2xiQ0tZaWkyUnBicHBYZU1fSi0xNi1WZ3Zob084dDlOOGFPOHdTWXc2OGV5ZkQydF9ZVEEwaEZDTUxCTmw4S3RjcHNoS2pvcWZZTEJhY3ZheF9mNVlrYnFQTXg5RDdsU2RxdHlRal8teDRxNjUwb1d0WTVSME5DSjdhWXFhZTk1N09JMkZlT1I2WU9WLVF4Z09TWnItLWtERlExd1hCal84Q190UGFHZUJLWFY3S0M4?oc=5",
+    "publisher_url": "https://www.ash.tm.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-09-16T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
     "id": "d636d0116d5830dc76e5",
     "category": "economique",
     "title": "Aide à domicile : pourquoi la promesse de l’État reste suspendue au recrutement des professionnels - parlons-politique.fr",
@@ -233,6 +2489,100 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "54ff93cef788f9d4c33b",
+    "category": "reglementaire",
+    "title": "Budget 2027 : le crédit d'impôt services à la personne de nouveau au cœur des rumeurs - Aladom",
+    "summary": "Budget 2027 : le crédit d'impôt services à la personne de nouveau au cœur des rumeurs Aladom",
+    "publisher": "Aladom",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTzB6X0hQRnN6X2RGckJtRVlka1h4dnp4Z0JRVWpZUV92MUNvT0xnWHNNOXNYc1dGOGkxbzZWeWhtMDNIQm5DdVpQR3J6VWxaMXNpNlhKbHItR3JxUGFEbWE3YUdBOVJVMVdxLTVkXzJvY1YxbXBaQUZfREtta0pKX3N1WnRZcjUtS1FSb2sxS0VEN2NqUTVkby1XOE03cDZ5dDgtNC1tUWxFQUNQSWVNQVBQSnJjV1pwZml4NTQzZnk2YWxUVTd2TEtNWHJtRkVfQUF3?oc=5",
+    "publisher_url": "https://www.aladom.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-09-03T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "d4e0caf9c4e07aeced63",
+    "category": "reglementaire",
+    "title": "Apprentissage : Lettre d’information - DREETS Nouvelle-Aquitaine",
+    "summary": "Apprentissage : Lettre d’information DREETS Nouvelle-Aquitaine",
+    "publisher": "DREETS Nouvelle-Aquitaine",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQkxPb2s5N29ObXpLRm9BbjRrbGt4UGFwWGRfX3BXN1VMT2lrVG52blFTbmFsOEk1RXFSOHgtZURoRHEwcjNoMnJKYzYwUkUwc05UT2pOQk1OTzFKZDRpMFhFUjRIM2diQzhlS0lCR29iNm1KaUR0RmtPLTNTeFdnbFR3?oc=5",
+    "publisher_url": "https://nouvelle-aquitaine.dreets.gouv.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Blanche — officielle",
+    "territory": null,
+    "published_at": "2026-09-01T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:09:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
     "id": "395fa1ffc5829b7878ac",
