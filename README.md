@@ -8,7 +8,7 @@ Le site est une application statique HTML/CSS/JavaScript sans dépendance de ser
 
 ### Activer GitHub Pages
 
-Dans **Settings → Pages**, choisissez **GitHub Actions** comme source. Le workflow `Deploy GitHub Pages` publie le site lors d’un push sur `main`, chaque jour à 07:45 UTC (pour republier les données écrites par les Actions), ou lorsqu’il est lancé manuellement. L’adresse prévue est `https://ybayezzou-stack.github.io/veille-strategique/`. Aucun contenu initial n’est simulé.
+Dans **Settings → Pages → Build and deployment**, choisissez **Deploy from a branch**, puis `main` et `/(root)`. Le dépôt contient `index.html` à la racine : GitHub Pages le sert directement, sans action de build ni permission Pages pour un workflow. Les mises à jour des fichiers de données par les workflows RSS seront publiées automatiquement avec la branche. Adresse prévue : `https://ybayezzou-stack.github.io/veille-strategique/`. Aucun contenu initial n’est simulé.
 
 ## Collectes automatiques
 
