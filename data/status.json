@@ -1,1 +1,22 @@
-{"last_success":null,"categories":{},"notice":"Aucune collecte exécutée pour le moment.","limits":["Collecte prévue via Google Actualités RSS, sans accès aux contenus privés.","Un résultat d’indexation ne vaut pas vérification de la publication intégrale.","Aucun réseau social n’est aspiré."]}
+{
+  "last_success": "2026-12-16T15:08:28Z",
+  "categories": {
+    "economique": {
+      "last_success": "2026-12-16T15:08:28Z",
+      "sources_consulted": [
+        "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28SMIC%20OR%20inflation%20OR%20recrutement%20OR%20vieillissement%20OR%20financement%20OR%20%22pouvoir%20d%E2%80%99achat%22%20OR%20%22co%C3%BBts%20salariaux%22%20OR%20p%C3%A9nurie%29%20%28France%20OR%20Occitanie%20OR%20H%C3%A9rault%29&hl=fr&gl=FR&ceid=FR:fr"
+      ],
+      "errors": [],
+      "feed_name": "Google Actualités RSS (indexation publique)",
+      "items_received": 50,
+      "new_or_changed": 50,
+      "limit": "Le flux agrégateur fournit des métadonnées ; aucune vérification intégrale ou source sociale."
+    }
+  },
+  "notice": "Aucune collecte exécutée pour le moment.",
+  "limits": [
+    "Google Actualités RSS est l’unique point d’accès automatisé ; les éditeurs affichés sont ceux rapportés par le flux.",
+    "Les résumés sont repris des flux, sans rédaction ou validation automatisée.",
+    "Aucune collecte de LinkedIn/réseaux sociaux, aucun contournement de restriction d’accès."
+  ]
+}
