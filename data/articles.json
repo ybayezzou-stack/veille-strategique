@@ -1,5 +1,193 @@
 [
   {
+    "id": "26aa4fe1f63c58b92690",
+    "category": "concurrentielle",
+    "title": "«On fait des choses formidables» : comment des personnalités politiques ont accompagné le fondateur de Shiva - Europe 1",
+    "summary": "«On fait des choses formidables» : comment des personnalités politiques ont accompagné le fondateur de Shiva Europe 1",
+    "publisher": "Europe 1",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbjFnY0ZOVmtISkFBOTdMZF9rZWRoc1ZUNkU5NjF5V3g3SjlNVWxjcDI0RFc0MGVwNUNlakw2M3lmT0Z6MTN3Q0NvbXBmV3Mxd0M5MG5qVUZRMVVldVNtNmhJUXMtaEZFcHRpdHBTV0FxcnhvN3E3bWgtOTQzRnFIQ2JSQUR2bGtCbDRYSEJlT3hiYU5ta1F5MGk0TU9PampkNXBlaldLMVF3Zm0yZ1IxOUx5SHhRdWNDU3BobUQ1clVEQkppZmVZZ0JLSjQtSEhkclZ3YTJvb3Jidk85?oc=5",
+    "publisher_url": "https://www.europe1.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-15T20:30:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "4f7db33d5c69f1f4bfe5",
+    "category": "concurrentielle",
+    "title": "L’ADMR rend hommage à sa présidente sortante Angéline Ricard à Thuir - L'Indépendant",
+    "summary": "L’ADMR rend hommage à sa présidente sortante Angéline Ricard à Thuir L'Indépendant",
+    "publisher": "L'Indépendant",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3M5alZGSG1JV1MzUTh6ek1PejhuZXJ3YTNUV2F5V1pIS2d4NG42TUVPb0o3VFl1RHFJRkRGeWZPdWxDUU5uNUVoVGJoYldkYU9UQzRPd0JVNnhPaDk5c0Q0Ti1qbGpiT1VuenhIUTdvUUJwdENrRzJUVG9TN2VBUnFicFFHU2ljOWdSWGdBZWd3VG10b2FqSDBDSlkwQWVhY0xhZVpVRDlTcElYRjBpTUNERXF3cjFvbm40?oc=5",
+    "publisher_url": "https://www.lindependant.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-15T17:22:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "e7c7c2d88767db969a36",
+    "category": "concurrentielle",
+    "title": "L'ADMR fête Noël et deux départs à la retraite avec ses salariées à Elne - L'Indépendant",
+    "summary": "L'ADMR fête Noël et deux départs à la retraite avec ses salariées à Elne L'Indépendant",
+    "publisher": "L'Indépendant",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjg2X3daUTBMZVBWMGxCci0yVW5KaDNCOE1Xa1dLZzd2dlRjZ0xOeUtPX2xvejMtUXNYc3hVOF85dUZyQWM4VTIyUVF4YmNtdi1oUzZ2S2E4bFNIc1ZkUlVNQ0VKcFZfMUw1Rm9PeTZxV3hKZmtZakw1eTVDSWl4ajBWSGh6eWVsRDVyTzlDdy1NVnJMMjJtVXIxYTFpbVZTN2FrMERmTlJOWGU1RTJKc1NsaDBRUGlWNTBKS2dyLUg?oc=5",
+    "publisher_url": "https://www.lindependant.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-15T08:34:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "bf6cf8cc365f707785fe",
+    "category": "concurrentielle",
+    "title": "L’ADMR de Montpellier s’agrandit : nouveaux locaux de 150 m² pour renforcer l’aide à domicile et le lien social - Midi Libre",
+    "summary": "L’ADMR de Montpellier s’agrandit : nouveaux locaux de 150 m² pour renforcer l’aide à domicile et le lien social Midi Libre",
+    "publisher": "Midi Libre",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3J1bzVqRXdnVm1UU21nTlVfQkpVYUJ3VEh0Z0tuSnp5cGtRU2RMbkpyZ3dIVkVGeGRwbW9Od3RfSVpDVDI1aUpxWGFFWjRCazJTb1VfcnRhc3dOb2hheDVhelV5RjROQnZpamVQMU5qWHoxcXhlQzB4OWdzY3ZXWkxVZ0NJbUNIMUlmc2MtTmh1UVBHSGQwME5YMnc3bXBfbHF1NU5ia1FPZzlvSG5rVnhqSDVxX0RvZ3c0?oc=5",
+    "publisher_url": "https://www.midilibre.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-15T04:06:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
     "id": "c01696b99819a2f35aaa",
     "category": "reglementaire",
     "title": "Virement du fisc en janvier 2027 : ces Français pourtant éligibles au crédit d'impôt ne toucheront rien avant l'été - Maison & Travaux",
@@ -92,6 +280,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "5a4f45f00a39480c84fa",
+    "category": "concurrentielle",
+    "title": "Senior Compagnie Roanne - L’expert de l’aide à domicile près de chez vous - Le Pays Roannais",
+    "summary": "Senior Compagnie Roanne - L’expert de l’aide à domicile près de chez vous Le Pays Roannais",
+    "publisher": "Le Pays Roannais",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRkFUY05sNHRwQlM4V2pxa0FXNkZJVGpFUEpLVUgzcVM1WUhrNS1nLWQxU282MjR6WnBWYkx4SXF2UXBiaU5jRkRMUVIwcFdWZDBKQXpSTGNjcHM0aUMtQmhCUGdIUnpaMHAtTS10Sjc2QVAzZDZiM2x6d3gwNFE5cUhjRWwwMUJOOXI0THFBUTRGOG1WdkdXMHR5SUNFWTE5Y3dKT3ZnR2VKVzczZktVdzJCeTlnd2pLS3MxUTFnTGtFeVFa?oc=5",
+    "publisher_url": "https://www.le-pays.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-11T15:32:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
     "id": "05dfec41ab5960cd5285",
@@ -188,6 +423,100 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "e50bedc0f746e7b3283a",
+    "category": "concurrentielle",
+    "title": "A.D.M.R. du Doubs - 22 000 euros de surcoût pour les véhicules de service - La Presse du Doubs",
+    "summary": "A.D.M.R. du Doubs - 22 000 euros de surcoût pour les véhicules de service La Presse du Doubs",
+    "publisher": "La Presse du Doubs",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaU1udWplRllOS3pLSnhhdWhfZzgwbGFmbEUyWWdJX3c4U2NxSG1HYzRyRlpfYV8zQ1NOaUt2MTE0UlRjYjJhYkdaX1RKNUxEYXJldTgyWWMxN3BoVGhMTjdZTWloV3BMMWVoS09JOEZ2bkRmYWcwcE9UMm1NZzZYRDBXUTZLOTl2MGk5WV9IdWpUUkFHa2EyNzFYbHZ0bzVt?oc=5",
+    "publisher_url": "https://www.lapressedudoubs.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-06T09:11:58Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "c3d53de7bbadc0c8a2a1",
+    "category": "concurrentielle",
+    "title": "L’ADMR du Pays de Montfort propose une nouvelle tournée de portage de repas à domicile, avec un deuxième véhicule acheté - Ouest-France",
+    "summary": "L’ADMR du Pays de Montfort propose une nouvelle tournée de portage de repas à domicile, avec un deuxième véhicule acheté Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOcmZwTTRFRW81ZXJIZHRWX0xRV194eDVlb1dZLTlVM3JNcFNFMVJNbnRjRElSWjdOMlZMcV8tUVJjdi1aRnl1emVYUTdUNWhjT3J6QnlHMFBZTGhyTzFGQ2hLNVo4VVhyeVJ6dGxPZzdhREd5RUpqOFNLX2Q0RVBQY01FMXc4cl9EUXFkekZ3VUZOTW50SXlDcGxiRVQ1M0NxQmNvVnR5YUxTUTlhQ1JTRU1mRUdmSlpSdXF3OWFXeGV4THc0akxQQ2laRlUtQXZzZUZDOXFjdlR6MEloVVowNHFrNlJxb0FnbkZZbHZscXl5WGhEU2RSUWxDWE81N2pqZ012M2l0dXVIRmhoTTQ4X0NKbEVVY2FRNXhOYTRYdFhHMjY4VFNZbmc1VUphdjA0bllYSE1MbkRtTk0?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-12-05T10:50:04Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
     "id": "ef897ef921e2e84dec97",
     "category": "reglementaire",
     "title": "Allocation personnalisée d'autonomie - Le reste à charge va augmenter - Que Choisir",
@@ -233,6 +562,100 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "3b1764dce7eac50807e0",
+    "category": "concurrentielle",
+    "title": "Ogeu-les-Bains : l’ADMR de l’Ayguette face à une instabilité des effectifs et un bilan déficitaire - Sud Ouest",
+    "summary": "Ogeu-les-Bains : l’ADMR de l’Ayguette face à une instabilité des effectifs et un bilan déficitaire Sud Ouest",
+    "publisher": "Sud Ouest",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPY0tqVVJJdC1TZjB2Ty1hbkdkNjJvazlQYk5hcDZuaDNUTmd6N3VXUXN1dVRnbjJiQ3BSRGgwN3JHMVhZUFV5a2ZYR2NCMUE1ckx3VkN1QzJ3VXktbElVcE0xblVaaTkyNGI3M0RreGpzTXphR3o5dFFyX1dsUDExSGNRMXIyanBFUDdFZmxkWTBUUUhXOWtmSnljb19lZGY0SXhsY1NUN1FmLXFPQ0oyQ1UzWmw4WDZUTlNvQnVCdG12TmRKalVZS1VaYnFiS1phSTNuLUNLTm1tM2JOQXdJZGs2NGw2Nk00Y25hQnVuN1lFVU5UN3NrakxsMnh3UQ?oc=5",
+    "publisher_url": "https://www.sudouest.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-04T14:40:50Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "2e09da0320a5c7935de4",
+    "category": "concurrentielle",
+    "title": "l’ADMR du Montrésorois a fêté ses 40 ans - lanouvellerepublique.fr",
+    "summary": "l’ADMR du Montrésorois a fêté ses 40 ans lanouvellerepublique.fr",
+    "publisher": "lanouvellerepublique.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONzNtNDBJakQ0aVJIUk02TXdGQmRRRklpeEpkQWIwQmY2Y0dUdElWRWJfY0JSbnpUd1VRTDBKNVNFVC1qbGw3QkZqWHNmVm1sUl83c1FPbkdNVVRRUHlGWWFQU2liS3RtcjU2QTJPMm9odmVPTjB1N1A1bW5ucmlESUxCWjhscGlieF9CTkxfS2xtNy1Oa3Q1WHpHbGg1WGJZNnBUaHMyTFlGQmxDYmtJRUY5MUwwamU1c2preQ?oc=5",
+    "publisher_url": "https://www.lanouvellerepublique.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-04T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
     "id": "90aa6f189a9b2649c0b5",
@@ -611,6 +1034,53 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "16743c3dc69e140aa037",
+    "category": "concurrentielle",
+    "title": "ADMR : fuite de données personnelles et médicales confirmée - FrenchBreaches",
+    "summary": "ADMR : fuite de données personnelles et médicales confirmée FrenchBreaches",
+    "publisher": "FrenchBreaches",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFV5aGtfVENad1VuTEFNdXRTTDloODdKdzVPX0ZfNVVHenl2ZUNPeXdhb1BweTdXNTFnYk1CM1hCR3lnM2Q3bjNVLU9xY1VzLW11NWR0UENOcTRrdTQydENSR3ZMTWZlNTRhc3dWSUhCbmhkdVJscXUyaF9LTm0tbTJtNzVXYk1PRTJHZFljSkd6MjduQzlZLU53XzM?oc=5",
+    "publisher_url": "https://frenchbreaches.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-29T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
     "id": "12257cc857598934d097",
     "category": "reglementaire",
     "title": "Emploi à domicile à Paris : Le guide du crédit d'impôt 2024 - Presse Agence",
@@ -656,6 +1126,194 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "4569a2aaab73dbc39222",
+    "category": "concurrentielle",
+    "title": "L'ADMR du Jura passe à la voiture électrique : ce que cela va changer pour les aides à domicile - Actu.fr",
+    "summary": "L'ADMR du Jura passe à la voiture électrique : ce que cela va changer pour les aides à domicile Actu.fr",
+    "publisher": "Actu.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMXM1bEZCc19pOE16dXVjaUFnQlN2dVptV3B0MUJYMXdsLWtuRHJkdk13aE9RVWdTV3FvQmJXdHREQkhfTWROVER5ZVNvYzRYeFJqalI3dE5HSTdiZW40YWRPSm1TWlZtTVp5VDlMQTliamZjbWZtc0ZDSElZTmVTRncxWkdlbVpxZlJGQ0FnYTlrWU80SjRsQTN1U0RLQ1A4V3hhSDlsUzg2WktJbFhMeEpPcGJqNlUyR3J6YXJlTzF0N0k0N3Fya0tKRGhUU2FFTmoxVjNPcmRVdw?oc=5",
+    "publisher_url": "https://actu.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-28T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "5510e223ad5ce58b0bf8",
+    "category": "concurrentielle",
+    "title": "À Lesneven, une agence de ménage et repassage à domicile Shiva s’installe rue de la Marne - Le Télégramme",
+    "summary": "À Lesneven, une agence de ménage et repassage à domicile Shiva s’installe rue de la Marne Le Télégramme",
+    "publisher": "Le Télégramme",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ1ZQeUpPMWlQNTJZcjR3QW1TaXRlNnZkaEh0MkdNUjVyZFdmWkh6LVZKYW5uZF9naElNekM2NWYzdzdHbWNRTHh4d2g4S1laR1RQdFZTS1JWY3B6dGt4VGxTZmhpc2RWT0dBeGZrWTBmd3pNQ1htTVpDOXQ1dG5ucTR1ZVl0ZlY2UzNTanRKSXpobFJhNHc4ekp0YWExclBSMmU0RHExN00xOWZlSzF2cWJtaVVQYUNCdnNJMW9uNFJDQTc4SVE3NENZdmlBZlFXNUE?oc=5",
+    "publisher_url": "https://www.letelegramme.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-27T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "7736f81c646111c12509",
+    "category": "concurrentielle",
+    "title": "Cuisery - Romenay. Aide à domicile : deux associations ADMR vont fusionner - Le JSL",
+    "summary": "Cuisery - Romenay. Aide à domicile : deux associations ADMR vont fusionner Le JSL",
+    "publisher": "Le JSL",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTlqOFVKU1Q5X3NSOU12ZF9yWmdpTzNMenlURXo4Ql9rZktXZTlEZmJQLU9oRnFWYUV2TUYzWFdSOWljSkFCc2lKampMSFlVdDkzcnpnQU9DbkZCSmU0c3FPQjcxUkVlbmd2T1dyWDc4TTg5TXY5dDZLZTRzbnc4VzJxb3BNTEpHN0x4dE5CNkc1MWNJTEtr?oc=5",
+    "publisher_url": "https://www.lejsl.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-27T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "53662a1cd76b4b058b81",
+    "category": "concurrentielle",
+    "title": "Sabrina Le Lez prend la tête de l’ADMR du pays de Morlaix - Le Télégramme",
+    "summary": "Sabrina Le Lez prend la tête de l’ADMR du pays de Morlaix Le Télégramme",
+    "publisher": "Le Télégramme",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQm1PUWo2TjlXcHY0Z2UweXI3QVVGR1lRcHY0MHVJQmNsRnl5X1B4dFYxblRZazNDWWVOc3NDV1hoUjNOakY3cEd6cU5iTE9YanhNUWtTZnphRkoxdjlyNWE0STE3SzYySzlHNUVDX2xia0dKSjQ0NVIyX1U2cjRhaHVvNGlyWGdPbjdlNlVKQ1hoZ08ydWtxMi1RRWRmWGFFSnM1Uy1pWTEtS3l5RF80OUNLRW55WDcwNk1lWXVCVEpQWGQ4V2c?oc=5",
+    "publisher_url": "https://www.letelegramme.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-27T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
     "id": "c97ad2d01f7817609a5e",
@@ -799,6 +1457,53 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "0ba14959fcf7fad9e5c3",
+    "category": "concurrentielle",
+    "title": "En Centre-Bretagne, deux structures d’aide à domicile fusionnent pour préparer l’avenir sans perdre leur proximité - Ouest-France",
+    "summary": "En Centre-Bretagne, deux structures d’aide à domicile fusionnent pour préparer l’avenir sans perdre leur proximité Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlZUZ1I5c0huWjZVYS1aVUlsbmllbTZTT3RmRjB2dDQxdkZPWHNocGJncGVPUFF1eTdydlBXdWprMVFlenF4V2w4aTZqZjRiclFCWkNjdUx4aHgyQUxPSmtUV1hVdlRlOEJGYVlIcVRRelQwT3Zfa0FrWG5RMktkcE90VW9nWFIyazBWNlBNVFRIaTFRMGFSQVJHcGR1WndMT2UwV0NJYS1ORm5fbWhJcjU5WFZCVDdTWklETEVyenoySER6OHA0aUhDMEl0Wkp2ajlUMFZjdmw1LXdIQ0cyMHdWWFpVdkNQemxGQmxjeEQ2eWNoUkhHeEN5eUVFV01xNnRPMm1kQWl2Rm9GbmN0cmRrbENWSW5MZmtpOQ?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-11-26T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
     "id": "2f3b9231c06f18467482",
     "category": "reglementaire",
     "title": "Avance immédiate du crédit d'impôt pour l'emploi à domicile : de nouveaux bénéficiaires ? - www.weblex.fr",
@@ -846,6 +1551,53 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "3a6b1f372f9156e1932d",
+    "category": "concurrentielle",
+    "title": "Saint-Jean-de-Monts. Quarante aides à domicile de l’ADMR sur scène - Ouest-France",
+    "summary": "Saint-Jean-de-Monts. Quarante aides à domicile de l’ADMR sur scène Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYTAyWE1Wd0lyNEhrdHg4NHBiSGpuNXl1ZzFPNzBYOWQ4OWhrOGM3QWhlYnZkZW1GbWl1Rk51NjNtelhfMDhFSzVvU2RsMWdQc1UtTDd4QVZ4a2dkY0hJTkRlN1gwR05COWRrUlNRbnNRemt4S2FfZ1R4OGh6UlJ4R0RHS2pKU2xGYWsyU2ZsT21DSGNTbm44SG1KMDRjUEZMMWNKaDBDX3piSzdLaFNKOHNPMXJURHdRcUFnd0FkSDFfSlRBX3FnS3ltNDdVVGc2M1AtdC1yTFUySV9fNVkwM1JxSUlfMDhzUmIySmZlX1hIQV9SRndrVUtkWU53OGtZVXc?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-11-25T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
     "id": "d4d2bf2639608d6c03c8",
     "category": "reglementaire",
     "title": "Agrément services à la personne : conditions, auto-entrepreneur, déclaration Nova et recours en cas de refus ou de retrait - Reda KOHEN",
@@ -891,6 +1643,100 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "dce8b25416e1aa534554",
+    "category": "concurrentielle",
+    "title": "Tribunal administratif de Pau - TVA : la société Clean’Nell franchisée Shiva obtient gain de cause sur les pénalités, mais pas sur le redressement fiscal - La Semaine des Pyrénées",
+    "summary": "Tribunal administratif de Pau - TVA : la société Clean’Nell franchisée Shiva obtient gain de cause sur les pénalités, mais pas sur le redressement fiscal La Semaine des Pyrénées",
+    "publisher": "La Semaine des Pyrénées",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORjNvX0hCcktOY0pYLS1hMUItalB6UndGajV6QmE1NGtWd3dULUx0UEg1aFNRZDFIYzZobDZhOHVKRTRXbDBUMmYxVUxwYVhheWd6Z3AxM3V2Rl9sd0pCa1UwZXQ2S18tZXRGSjktS3ZoN3pIQUQyQ2VBdElyU0hycDVMdkhpc1RkMEYyWDZ6Zi1oY19HVUJ2eVB3TVR6V0VMdGJ0ZExGeVBhRG9oRE1xZnFCOU5sdVl4WlJaMjRIckJVQjF5azFHRlhhTEthYTdRUmJXM2UwU0M5bTRiS1dHNUJBMGgyelZnR0F0amVjQm1DQnA0UEE0cHN2TGk5eGJ5YmhGU1c4TXF4ZEY0RDNuTg?oc=5",
+    "publisher_url": "https://www.lasemainedespyrenees.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-21T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "c9f007c98b0e197440b5",
+    "category": "concurrentielle",
+    "title": "L’antenne de l’ADMR à Marigny-le-Châtel intervient dans treize communes - L'Est éclair",
+    "summary": "L’antenne de l’ADMR à Marigny-le-Châtel intervient dans treize communes L'Est éclair",
+    "publisher": "L'Est éclair",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWVXWWJuTkxseXlISE5IV0dGNmV4OEZpd3czSDZPcGdNZ3cwVlA5Ri1fREZKbEdRMGFFXzBFYTZPNEdFZnZCOG1nNTB3R3ZESHZHMVUwa285MEtkZjNIYlRwNG5LczNtVGVpOGRfMk5yT3dXeTdzSEZBaXJIZk5PaG42SGtqaXF6YWdFOEdSYWVRYTVtQUI5MExybFZYcElLc1c1Rkp1aUVRUkdxeXFjNGttR21kVHJCbXJZTVFFYw?oc=5",
+    "publisher_url": "https://www.lest-eclair.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-20T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
     "id": "8f054dbfaa0b56be03b5",
@@ -987,6 +1833,53 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "fc44c4203f1582bb5e11",
+    "category": "concurrentielle",
+    "title": "Association - L’A.D.M.R. maille le territoire depuis 80 ans - La Presse du Doubs",
+    "summary": "Association - L’A.D.M.R. maille le territoire depuis 80 ans La Presse du Doubs",
+    "publisher": "La Presse du Doubs",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbFN3TXpibWhNUHFYbXVxck1ZcWgzYkFBdXdFbVBySGxvR1ZxaTZXSzZHX1c4TU5LWm9vNUdKRWRnUzdDYWJ4ci1XRGpZaHZJTXpGRHVWN1otckJOMlZ5bmh6NFNZZkdjWlhIdUFjV3JQUjdmbWpEa3JnMlFqRGloLW9KQzFJNjRXLW5PVHVB?oc=5",
+    "publisher_url": "https://www.lapressedudoubs.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-17T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
     "id": "af688abcadadd9750c3b",
     "category": "reglementaire",
     "title": "15e édition de la Semaine de l’industrie - DREETS Nouvelle-Aquitaine",
@@ -1034,6 +1927,53 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "4f43bf5d4f27ed7de3bc",
+    "category": "concurrentielle",
+    "title": "Une agence Shiva, spécialisée dans le ménage et le repassage, ouvre à Plérin - Ouest-France",
+    "summary": "Une agence Shiva, spécialisée dans le ménage et le repassage, ouvre à Plérin Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdWc4QUZoTnQ2bThhVGJYelBvVzBBSUcxOGliSGNKWXJqYWUtYTFZOTZlWWVaS1lmX21mc1d5ZmR6SlVWdG5vQmNxQ0x6MG5ZakE0OGpwRHNYQ1dWRF8ybDJubGk4VWJ6eTVNempmenplVUZFZ2NKUXA0TnZUbGJ0Wko1LVFyVWlEY1B1MGZxUUZ0UjNLNzVxcnZVNU51bkNSRFRkNjk4ak5meUotN3dMSlhJY1RscFZlcXlfZkZOQjh5TTEyNEcyaXhPZlc1akVyV0pOS0ZsRmhtM1J0SVdDaTRZaTZlTlZDYk1ZSjBtN2RmUFE?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-11-16T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
     "id": "e85dda4e0c3118794873",
     "category": "reglementaire",
     "title": "Services à la personne : profitez enfin des 50 % de crédit d'impôt 💶 - l'Essentiel media",
@@ -1079,6 +2019,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "ddb71327bec6f86325f2",
+    "category": "concurrentielle",
+    "title": "Shiva, une agence de services à domicile, s’est implantée à Plérin, rue du Commerce - Le Télégramme",
+    "summary": "Shiva, une agence de services à domicile, s’est implantée à Plérin, rue du Commerce Le Télégramme",
+    "publisher": "Le Télégramme",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdlJwYWlZZGJJN1ZxSk05Z1l6cWJNY09LT2g0MDNxQlpqeEpnemI4Nmp3akN1T2tXLWh5WldFdGlGYlUyRXc3S1FQcUs4bXNORk5oUlFwSWRZV1ladmV2SkUyZ0E0VlJMbFhCb1NSa1hGblZjNzlvankwZmdlVVpOSFNCMU9vQjRwbGU5TEhIQ2xEWGpmOU9wVm1vS3ZucDdxbWl0TlpvbmNGcmVZdzk0czNaUWRVaXNUTkZ3SF85dkdlWk9HM1d0UWhNS3V0RnFRNEZwcEdtZHM1N3NSRkU0?oc=5",
+    "publisher_url": "https://www.letelegramme.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-13T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
     "id": "0f75da7940a125045de2",
@@ -1220,6 +2207,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "c99da3e4fc8c166daa93",
+    "category": "concurrentielle",
+    "title": "Senior Compagnie : 2 couples ouvrent leur 2ème agence - AC Franchise",
+    "summary": "Senior Compagnie : 2 couples ouvrent leur 2ème agence AC Franchise",
+    "publisher": "AC Franchise",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLUE2bzRwanZBNU92QnZmOWhSNlNCV3VXclE1aVBTSk1fVTFRdE5YcFRhUy1GTGJDQXlVcTU4TUtaYkVDSFM0ekJiMDdBcUpNUHJCUFF4QVdibzMtRS16QVZpamMtMm1IU1pjdFA4TlJYTWJBcjNtU1c1OHJRaTZLQkV2Y2gwMGxqa3FXVlFtTXlhSGljbV9fVUdHUE9qbzZHUTdONGRSaw?oc=5",
+    "publisher_url": "https://ac-franchise.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-06T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
     "id": "74170e794a9e687c235a",
@@ -1410,6 +2444,194 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "6834f03a6ea4bebfd4e6",
+    "category": "concurrentielle",
+    "title": "Mouthe. ADMR : un engagement quotidien pour favoriser le maintien à domicile - L'Est Républicain",
+    "summary": "Mouthe. ADMR : un engagement quotidien pour favoriser le maintien à domicile L'Est Républicain",
+    "publisher": "L'Est Républicain",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSEwwWTJQSWR3ZE5VSGE1c29rOU5PLTdVSWxqekQ5ZjIxQU1VQkRxUE14WGVnVXBwMnF1dURMZEZRYlhVSnNXeW1WMUVDeUJzX1FQMVhWUmxfR0V6ckVzRWt2RXI4SkJyWWlaaGw1ajQwUGkzYjliU05rZkVvQ2JZWVQ4SnlXRmY3d042SDc1Y1BYTGF6ZkdmbnctTEhMLU9VT1VfUXUzbUZOblQ3ZDd3QzAzYVhSUQ?oc=5",
+    "publisher_url": "https://www.estrepublicain.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-02T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "2f087911d5aa9094895c",
+    "category": "concurrentielle",
+    "title": "Interview: Barbara Moser-Desmarest, Dir. Générale, réseau O2 - Franchise Magazine",
+    "summary": "Interview: Barbara Moser-Desmarest, Dir. Générale, réseau O2 Franchise Magazine",
+    "publisher": "Franchise Magazine",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1RIM1J4eEM2anMtdlB1ZERkUTcwbGJoZ0t0d0puekRJTnJnT3d5MkdZNGxKcDNkTnpfSURGMnRIME1aZDN0MkhjeUw3ekdFUGxQVjFhdk5RSS1Lb2FEdEcxd2ZPWGRMeWFzSWphZERnMzJNaTNBVEVoR0YxLVhtUWVWZ1QxUkpxU2V0OVgyQUpvNFJvd2cxNm9GUzFBTU5YQUVCR2NaaEZSUQ?oc=5",
+    "publisher_url": "https://www.franchise-magazine.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-02T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "ed029f0e9a11cf147823",
+    "category": "concurrentielle",
+    "title": "Avec Véronique Ruellou, Senior compagnie ouvre une agence à Quimperlé - Ouest-France",
+    "summary": "Avec Véronique Ruellou, Senior compagnie ouvre une agence à Quimperlé Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMmZyaEpzR1M0YldRcmRXeDcxczJWWjNZS3hMQXlFeDI1TWFIc21TUmR4aU8zVlE1YzBPTndhV3k5RUpvbU1BUlI5OGdHUnNVeE1XQ01HZDB4Y2pmU1Q0dHRpejlBNlVIOFN5TFhKV2x2MHJNNDEtTm55ZEVNZ2FHV1pIQ1VnRmE5OFVILTI0OFhCRjRuUTBzWDI0bFNHLTBoY2NsckZ0OUR2dGQ2T1FkeG5HQTVua2M1alFhVno0WWdLOW9EZHMzXzFUWHF6TW1XSEIzLV9nTkJtMVZqOUJSdm1NZlVGcHJxOUVrOTl5Zw?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-10-30T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "a35d6169ed288fe38b5b",
+    "category": "concurrentielle",
+    "title": "Avec Véronique Ruellou, Senior compagnie ouvre une agence à Quimperlé - maville.com",
+    "summary": "Avec Véronique Ruellou, Senior compagnie ouvre une agence à Quimperlé maville.com",
+    "publisher": "maville.com",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbzdTbmFPX2lsMGg5eUY1azZHVGF3VnpKRkRTMHYzRV9DV2psbVBsWTB3eTBCWEdzVndEVUtYbG9YeDZNNDdSOVA1Q0tNVmxjbHNGendLTXY4cjRPcm55UmM1R2lOR1lMXzc3dGx2N18yOXJCX1dlRVhqRE1PMHFIa3lfWEpETjRVNjZRa0JXZ2lIZ2RHWXdmMFNXUDJNRmlRSUlWdi1rWHVwRjRuS3g2V3lOREYtaVZVbGhFbW54YlBlb3RkTExj?oc=5",
+    "publisher_url": "https://quimper.maville.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-30T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
     "id": "64f5917b79ad631d19bc",
     "category": "reglementaire",
     "title": "Le crédit d'impôt SAP est préservé à l'Assemblée. Le budget 2027 poursuit son long chemin. - Aladom",
@@ -1455,6 +2677,100 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "3cfed6f92bd2a002d672",
+    "category": "concurrentielle",
+    "title": "ADMR : 4,5 millions de lignes revendiquées avec des dossiers d’aide à domicile très sensibles - Cyberattaque.org",
+    "summary": "ADMR : 4,5 millions de lignes revendiquées avec des dossiers d’aide à domicile très sensibles Cyberattaque.org",
+    "publisher": "Cyberattaque.org",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONGFpb2pDdF93YlpfWF82eFptOGZ5WTMzTXlsOXgzREF2N21FQkJOMEVmU1FSbjExMFU5amMwOVMwQmsxVk1sZDJtSjNtWHk5Q2Z1UmVaQ2Q1MTM0VFczc3QydEdTZ01uYkRKZVNPb2U4cUZvdHJXUE5XNVNZQVNsaGxzTnloeHdndE9CMU5IZHJFU1Uxejl4TVVwb3R6ekh6QnU3dDhHRHd5VGplN2hWX2lYTzl2aUlKQzFfb2hGa3FWOEY2ZjlEbGR4bk4?oc=5",
+    "publisher_url": "https://www.cyberattaque.org",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-24T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "363a2efd0e77123c9d4c",
+    "category": "concurrentielle",
+    "title": "ADMR : le réseau confirme une extraction de données, 4,5 millions de lignes annoncées - Fuites Infos",
+    "summary": "ADMR : le réseau confirme une extraction de données, 4,5 millions de lignes annoncées Fuites Infos",
+    "publisher": "Fuites Infos",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50WGpZV3NxckYzczdid0ZZc09GZWFqQWxnS2VQN0ZSMC1Fb29kQ1haTU1zQ2pjSGRJM1U3bDd1TktGbjFiVmMxeFcxUzdCalhBUWY3Um55TzNTQQ?oc=5",
+    "publisher_url": "https://fuitesinfos.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-24T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
     "id": "9c7e5d52293fc6cd51e5",
@@ -1598,6 +2914,194 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "803835f23689a1ce1675",
+    "category": "concurrentielle",
+    "title": "« Dans une situation financière insoutenable » : l’ADMR en grève - Le Dauphiné Libéré",
+    "summary": "« Dans une situation financière insoutenable » : l’ADMR en grève Le Dauphiné Libéré",
+    "publisher": "Le Dauphiné Libéré",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVZkVnJZU19YbmZuSWlVMnd2RjdfMEYyZXVHVE50c2NxY1piR3ZET0c4Wl9zWjNFRmtqOFFkbjRvWldCOHU1LUZUcGNvT1JpTVF5T1VldlZrcm0tempYS1NmcmNobEtjT0ZWbEZFOHJoTHExdHYzbVJWR2RZTkJPbXA0dkxCTVMyUDhhWjJJeUFxelRFeEdUSkdnSVlPVVotZUI4aQ?oc=5",
+    "publisher_url": "https://www.ledauphine.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-15T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "a0f55034626ab25aece4",
+    "category": "concurrentielle",
+    "title": "APEF Saint-Médard-en-Jalles ouvre ses portes en octobre - Franchise Magazine",
+    "summary": "APEF Saint-Médard-en-Jalles ouvre ses portes en octobre Franchise Magazine",
+    "publisher": "Franchise Magazine",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM0VZdlVTTXgtOW5kdTBHS1FmMzMxUE9UMThWSmo3NWRPV01MUEFLcUJaVllVd3ZTWVduZEY5REo0Z2Z2Mm0tSHFCczRGM095VmJXenhwN0hMZnZOczA3MUc3T0hRMzZYQmpnVkwxRkZDNlVQdnVOWTFnNHpkcm5UNkZTOU85RHo0X1ktNFZJQmc1TzlyUzUyeXd1eDhDcmthNUh1Y3Y5MHg?oc=5",
+    "publisher_url": "https://www.franchise-magazine.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-15T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "cf050180e875e8b32a3f",
+    "category": "concurrentielle",
+    "title": "À Pont-l’Abbé, une agence d'aide à domicile Petits-fils ouvre ses portes - Le Télégramme",
+    "summary": "À Pont-l’Abbé, une agence d'aide à domicile Petits-fils ouvre ses portes Le Télégramme",
+    "publisher": "Le Télégramme",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSzV3cGtBclAxZThZOUcteFJrYzdkZ3VDaWJhaC1CNWRDVEs3bXRsOW5RdXhqbm9XVmNDMHh4Z19ZVEwxWjE3MzFyRC1mdEpjZkx5SjVTRDZnaU04VGZGTEdTcmlDNi1KODhLN1ZuY1Bod0tFSDYtZWtkenhXMGxfSHNQczdOZkN1YjhfT2NZNU9oYlNybWN2MWdnYy1xcWZhX0ZLeTJJYmNxUlhaTWQ4akRfUWxOY1hPWl90Qy16YU5ac2tTOHBMWXdpWGhDZzNfVnNj?oc=5",
+    "publisher_url": "https://www.letelegramme.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-14T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "38d35ec1f054c1eec134",
+    "category": "concurrentielle",
+    "title": "Rezé : l’agence Shiva déménage au 56 rue de la Butte de Praud - https://infos-media-nantes.fr/",
+    "summary": "Rezé : l’agence Shiva déménage au 56 rue de la Butte de Praud https://infos-media-nantes.fr/",
+    "publisher": "https://infos-media-nantes.fr/",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EV2RQTGQ3VmZjUGZsT09vUVRuRWJ6aVBwQ09ZOUlicGRVSFBHeG9qRGtfSUI0c19NOXFLdFFrOHdtYUxUeU1lQU1aMjZyNHM?oc=5",
+    "publisher_url": "https://infos-media-nantes.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-14T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
     "id": "394d3a5404c1e202cc89",
     "category": "reglementaire",
     "title": "Crédit d'impôt services à la personne : pourquoi casser ce qui marche ? - Aladom",
@@ -1645,6 +3149,53 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "0e4c8627de444c170958",
+    "category": "concurrentielle",
+    "title": "Le service à domicile de l’ADMR fait le point - JHM",
+    "summary": "Le service à domicile de l’ADMR fait le point JHM",
+    "publisher": "JHM",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pM1lqU2ZSV2VMR3lXSUFKVDVyZ0FlZjVQblkwODc0dFlFTHVzR1dVR1h5Vm1fV0ZaRDZ0anF0Wm5tTEt4ZWEtbEZ6U0VKMFdmNnNMWWVCQlFocUJmWjNRa3ZhdnI0VzVoMXBwdw?oc=5",
+    "publisher_url": "https://jhm.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-10T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
     "id": "1bf0acd6c883ab514aeb",
     "category": "reglementaire",
     "title": "Crédit d’impôt pour les services à la personne (CISAP) : ce qui pourrait changer (ou pas) dans le budget 2027 - L'Union",
@@ -1690,6 +3241,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "e5596d6a972691808687",
+    "category": "concurrentielle",
+    "title": "Senior compagnie Côte de Goëlo propose des services d’aide à domicile à Lanvollon et ses alentours - Le Télégramme",
+    "summary": "Senior compagnie Côte de Goëlo propose des services d’aide à domicile à Lanvollon et ses alentours Le Télégramme",
+    "publisher": "Le Télégramme",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSk9majllNGxDODItNG54OVlHNE5PdlE3TGVmbUdNRzhCV1dTWi1yZHdPNUVhRXFDVkljQTZSZWJvcW9wc0VmVkFRVjI3WWRSX2ZLNWtqNVJIMnYyRmxZanNhbWZtR0wtN1NDMlVVQW9NNnZkSXcyV0ZyT2JGM3p6REZKRTFjQmx0YjR5YTdMc0ZWV0ZfYXZqLTBCbUZFS0I0YjFRXzY1b2duNW1ubUF0SHF0N1dsX0pOeDd1N0Y5QW5PMW5OQV9iV2Nrd1U3amt2MzROR0NyZXExbFJidFdURzZubHFtRHBzWHBudlNaamxNdnRjMFVMMGZFQQ?oc=5",
+    "publisher_url": "https://www.letelegramme.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-09T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
     "id": "e2cc443eec100baf6fb0",
@@ -2115,6 +3713,53 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "a9d5c61390791b95d5b7",
+    "category": "concurrentielle",
+    "title": "Senior Compagnie se développe et ouvre une nouvelle agence à Lanvollon - maville.com",
+    "summary": "Senior Compagnie se développe et ouvre une nouvelle agence à Lanvollon maville.com",
+    "publisher": "maville.com",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYldLLWpRZFdiNFBkbXpzZWJvc0h0eV9ubEw2OUJtZTNkQXY2QUdLN3dvYnVIYzJnYmJHTWRwcFhxczhocmtUMGJPU0JkSzVFTUlqSFpjZWNwQTNHU0pNU1czTWpFYTdGaGZMRlZzemhFSldlOUJlM0oxNUlsRVNIY2U2SzU0X3VrRThrYzQ3TW5uaWVIYkJ0ZlJlSHBoWFp6VDhVbTNuWklSaGZKVnNtMk5PYU1BN1NFMVA2RjQ2bDc2MmdseUpxQXp3SzBaLXU3NDJnR2Znbw?oc=5",
+    "publisher_url": "https://saint-brieuc.maville.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-05T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
     "id": "99873173c3a80ed2616c",
     "category": "reglementaire",
     "title": "APA et PCH : faut-il une prestation autonomie unique ? - Handicap.fr",
@@ -2207,6 +3852,100 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "58c614978780a8610ecc",
+    "category": "concurrentielle",
+    "title": "Une agence Shiva va s’implanter rue du Commerce à Plérin - Le Télégramme",
+    "summary": "Une agence Shiva va s’implanter rue du Commerce à Plérin Le Télégramme",
+    "publisher": "Le Télégramme",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWJvT0N0ak9Kc0NYQkRIdldGMnNxWmsxV25Md0RqZ1hIMUNVbjM0X19Nc2hHSXRMSHdoWE14NzdEZWstUkJfN3JLQWpUbFhvN2pDR0JNYkl3eUIyUXJxRW5XaVRzQmotNmZZbEpXNEJ3YkEtaXRTelJ3SWthRkRMVzFKWkc5amRocXpQX0FERkNEZFRTTmpTbGE5THhlcURCOHNGdVUyVi1IRURfTTc0djBBM05Zd0JVdWdnNWpYZw?oc=5",
+    "publisher_url": "https://www.letelegramme.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-01T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "bbf5902d1ecf33f94245",
+    "category": "concurrentielle",
+    "title": "L’ADMR toujours engagé dans le maintien à domicile - ladepeche.fr",
+    "summary": "L’ADMR toujours engagé dans le maintien à domicile ladepeche.fr",
+    "publisher": "ladepeche.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVR0NlY0alRWV2pnUm1HYy1PN29rUm81UEhhTEpnU1dnUWZ0a2p3TlczYXpGU1VDMmRoalpjY2JtdDFqbW1leW40X0FyVm5hbTF2eVQtR2xrLUtZWmRpVzdPRng0dXF5MlNud1lRWXhuX1V5cktpMFdxOHpGenRQVFhtV1Mxa0pEN2Itd25Hckd3Q1FDQUd5LUgxV0d3YU0?oc=5",
+    "publisher_url": "https://www.ladepeche.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-01T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
     "id": "e3c88228b3ad1768519b",
@@ -2303,15 +4042,250 @@
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
+    "id": "556b7480ff15316209f2",
+    "category": "concurrentielle",
+    "title": "Petits-Fils, agence d’aide à domicile pour les personnes âgées, a ouvert à Janzé - Ouest-France",
+    "summary": "Petits-Fils, agence d’aide à domicile pour les personnes âgées, a ouvert à Janzé Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVE1zVGNtNDBtT0lEajMyQzZDbXVEcG5MUm15cTh0Wm5rdTVRZXdleFROUTNvSkthNEpyOVJtbnFDWVdmNzRUazQ1ZGtybF9lWVZoWUlQZUJveVE3bzdERko0OUpabzB5V2xWQlFPM05oTlAwWnhSZ09meDN6Zm5STjFQa1FGbzJHTHZlenBreUtjbHJBa3JxY1N3ZHFBOFFsd2p4dnhIVGhjVW8wSTRLZV85WDQzNlNXWi1Tend5UFByT2daZHY5TUtUcmdrVndkUVVCUV9qQkpVMzZ3cUg2VDkwWUVCV1J5b0lzWmc3WS1uNlJtTEE?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-09-29T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "45fdbcbaa150d2e181c7",
+    "category": "concurrentielle",
+    "title": "Handicap : chez O2, des outils pour aider les administratifs et les intervenants - Le Parisien",
+    "summary": "Handicap : chez O2, des outils pour aider les administratifs et les intervenants Le Parisien",
+    "publisher": "Le Parisien",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMlhXYzc4MnNBcGFTN3lMVDZ4TVlTMzlEQ2dGS1ExTDVJRGFNVGh6MVVmSXR5bHp4SUkwNWlFdjN0MndPNkpCcC1ZRnhNVld0MGFiZlRmeXZwSE5xZ0VKWmJiaks3R0NudkNtSFFRQWFOdWhYRVhfTFE2TGRYdm53cTFFM1pyaHlKTzVuNjhpcjBBeTlPY2xKZnRzcHBpSU5Ob0NXbjBseDd5bE5MS2hKZ1dqOHA3M1lqTTJoeEFhOUFZNURwaW9kaHNHc0w2cmlKYTVjSWxjNHFmdko4TzNqMmhEVzM2d25FdkVPMi14Z1B2WHU3cy14Rw?oc=5",
+    "publisher_url": "https://www.leparisien.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-09-29T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "e5fc8cb57d0c1d54402b",
+    "category": "concurrentielle",
+    "title": "À Guer, une nouvelle organisation pour combiner aide et soins à domicile - Ouest-France",
+    "summary": "À Guer, une nouvelle organisation pour combiner aide et soins à domicile Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZWQ0N0xEWFh3WXFaZlB3WVQ5d1RsczJ6RlNrdHpJdENXYkJ1dzBCS3JNTG9JNGozU2dFRlU4R0dDZDZBM0hYQUxlVzU4THI0T2tRdFY2SW5wSVNVMnU0VzFMM012elZjTVNSNEU0ci1zbWFPdy1zZmc0OU1EbHdBelpRRm51QU4xVG5tS3dxLWlpbWtqOFdQUEdqa1BzYkRGUldPaFpmcDNsdjVDSGJwRGxFVnFPOGFRdXRjSTlyODBUTnJ2eXB5NU9qbXJCYjBkeHdLOWpLRThiR0YyN0N2QVd4N211MG44WGloUw?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "France",
+    "published_at": "2026-09-28T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "fba02fcfbb24a4557d3f",
+    "category": "concurrentielle",
+    "title": "Saint-Hilaire-du-Rosier. Pourquoi les aides à domicile de l’ADMR seront en grève lundi - Le Dauphiné Libéré",
+    "summary": "Saint-Hilaire-du-Rosier. Pourquoi les aides à domicile de l’ADMR seront en grève lundi Le Dauphiné Libéré",
+    "publisher": "Le Dauphiné Libéré",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWlV5X3k5clFoSk1TaHk2WlFaU2tkT2QtSG93cm0wUHdlNmhscno5VW11a1I0by0tSHRxcUluX01LbmhtcHRRTlgyQm1TU3pCTXh5cG1idV94cy1tOGR3VjFTZ2U1SDFqNGxkQ3BnWW5Ra3BYLWs2QmZvcmM3cjlYUVpYWEtQRmUtOW03b1k5UDRaZVlkM1pLXzA4dWlXNHRsd1hWMEd5Rk03RmZPS0h0WXBhNDl2MDlDRWo3SWtqMnBUdEFiV3VIaVBINnZSNlpnMGc?oc=5",
+    "publisher_url": "https://www.ledauphine.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-09-26T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "b57e228d11dd50939510",
+    "category": "concurrentielle",
+    "title": "Trois frontières. Ménage et repassage à domicile : Shiva étend son réseau à Sierentz - L'Alsace",
+    "summary": "Trois frontières. Ménage et repassage à domicile : Shiva étend son réseau à Sierentz L'Alsace",
+    "publisher": "L'Alsace",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRTg5ZG1RdHhYLWtOZE9hczZHQlNjT0N1YU1raEsxbk05a2hTRXp4by1sNkt4bXAzTnRacDVobFkwX1lsV3NpTXZJa1I2V3M1MEdHRjhHd24zWm10eTMzU3BSRUUydmFlVDFzSTFvc25BWklkWXdsZGhRcXRpdjNWV2pEYXZvcHhRVG9Xd1g3WUttYjV3eVNwaUprZGxucGFOLXJiU2pXVkxUTXM?oc=5",
+    "publisher_url": "https://www.lalsace.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-09-25T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
     "id": "fc1239b0f6875b6b3b8c",
-    "category": "economique",
+    "category": "concurrentielle",
     "title": "Dans le Morbihan, face au défi du recrutement, l’ADMR mise sur le lien social - Ouest-France",
     "summary": "Dans le Morbihan, face au défi du recrutement, l’ADMR mise sur le lien social Ouest-France",
     "publisher": "Ouest-France",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYnVCU2drb1hKazlIX2FHNm05SFJuU0p5TzQ0VF8zUkx3T19tWjFsR2dXcHNpMUF0dVh2VHdod2ZHUkpNbGxlTzJiZ01pRHZHb0lXdlhYQ18zZ0stNnk4a1pDdXhmdzJYdl9pQzNQcHQ3cDd0UjhOTmZSSk9CcE04MTd6VFo2ZHEwQW9ycG03bzJjQmVIOTBReW9YN0xLMTJ6RXd1Zm50ZWJqMGpYNWo5S1NpMl9LWU1ZNmJxN2xDUHdGYTJ4dWdXUXZlSXhnOTQ5X2JzMnBMajROZmRCSjk1SEJMN09ERXA0Tlo3Ung1WXNNMElU?oc=5",
     "publisher_url": "https://www.ouest-france.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28SMIC%20OR%20inflation%20OR%20recrutement%20OR%20vieillissement%20OR%20financement%20OR%20%22pouvoir%20d%E2%80%99achat%22%20OR%20%22co%C3%BBts%20salariaux%22%20OR%20p%C3%A9nurie%29%20%28France%20OR%20Occitanie%20OR%20H%C3%A9rault%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": "France",
@@ -2348,6 +4322,100 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "aed734a1b6d1a57adaa4",
+    "category": "concurrentielle",
+    "title": "Senior Compagnie s’implante dans le golfe de Saint-Tropez avec une agence couvrant 7 communes - AC Franchise",
+    "summary": "Senior Compagnie s’implante dans le golfe de Saint-Tropez avec une agence couvrant 7 communes AC Franchise",
+    "publisher": "AC Franchise",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTlhYRUt0MURHYWN3YjB5Ql8wNlAxcVRJVHRKUXVHR0k3cTJKcUdqdEVvY3BleU9jSWJyWTJxYk42WXV5dFJDUkZvV0UxNm1pUDRheGxVdVBDZ0s5NWFjOGRfNU1Dc0pjeTJ0SjdEVEVkdWNuQzN0VEtJQ0F4dEUtM2Y1cWl0Y1pMcnhwZEVyUlJVRS1JVUJuZHBGTUJ0cURmNFFnREk0MGRnelpOYXp2cExHZ2VIMFczU3R0X2ZUN3F1N0E?oc=5",
+    "publisher_url": "https://ac-franchise.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-09-24T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "4d8086d6169f5a54f7bf",
+    "category": "concurrentielle",
+    "title": "Face à la hausse des prix des carburants, les aides à domicile d'Ardèche \"ressentent une grande solitude\" - ici.fr",
+    "summary": "Face à la hausse des prix des carburants, les aides à domicile d'Ardèche \"ressentent une grande solitude\" ici.fr",
+    "publisher": "ici.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcnlLc0lGMUxiSHYxbnlTa0p0cVRVU1BaaGJfczVPaWJRN1dWRFItcUVzM0FWZXJyd19ycEZhMGFMN3NYZTVnOTBRTlAwdFl1QWlINU9PUWphTWFfMkhQeUtJU05XUnJVaEVZTlQya244ZDVaVEw2cnRJTVEwQTRkMVQ2UjB3Q1hWVzVwNER2MHlHT2ZNRWc4S1VQTnJyOXhRbjFGT21CLVE4NGp3ZmFjTWFTTHNWS05FNkc0RnV4QUtKeUtNUkwxZA?oc=5",
+    "publisher_url": "https://www.ici.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-09-22T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
     "id": "3691dcee92a6fec35ddb",
@@ -2442,6 +4510,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "26205a856e234bcf217e",
+    "category": "concurrentielle",
+    "title": "Emploi. Aide à domicile : l'ADMR recrute 200 personnes en CDI dans le Calvados - tendanceouest.com",
+    "summary": "Emploi. Aide à domicile : l'ADMR recrute 200 personnes en CDI dans le Calvados tendanceouest.com",
+    "publisher": "tendanceouest.com",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUndZa2ZYM1NZZGpENU9PUnphM1JtOWFQVFlWeXdxclE1a0dra1lUblNLaFVqcXlyNXlDVWZQeEphTGhOaUJnc0k3Z2gyU1ZyaUtrclo1ck4zUW9IUTY3LVB3VUxmc1pmd2FJZHJtYkdhZjZsRjcwUTJJeDBtY0NzUmdQWjRGTXo1SGQ3RV9yb1hWVlZJcExyaDdjcXJjVVl5MkZJSTk1TVdycG13RWowLTFQa2I5NjNGSWFQNmxBWQ?oc=5",
+    "publisher_url": "https://www.tendanceouest.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-09-07T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
     "id": "d636d0116d5830dc76e5",
@@ -2583,6 +4698,194 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
+  },
+  {
+    "id": "0a5c0db1f1c5cd686ee1",
+    "category": "concurrentielle",
+    "title": "O2 ouvre une nouvelle agence à Brignoles et vise une dizaine de recrutements en un an - Petites Affiches",
+    "summary": "O2 ouvre une nouvelle agence à Brignoles et vise une dizaine de recrutements en un an Petites Affiches",
+    "publisher": "Petites Affiches",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMXp5NjVvVTF0ZWRucENtQVF2R0RSVEdQWjdWN3c4RDNJd2Z5ZXY1TjIzcHNjSWRBMEJvSHdZYndYS2loclpfN3owN1FkUTdGVW5kQ2s5eURZTVVLeWVXLXlSbk5tb0F1dTZWZGtZVWoxVTZxZU5FSDBCbmU1bEZjYjVEdHVuUzR5SHFhYjJMdktwUzhST3hHN3ltSnliUkxGbUE?oc=5",
+    "publisher_url": "https://www.petitesaffiches.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-08-31T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "34be094065663fb03b15",
+    "category": "concurrentielle",
+    "title": "Service à domicile : l’agence O2 d’Épinal recrute ! - 100% Vosges",
+    "summary": "Service à domicile : l’agence O2 d’Épinal recrute ! 100% Vosges",
+    "publisher": "100% Vosges",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3NzWHZpdDJqaUZtTlgyM1U0c0lySlhZWXpzOWZSeDZGeXd3b3dKM0tVY002ZThnX2w0V3d1aTNiYS1TaE94ZnFKWDZTd0l4SEVkcEVZMGU0VUpoUEd0cTdsVHhYOWhtMHRGbHpzUE9FcmVjVTdJVkZ2VV9SZUZoX2FnNTBYRDFrbXNrdWViVQ?oc=5",
+    "publisher_url": "https://www.centpourcent-vosges.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-08-29T13:22:15Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "18e59fedbfb67bbe2311",
+    "category": "concurrentielle",
+    "title": "Petits-fils : entreprendre sur un marché de l’aide à domicile en pleine croissance - Toute la Franchise",
+    "summary": "Petits-fils : entreprendre sur un marché de l’aide à domicile en pleine croissance Toute la Franchise",
+    "publisher": "Toute la Franchise",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU1psd0ZUdnZYV01KT3k0YUtVMjJQWmtfeE44Y2RzS294SkdHQ3hmZEx0c3dqX3BTdVh4bDhoWHc0dHdIVDZySzNWa3NpbWd0TlJQa2U1WUJFQUpzd3UzME54bWJjdFRUNUZ0U0FWc1U0N0ttel83c0ZDS1BGNmJxZzRoS1dFTGtpRTV0X18yT3lZLVBxMWxFQ2JkWmFlZw?oc=5",
+    "publisher_url": "https://www.toute-la-franchise.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-08-26T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "5eb1c2b35121d7f2221d",
+    "category": "concurrentielle",
+    "title": "Shiva fait le ménage dans les idées reçues - CB News",
+    "summary": "Shiva fait le ménage dans les idées reçues CB News",
+    "publisher": "CB News",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pTUpNZ2hHVlN2dFdaUnJBYXpnSVNBbXdIWEp0Tk9Tczc2OVBhdTc2ZmQwVkRfUkZBMnZpX21UNzRjN19zT3JxX0g1UkpRXy1lcjRTM0dQbzBKR3FxalZUbzhaZy1KV2NURDdzOXlaMDEwdw?oc=5",
+    "publisher_url": "https://www.cbnews.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-08-25T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-16T15:10:23Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
     "id": "395fa1ffc5829b7878ac",
