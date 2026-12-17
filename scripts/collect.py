@@ -14,6 +14,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -75,19 +76,24 @@ def score_item(publisher_url, publisher, author, published, title, summary):
     }
     return {"score": sum(x["score"] for x in criteria.values()), "criteria": criteria, "disclaimer": DISCLAIMER}
 
+def normalize_territory_text(value):
+    value = unicodedata.normalize("NFKD", value.lower())
+    value = "".join(char for char in value if not unicodedata.combining(char))
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", value).split())
+
+
+@lru_cache(maxsize=1)
+def department_directory():
+    return json.loads((ROOT / "data" / "departments.json").read_text(encoding="utf-8"))
+
+
 def territory_from(*values):
-    text = unicodedata.normalize("NFKD", " ".join(value or "" for value in values).lower())
-    text = "".join(char for char in text if not unicodedata.combining(char))
-    if "beziers" in text:
-        return "Béziers"
-    if "clermont" in text and "herault" in text:
-        return "Clermont-l’Hérault"
-    if "herault" in text:
-        return "Hérault"
-    if "occitanie" in text:
-        return "Occitanie"
-    if "france" in text or "francais" in text or "nationale" in text:
-        return "France"
+    text = f" {normalize_territory_text(' '.join(value or '' for value in values))} "
+    departments = department_directory()
+    for department in sorted(departments, key=lambda item: len(item["name"]), reverse=True):
+        name = f" {normalize_territory_text(department['name'])} "
+        if name in text:
+            return department["name"]
     return None
 
 def feed_url_for(category):
@@ -170,6 +176,8 @@ def main():
                 item["first_collected_at"] = timestamp
                 existing[item["id"]] = item
                 changed += 1
+        for item in existing.values():
+            item["territory"] = territory_from(item.get("title"), item.get("summary"))
         articles = sorted(existing.values(), key=lambda a: a.get("published_at") or "", reverse=True)[:1000]
         category_status.update({"last_success": timestamp, "feed_name": FEED_NAME, "sources_consulted": [feed_url], "errors": [], "items_received": len(collected), "new_or_changed": changed, "limit": "Le flux agrégateur fournit des métadonnées ; aucune vérification intégrale ou source sociale."})
         status["last_success"] = timestamp

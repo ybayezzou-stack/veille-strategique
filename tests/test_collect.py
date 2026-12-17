@@ -72,6 +72,16 @@ class CollectionTests(unittest.TestCase):
         self.assertTrue(stored[0]["changed"])
         self.assertEqual(status["categories"]["reglementaire"]["new_or_changed"], 1)
 
+    def test_successful_collection_migrates_old_non_department_territories(self):
+        previous = dict(self.item, id="legacy", title="Actualité nationale", territory="Occitanie")
+        self.articles_path.write_text(json.dumps([previous]), encoding="utf-8")
+
+        self.run_collection(("https://news.google.com/rss", [dict(self.item)]))
+
+        stored = json.loads(self.articles_path.read_text(encoding="utf-8"))
+        legacy = next(article for article in stored if article["id"] == "legacy")
+        self.assertIsNone(legacy["territory"])
+
     def test_collection_failure_is_recorded_without_success_timestamp(self):
         with (
             mock.patch.object(collect, "DATA", self.data_dir),
@@ -120,9 +130,30 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(urlopen.call_count, 2)
         sleep.assert_called_once_with(1)
 
-    def test_territory_is_not_assumed_from_search_query(self):
+    def test_territory_is_only_assigned_when_a_department_is_named(self):
         self.assertIsNone(collect.territory_from("Une mesure pour les services à domicile"))
-        self.assertEqual(collect.territory_from("Une agence de Béziers"), "Béziers")
+        self.assertIsNone(collect.territory_from("Une agence de Béziers"))
+        self.assertEqual(
+            collect.territory_from("Une agence de Béziers, dans l'Hérault"),
+            "Hérault",
+        )
+        self.assertEqual(collect.territory_from("Actualité à Mayotte"), "Mayotte")
+        self.assertIsNone(collect.territory_from("Une information nationale en Occitanie"))
+
+    def test_department_directory_contains_all_101_departments(self):
+        departments = json.loads(
+            (Path(__file__).resolve().parents[1] / "data" / "departments.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(len(departments), 101)
+        self.assertEqual(len({department["code"] for department in departments}), 101)
+        self.assertEqual(len({department["name"] for department in departments}), 101)
+        expected_codes = (
+            {f"{code:02}" for code in range(1, 20)}
+            | {"2A", "2B"}
+            | {str(code) for code in range(21, 96)}
+            | {"971", "972", "973", "974", "976"}
+        )
+        self.assertEqual({department["code"] for department in departments}, expected_codes)
 
 
 if __name__ == "__main__":

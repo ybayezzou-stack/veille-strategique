@@ -1,10 +1,10 @@
 # AZAÉ INTELLIGENCE
 
-**Anticiper, comprendre et mieux décider.** Site de veille publique destiné au suivi des services à la personne, avec un périmètre local Béziers–Clermont-l’Hérault, Hérault, Occitanie et France.
+**Anticiper, comprendre et mieux décider.** Site de veille publique destiné au suivi des services à la personne dans les 101 départements français, métropole et outre-mer.
 
 ## Site
 
-Le site est une application statique HTML/CSS/JavaScript sans dépendance de serveur. Les pages réglementaire, économique, concurrentielle, technologique, PESTEL, journal des sources, notes de veille, axes de surveillance, analyse personnelle et À propos sont regroupées dans `index.html`. Recherche, filtres, export CSV et impression (enregistrer en PDF depuis le navigateur) sont inclus. Les axes et notes personnelles restent dans le stockage local du navigateur ; ne saisissez pas de données confidentielles.
+Le site est une application statique HTML/CSS/JavaScript sans dépendance de serveur. Les pages réglementaire, économique, concurrentielle, technologique, PESTEL, journal des sources, notes de veille, axes de surveillance, analyse personnelle et À propos sont regroupées dans `index.html`. Recherche, filtres par département, dates et score, export CSV et impression (enregistrer en PDF depuis le navigateur) sont inclus. Le répertoire des départements est dans `data/departments.json`. Les axes et notes personnelles restent dans le stockage local du navigateur ; ne saisissez pas de données confidentielles.
 
 ### Activer GitHub Pages
 
