@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-16T15:14:56Z",
+  "last_success": "2026-12-17T07:09:09Z",
   "categories": {
     "economique": {
       "last_success": "2026-12-16T15:13:10Z",
@@ -13,14 +13,14 @@
       "limit": "Le flux agrégateur fournit des métadonnées ; aucune vérification intégrale ou source sociale."
     },
     "reglementaire": {
-      "last_success": "2026-12-16T15:14:56Z",
+      "last_success": "2026-12-17T07:09:09Z",
       "sources_consulted": [
         "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr"
       ],
       "errors": [],
       "feed_name": "Google Actualités RSS (indexation publique)",
       "items_received": 50,
-      "new_or_changed": 1,
+      "new_or_changed": 3,
       "limit": "Le flux agrégateur fournit des métadonnées ; aucune vérification intégrale ou source sociale.",
       "attempted_at": "2026-12-16T15:13:09Z"
     },
