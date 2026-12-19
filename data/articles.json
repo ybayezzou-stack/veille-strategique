@@ -1,5 +1,99 @@
 [
   {
+    "id": "44bbe84a16f7e29f0d99",
+    "category": "reglementaire",
+    "title": "Crédit d'impôt de 50 % : cette règle méconnue du fisc à vérifier avant le 31 décembre pour ne pas retarder votre remboursement d'un an - Bourse Inside",
+    "summary": "Crédit d'impôt de 50 % : cette règle méconnue du fisc à vérifier avant le 31 décembre pour ne pas retarder votre remboursement d'un an Bourse Inside",
+    "publisher": "Bourse Inside",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMVRxRHhwdEdLTTRDVE1UQVFzTnlKRU5tTE1MbEo1WkYwNG90T0V5Y0lmS2NVMTltdzhNM3J6VGx5b3NBWHNkZG42VkVxRTRrVFBwb3Ryd0ZFN1BSLXczQkdLOENMdjQtNUZLSWtTRmhuS1RQb0JTdXFPWEhqWmY4OVJnaDRMSncwMEhNVDJ5UC14UUVxRERjeU9DSFFtcWN6dkYtejNIMmtBOGJ3YUlHSUk5SWFOV2oxcXZjQTh3VjlLVV9sSWFsWDhWWkJUMzhqNXZTRnMyS3BHaG5FNEtEQ1U2M2J4MWtNMzZ6WkJROElENGZy?oc=5",
+    "publisher_url": "https://bourseinside.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-18T04:28:54Z",
+    "effective_date": null,
+    "collected_at": "2026-12-19T06:57:46Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-19T06:57:45Z"
+  },
+  {
+    "id": "bbca6c5d68b8e4010a50",
+    "category": "reglementaire",
+    "title": "Impôt sur le revenu - Crédit d'impôt pour l'emploi d'un salarié à domicile - Mairie de Canet-en-Roussillon",
+    "summary": "Impôt sur le revenu - Crédit d'impôt pour l'emploi d'un salarié à domicile Mairie de Canet-en-Roussillon",
+    "publisher": "Mairie de Canet-en-Roussillon",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONDBZUlM3eUVGTWhvcmw2eXlEeTBCQ3hFN0RLRFFwWFJaNHBQbExEQ3MwaVFDcXY5T1ZJeDJsQlFGbUtvbE9ZNHROTTQtRE5TUEdOSGhvWk5iX05rODVqalA5eFJ3cmxjcFZZWGpqN1QtY1ZtZU9wLWppZVY1ekpOSEdEYWluZGhyYThrSGh4Y3M4V1ZU?oc=5",
+    "publisher_url": "https://www.canetenroussillon.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-17T19:24:17Z",
+    "effective_date": null,
+    "collected_at": "2026-12-19T06:57:46Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-19T06:57:45Z"
+  },
+  {
     "id": "26aa4fe1f63c58b92690",
     "category": "concurrentielle",
     "title": "«On fait des choses formidables» : comment des personnalités politiques ont accompagné le fondateur de Shiva - Europe 1",
@@ -232,7 +326,6 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
-    "changed": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
@@ -389,9 +482,9 @@
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
-    "published_at": "2026-12-07T11:00:29Z",
+    "published_at": "2026-12-07T08:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-18T07:12:15Z",
+    "collected_at": "2026-12-19T06:57:46Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -704,7 +797,6 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
-    "changed": true,
     "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
@@ -753,6 +845,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "1565399c145deae0ec37",
+    "category": "reglementaire",
+    "title": "APA à domicile : la DGCS défend des évolutions décriées par le secteur - Le Media Social",
+    "summary": "APA à domicile : la DGCS défend des évolutions décriées par le secteur Le Media Social",
+    "publisher": "Le Media Social",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTVdFM1luZVpPTEpLNnBDUDNXaUh5U3lWb3J2WC1QeUhLb1RoaXZNaWJlTFFEanlWLVQ0d0ktVE1rV3pqUm5aVC1RdlFjWlZVMTFlWkNDNXI5eXFnNGk3YUlsZEdzSEVyczFiR0d4TnlnanV5NHc3YU8tQWdZbEpkQ2ZkbVFvTDNmTFNlaWVLU05Rb3lMNE1oTHZScnFvN1NITE5CZ3B4OA?oc=5",
+    "publisher_url": "https://www.lemediasocial.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-04T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-19T06:57:46Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-19T06:57:45Z"
   },
   {
     "id": "0dc539d836bfdc2fcc2c",
@@ -3572,7 +3711,6 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
-    "changed": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
@@ -5359,7 +5497,6 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
-    "changed": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
