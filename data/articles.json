@@ -514,7 +514,6 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
-    "changed": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
@@ -1141,9 +1140,9 @@
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
-    "published_at": "2026-11-30T10:30:00Z",
+    "published_at": "2026-11-30T08:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-16T15:09:05Z",
+    "collected_at": "2026-12-20T06:59:42Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -1173,6 +1172,7 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
