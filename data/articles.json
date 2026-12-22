@@ -1,5 +1,52 @@
 [
   {
+    "id": "4f2397703a0be7940be6",
+    "category": "reglementaire",
+    "title": "Emploi à domicile, dons, garde d'enfants : qui se partage 19,6 milliards d'avantages fiscaux ? - Actual Immo",
+    "summary": "Emploi à domicile, dons, garde d'enfants : qui se partage 19,6 milliards d'avantages fiscaux ? Actual Immo",
+    "publisher": "Actual Immo",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45dUFhdFhmZGZyZkhWQzV3ODJPbnFSdVNUT2RzVWFLTHhrMGpRQnNUdGFWYzh2OUhQem9nMlc1dk5UQURXYnQxOWFxOXI0cWtDaXRuM1BFOWNHTEdac2l0N0I2dS10QQ?oc=5",
+    "publisher_url": "https://www.actual-immo.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-21T10:17:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-22T07:17:30Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-22T07:17:29Z"
+  },
+  {
     "id": "b1406c4800857e742fd0",
     "category": "concurrentielle",
     "title": "Loir-et-Cher : comment l’ADMR a sous-estimé les trajets au détriment de ses aides à domicile - Entrevue.fr",
@@ -1130,14 +1177,14 @@
   },
   {
     "id": "4c9a45a7bbcdec52e56f",
-    "category": "technologique",
+    "category": "reglementaire",
     "title": "Aide à domicile et autonomie : les six candidats à l'élection présidentielle dévoilent leur programme (salon SAP) - AEF info",
     "summary": "Aide à domicile et autonomie : les six candidats à l'élection présidentielle dévoilent leur programme (salon SAP) AEF info",
     "publisher": "AEF info",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNDhFY0JRVTZ1UmJteEttaHZObEhQNWd3RGxxYlZLdnVlMGRoY2xJQW1nQzJKZmx6NWpEbzdCUzVuWWRIZmJVamN2SlVyYjM2YUJvT2U1VWJjQ09GbzZqSDlYcm0tclo1b2ZjeWUtMU5pZEw1aWtwLWFUS2g5RU9fVUZYMldQQjFVMjB4OUpUTXJwV2NtMjRhZzVlNU5wQkNoX1paQU5LSXFkNUtTNERMTm5RajVmdU5zYjU0ajVGX0VmT2lrYjlETmhHVFplc0JSUGNTb01OZkNqSFZwTjdj?oc=5",
     "publisher_url": "https://www.aefinfo.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
@@ -1643,7 +1690,6 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
-    "changed": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
@@ -2542,9 +2588,9 @@
   {
     "id": "dce1249751a6d8ebe950",
     "category": "reglementaire",
-    "title": "Cyberattaque chez Opco EP, un acteur majeur de la formation professionnelle en France - FrenchBreaches",
-    "summary": "Cyberattaque chez Opco EP, un acteur majeur de la formation professionnelle en France FrenchBreaches",
-    "publisher": "FrenchBreaches",
+    "title": "Cyberattaque chez Opco EP, un acteur majeur de la formation professionnelle en France - French Breaches",
+    "summary": "Cyberattaque chez Opco EP, un acteur majeur de la formation professionnelle en France French Breaches",
+    "publisher": "French Breaches",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGp5bm5ORVNXa1pWLWxKSXhDRUlkQ0xNUkhhMVVPcUhlVFhGbDRvLUFfcWxOUWRhRHhiNUg3RC1FdTJEaklHZWRTZ2dyaXlDb29SQmF1WVFsWEV1eVhlTndaZnB0cmwxRDh6VEFZOG1JbXd5MU1LN3RzSGw3WWdaQjNhTTZ2WnUzQ3oySUZ3VFJ2MDlqNlljWm9iblVZdw?oc=5",
     "publisher_url": "https://frenchbreaches.com",
@@ -2554,7 +2600,7 @@
     "territory": null,
     "published_at": "2026-11-26T08:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-16T15:09:05Z",
+    "collected_at": "2026-12-22T07:17:30Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -2584,6 +2630,7 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
@@ -5315,9 +5362,9 @@
   {
     "id": "1ab818af76a48be59bd3",
     "category": "reglementaire",
-    "title": "Budget 2027 : faut-il abaisser le taux de crédit d'impôt de certaines activités de services à la personne - Les Echos",
-    "summary": "Budget 2027 : faut-il abaisser le taux de crédit d'impôt de certaines activités de services à la personne Les Echos",
-    "publisher": "Les Echos",
+    "title": "Budget 2027 : faut-il abaisser le taux de crédit d'impôt de certaines activités de services à la personne - Investir Les Echos",
+    "summary": "Budget 2027 : faut-il abaisser le taux de crédit d'impôt de certaines activités de services à la personne Investir Les Echos",
+    "publisher": "Investir Les Echos",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOGczNzRrNVlfY3N5cjlrS0VCZEpNWkdDYUhRQk5BaFlfdUh1dV9uWVZVVHNVdUFoTUdLUlBvMnh6YVlpQ3hSQ2M2cWZQR2szUXJNcFRPUXNTUkFubGdxNmxPM1ZhSkt6Y0NrSFlZeUZIbWp5Q3RTZ29iM1duN1VZd05vc2MwV2VRSlRVV3czenZpTG5YNHZwaDd5TE5UUHNsWlg5RTU0cVRveXU0aFpsbzZHS1NzLW45WHVud21Md0sxb2JXVjM4b3JyODdhc0g2RXE5Ym1OVko0ZWdBRkRWclVGU3lSZHZ5ekM1OWx3?oc=5",
     "publisher_url": "https://investir.lesechos.fr",
@@ -5327,7 +5374,7 @@
     "territory": null,
     "published_at": "2026-10-07T07:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-21T07:34:03Z",
+    "collected_at": "2026-12-22T07:17:30Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -5409,14 +5456,14 @@
   },
   {
     "id": "348a7f96237fe02b2379",
-    "category": "technologique",
+    "category": "reglementaire",
     "title": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" - Le Media Social",
     "summary": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" Le Media Social",
     "publisher": "Le Media Social",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ29ERHlKMnBnVTEybFE1R0hrTkNPbzdYWHphaTJUcVZ1UTI2RkEtYlRCV0RIYXlNUkNna1VISWpQc1RqaEpac0JndTctV0hSZmpfY0pvQjN2NmRtN21pVDlXUGNZc3ZlQ1gyUHltUUt1b3czazRHQ084WVVMT1NsaHVTVUVxOFhOaWFrek80OHBLVUdnRzljVXNRczZGZndtN1dTRVpzRWhnLXZILUQzOFNNRVp3UQ?oc=5",
     "publisher_url": "https://www.lemediasocial.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
