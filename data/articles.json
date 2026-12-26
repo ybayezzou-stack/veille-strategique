@@ -1,5 +1,52 @@
 [
   {
+    "id": "d6d07212f7f8b4e1af5c",
+    "category": "reglementaire",
+    "title": "Débarras de logements : Bercy confirme la TVA à 20 % et l’exclusion du crédit d’impôt - Politique Matin",
+    "summary": "Débarras de logements : Bercy confirme la TVA à 20 % et l’exclusion du crédit d’impôt Politique Matin",
+    "publisher": "Politique Matin",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdXE4SnpQMlpKRVdrMjA2TzN0S2dpdVBFMFNtenVXTjJob215MHJpUVFTRnByT3RkV3l5dHRza2FQY1pKU0dmNzdnQS1ZSHhGOWhhdk1CR2FSRFhGM0NvV3VMdmtNYkw2RDVsTFVGalpLNkNCd0ZEcWRmVDFPZkhwWA?oc=5",
+    "publisher_url": "https://www.politiquematin.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-26T00:51:14Z",
+    "effective_date": null,
+    "collected_at": "2026-12-26T07:05:53Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-26T07:05:53Z"
+  },
+  {
     "id": "c3008a4cfd3277569a38",
     "category": "reglementaire",
     "title": "APA à domicile : anticipez la hausse avec ce simulateur à Antibes - Presse Agence",
@@ -49,9 +96,9 @@
   {
     "id": "4f2397703a0be7940be6",
     "category": "reglementaire",
-    "title": "Emploi à domicile, dons, garde d'enfants : qui se partage 19,6 milliards d'avantages fiscaux ? - actual-immo.fr",
-    "summary": "Emploi à domicile, dons, garde d'enfants : qui se partage 19,6 milliards d'avantages fiscaux ? actual-immo.fr",
-    "publisher": "actual-immo.fr",
+    "title": "Emploi à domicile, dons, garde d'enfants : qui se partage 19,6 milliards d'avantages fiscaux ? - Actual Immo",
+    "summary": "Emploi à domicile, dons, garde d'enfants : qui se partage 19,6 milliards d'avantages fiscaux ? Actual Immo",
+    "publisher": "Actual Immo",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45dUFhdFhmZGZyZkhWQzV3ODJPbnFSdVNUT2RzVWFLTHhrMGpRQnNUdGFWYzh2OUhQem9nMlc1dk5UQURXYnQxOWFxOXI0cWtDaXRuM1BFOWNHTEdac2l0N0I2dS10QQ?oc=5",
     "publisher_url": "https://www.actual-immo.fr",
@@ -61,7 +108,7 @@
     "territory": null,
     "published_at": "2026-12-21T10:17:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-25T07:17:12Z",
+    "collected_at": "2026-12-26T07:05:53Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -5498,7 +5545,6 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
-    "changed": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
