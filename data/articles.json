@@ -1,5 +1,99 @@
 [
   {
+    "id": "da313c5cee7bc58ac537",
+    "category": "concurrentielle",
+    "title": "Bournezeau. Les salariés de l’ADMR ont reçu des véhicules professionnels - Ouest-France",
+    "summary": "Bournezeau. Les salariés de l’ADMR ont reçu des véhicules professionnels Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbG9lZlpNY053UVVYbmpyMkVNdHl6bzNSRGM4aEVGaWd0TFdiNy1yN0JNOXNKUUE0dFMtXzZaLVNMc05EdGFfVWFDX1Njc1ZDQWlvQ2FEUGRpcG1aUWZpOGlRMDQwVUVybEdBbEVSVHJXLWpvRWpDSFFfMUtXX3pONEN6VTZ6RGFqWG9TN2RUYzc3dmtVajVrZlJHb2FwTjBCNG9OVXhnd2h2WjV0dWR0Qno0OGRDUzZBbkI5RWpvWkFuVDFsT3YwTzlxbTJWTDg5ejVyQ2NlR2dyRXZycXZ6RXFQd1o3Wl9WWmdBWjR6M0EyajJXS1RES095TktqQQ?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-28T05:17:42Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
+    "id": "a3742cebf6639872d880",
+    "category": "concurrentielle",
+    "title": "Quand les fêtes ravivent la solitude des seniors, les auxiliaires de vie Petits-fils se mobilisent pour recréer du lien - Toute la Franchise",
+    "summary": "Quand les fêtes ravivent la solitude des seniors, les auxiliaires de vie Petits-fils se mobilisent pour recréer du lien Toute la Franchise",
+    "publisher": "Toute la Franchise",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSHV4WV9VZEFyMUlPbjY5ZElhYWNfUDNheGdadWswZlFma2ktZE9TRGVnX0pwZzN1VkFDSGJNQlh6MzZCZXBoMEg4MW9jYk9xRzVFTmF5NDk3enFKOWprZlg0ZlZOSFNUTnJzU1FGZWE3c3g2SUlqNlFnRXV6WXNqV251SUdCLVdET0F0WFhmZEVHWU1Ycm1ibFlfSVQ0QXVETE5lbjZ3?oc=5",
+    "publisher_url": "https://www.toute-la-franchise.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-27T16:00:19Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
     "id": "f52fc7245f5c6e36ba5e",
     "category": "reglementaire",
     "title": "Petit bricolage : un code dédié dans la nouvelle nomenclature de l’artisanat dès 2027 - Juriguide",
@@ -45,6 +139,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-27T07:03:44Z"
+  },
+  {
+    "id": "d8862d9151c542100317",
+    "category": "technologique",
+    "title": "Aide à domicile : voici les seniors qui devront payer davantage en 2027 - Var Actu",
+    "summary": "Aide à domicile : voici les seniors qui devront payer davantage en 2027 Var Actu",
+    "publisher": "Var Actu",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVW5sVlBnclR2c1VDQmxaSXNFcXBaQ2RGR2hxRnNHeFM3ZDNtYlg4OWdhMmk3SUlpSGdiTGdtZFRyQ2R1VGRxRXExQXVYZjBLYzdhNEdsSmppbW9QOHJRcTVHQXpvVWhEcEpuOFJhcU9DYjFvUGVxdXo2MVNkMlpKLTA2SDNIdHFyNzhVeTR5dXB0ZXF6SVBraw?oc=5",
+    "publisher_url": "https://www.varactu.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "Var",
+    "published_at": "2026-12-26T08:12:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
   },
   {
     "id": "d6d07212f7f8b4e1af5c",
@@ -94,21 +235,21 @@
     "first_collected_at": "2026-12-26T07:05:53Z"
   },
   {
-    "id": "c3008a4cfd3277569a38",
-    "category": "reglementaire",
-    "title": "APA à domicile : anticipez la hausse avec ce simulateur à Antibes - Presse Agence",
-    "summary": "APA à domicile : anticipez la hausse avec ce simulateur à Antibes Presse Agence",
-    "publisher": "Presse Agence",
+    "id": "03efb6df1aa018b5ca4a",
+    "category": "technologique",
+    "title": "Aide à domicile dans le Var : un appel à projets pour améliorer les services de proximité - Économie Matin",
+    "summary": "Aide à domicile dans le Var : un appel à projets pour améliorer les services de proximité Économie Matin",
+    "publisher": "Économie Matin",
     "author": null,
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGxlVFNTejNQUVBwV2ZZd2FZU2ZHdmRIMXZETlA3Qkl6LUk5OUI4UHlaSk80bmNiTjYxcHZ5R2toRkRQUEpCMk9hOWl4anJNRllkTlM0RjFlRHY5cTRwRG9iNy0zSS1IamRndjVxUVZ0cUxROHc4MTNwNnZfSGdZLW5INkpoMlY2UnQzejdUYzFlRm9pV2JlQ1U4ck8xNUdKRXkwNmRDQ3Fha19PSnpGYm04ZGg5QQ?oc=5",
-    "publisher_url": "https://presseagence.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSnlHQk45Y0txdkFCTG1iTVZpbTMxYThGWGZzYjhDallRTjkzVUd1WmtwV3RaQzFNblpNQzlTOXQwQmQ4NDlhaloyeU00X1BxeGZiX0FUZVBYUmdzZkZ3Tk43bkZ5MnhWZi01QUVWWTJfU0FWTVI2UjE3ZnhWQWtTb2YyR0w3VGM?oc=5",
+    "publisher_url": "https://www.economiematin.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
-    "territory": null,
-    "published_at": "2026-12-25T00:00:00Z",
+    "territory": "Var",
+    "published_at": "2026-12-25T14:52:35Z",
     "effective_date": null,
-    "collected_at": "2026-12-25T07:17:12Z",
+    "collected_at": "2026-12-28T07:38:05Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -138,7 +279,384 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
+    "id": "713e0b9e0fda7a9084f0",
+    "category": "concurrentielle",
+    "title": "Pernes : Dotation du conseil départemental – Un véhicule électrique pour l’ADMR - L'Abeille de la Ternoise",
+    "summary": "Pernes : Dotation du conseil départemental – Un véhicule électrique pour l’ADMR L'Abeille de la Ternoise",
+    "publisher": "L'Abeille de la Ternoise",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVmdoRHhmS1lLSjZ1ajZ1TVJORHhRZXVBaUtGMnBkaWc3UE1lWGVVcFZkNHhHMUhEakNkN3UtaHQ2aFdvMnVBcmZkQzFqVnVIbWdaeFNxeEd1RTlKaGVhcUYwWXF0MW4xcENlOVphUnV2ZDUwakJScURkSVFvcklBejNFU1I5eU5WZ0dxX2ZTLVl0M2pheGwwT1pVQ2FPUTVCOWo0RWxkaXZuQUU?oc=5",
+    "publisher_url": "https://labeilledelaternoise.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-25T11:10:11Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
+    "id": "a6c6b7136b4f53dec04b",
+    "category": "concurrentielle",
+    "title": "Petits-fils lutte contre l'isolement des seniors à Noël - Observatoire de la franchise",
+    "summary": "Petits-fils lutte contre l'isolement des seniors à Noël Observatoire de la franchise",
+    "publisher": "Observatoire de la franchise",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbjUwQVJFT2R0MkVzM3VpUzk1Mm1vSEVTXzR5RjBKdTlDaDJXbEs3eHJhakpZcXBiSi1paVl6ZENuajhHeVRzNGN6LVlLdXhmZHRBZVhYaEVQaVAyaDJtemVuRzdUNGJWNkc4UFh3Q1ltR1FjTDZIUDF5YlhCNGFnVWtzekxiSnJ5Nk1oT04wOUdyQ0g1TzVvcF9lQ2Nwb2Z2aVYzaHR6NnZWUE5aVlhoVGlGNkpIcUNxS1Z4Rk5oYnBaeERmX0d5Qkt2Ujk2cE5vYVZlNF9NZEo?oc=5",
+    "publisher_url": "https://www.observatoiredelafranchise.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-25T09:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
+    "id": "c3008a4cfd3277569a38",
+    "category": "reglementaire",
+    "title": "APA à domicile : anticipez la hausse avec ce simulateur à Antibes - Presse Agence",
+    "summary": "APA à domicile : anticipez la hausse avec ce simulateur à Antibes Presse Agence",
+    "publisher": "Presse Agence",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGxlVFNTejNQUVBwV2ZZd2FZU2ZHdmRIMXZETlA3Qkl6LUk5OUI4UHlaSk80bmNiTjYxcHZ5R2toRkRQUEpCMk9hOWl4anJNRllkTlM0RjFlRHY5cTRwRG9iNy0zSS1IamRndjVxUVZ0cUxROHc4MTNwNnZfSGdZLW5INkpoMlY2UnQzejdUYzFlRm9pV2JlQ1U4ck8xNUdKRXkwNmRDQ3Fha19PSnpGYm04ZGg5QQ?oc=5",
+    "publisher_url": "https://presseagence.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-25T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:03Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-25T07:17:12Z"
+  },
+  {
+    "id": "40b6ba40626b5d0e43ea",
+    "category": "technologique",
+    "title": "L'intelligence artificielle n'est pas suffisamment cadrée dans les services à la personne - Hospimedia",
+    "summary": "L'intelligence artificielle n'est pas suffisamment cadrée dans les services à la personne Hospimedia",
+    "publisher": "Hospimedia",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0ZtcmJMQW41cVV3V2g3SjVIWndpWFlxbE14ZFduQzZFd1pEWjl2QzlaVjZtUFpzZjlsdFNNaFY0ZksyQ1R3UUtTYkhLUkpUcGZWN0xaTmhfUVlWOHNuZklSb0dPNEw3SDVncDltaFIzQnlVcXhhWV9nSTZiUmdtYm4wNWRIb0RoUVJhekl2anVYbjE2UkRYUHFrbVdHRFFJ?oc=5",
+    "publisher_url": "https://www.hospimedia.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-24T10:21:13Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
+    "id": "55a41e7c433f0787aa4c",
+    "category": "concurrentielle",
+    "title": "Chadrac. Aide à domicile en milieu rural (ADMR) : de nouvelles salariées formées aux soins en gérontologie - Le Progrès",
+    "summary": "Chadrac. Aide à domicile en milieu rural (ADMR) : de nouvelles salariées formées aux soins en gérontologie Le Progrès",
+    "publisher": "Le Progrès",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ1ExWU93V1Yyc1dkM0tIMzRISnBudW55c2trbkdYbndvWlJ5NnJhVk5DZGFlWUVJRV8tR05qamNYZFVwd3EyYURhc211OF92ek1maGdDQ1FfeGxFTGhNSzBZVlgzXzdsUzJ2Ry14YkdmS19zVHZqOEllS0txWmd2NnlGN2lGOTR2Zmh6ZHlSbFcyWWMtOHpuQVQ2WmpBZ2U5d0VCWng4RDQwN3E4UGRVYWxlTE1mQjJVNnFfak8waTJTZG1rQ1Fqb0kzb0JGcHZ1TXhZ?oc=5",
+    "publisher_url": "https://www.leprogres.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-22T18:18:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
+    "id": "5ad5ad881fe8c8e668ce",
+    "category": "concurrentielle",
+    "title": "Lautrec. L’ADMR offre un accompagnement personnalisé pour tous - ladepeche.fr",
+    "summary": "Lautrec. L’ADMR offre un accompagnement personnalisé pour tous ladepeche.fr",
+    "publisher": "ladepeche.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0g2S3JUcGxtU3ZKM1VVR1pBNk5meWVYcFROZmRncE5yc0JNbmVjdWszeXRRaXRqMlBiZWtEOXBtVWVUMjlDM3N6UHRwVWtBUVBNSmlXYUlLR3hKQ3RfTkE5U1hWZWlFZ0wxczU3R1QtaTlyVlNHQml5bHBHd21SRmNJQ1dDYW5zbnVtYUNQZk5wVDVIcWl4dEUwNUpObDJobE8w?oc=5",
+    "publisher_url": "https://www.ladepeche.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-22T04:13:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
+    "id": "a9f447d30ddf21b0ae22",
+    "category": "concurrentielle",
+    "title": "« Elles s’entendent super bien » : à 101 ans, Monique a noué un lien précieux avec son aide à domicile de l’ADMR - L'Ardennais",
+    "summary": "« Elles s’entendent super bien » : à 101 ans, Monique a noué un lien précieux avec son aide à domicile de l’ADMR L'Ardennais",
+    "publisher": "L'Ardennais",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNTR4TlE4UzFCajViV3hlajU0Q2tUZXdtMDlvTFo5YmtneG5qRE90Z084SlF0c09PUUxJb0FaRmo2RmVzdENuNjhOS0hCWHZBeEk3TVhqNjZCQ2YyNzNWUDFJWEgwejd0SDhuOHdqYzQzRmp2VGlSRlFUVGg0UlpMRHU3Y0RjWExyeU5jX1J0eXhUQXFNZXNjMktiMkkzaHBXRWNkLWVOMUtYQV8xQXVWV24ya28xd1ZQNXpoZmpQcUVSZWtiQzhKcUFzZHlwdw?oc=5",
+    "publisher_url": "https://www.lardennais.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-21T19:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
+    "id": "7cd1f6e8356211c139ed",
+    "category": "concurrentielle",
+    "title": "Des sacs à dos solidaires pour les personnes sans domicile avec l’ADMR Celles - Melle - lanouvellerepublique.fr",
+    "summary": "Des sacs à dos solidaires pour les personnes sans domicile avec l’ADMR Celles - Melle lanouvellerepublique.fr",
+    "publisher": "lanouvellerepublique.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTWpvdmt1SlBZaWlfdVhwaWxjcjlBcExzWEx5MXZVbTNKYlY1aWNSUUQxSkFtNWExdVViQjBFUzdlTmc0M0t3aXVCOEwzcHZBRFAzQml4cWliTF9oSWMwdHJYN1I3TXU4emsteVV3WEI1aXBxWG9feUw3RUM3OXpkZTFuWVU0ZHgyaVZtQmhaUEZaZDMxNlg1c0VRYktRM2MtUUljbWRMcUNfUjhpRHhOazBTOE5NVEdNTTQyczZiN1UzTjlOdXZTdjR5OVlXQS1UWlhsNF93QkctZjAtRmhMbEJEd1dOUk9XOG42ZWFSMXZfTTZlZUZIS3ZJOA?oc=5",
+    "publisher_url": "https://www.lanouvellerepublique.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-21T17:25:49Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
   },
   {
     "id": "4f2397703a0be7940be6",
@@ -377,6 +895,53 @@
     "first_collected_at": "2026-12-19T06:57:45Z"
   },
   {
+    "id": "b21160e4912723af8606",
+    "category": "technologique",
+    "title": "Click and Care : une plateforme d'aide à domicile au service de l'autonomie - Banque des Territoires",
+    "summary": "Click and Care : une plateforme d'aide à domicile au service de l'autonomie Banque des Territoires",
+    "publisher": "Banque des Territoires",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSkItbC0ybnVEblA4bmdaUGFDNDlYUnNNTEJta3VRbnZ0dnhoNFNFcmRORTZFQzFNb0xvX09YbjAta2VWbmNLdk16cFlPNV9CWU92cUt2Q3FUOVVKbkl3aWRLSlJnTlVuOFdmQ0lPYS00bHdKQTJMcEFSaGNBSDJQR3lQZC0zZnFQc0Qzb2ZMemhCM3hvUTRRcWZmUEs3THQ2aEVIcld4S0hCR2tlYVNMUGR5OFdXQ2JLVXc?oc=5",
+    "publisher_url": "https://www.banquedesterritoires.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-18T03:31:28Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
     "id": "bbca6c5d68b8e4010a50",
     "category": "reglementaire",
     "title": "Impôt sur le revenu - Crédit d'impôt pour l'emploi d'un salarié à domicile - Mairie de Canet-en-Roussillon",
@@ -530,9 +1095,9 @@
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
-    "published_at": "2026-12-17T05:31:02Z",
+    "published_at": "2026-12-17T08:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-21T07:34:04Z",
+    "collected_at": "2026-12-28T07:38:04Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -562,6 +1127,7 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-21T07:34:04Z"
   },
   {
@@ -577,9 +1143,9 @@
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
-    "published_at": "2026-12-16T19:26:32Z",
+    "published_at": "2026-12-16T08:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-21T07:34:04Z",
+    "collected_at": "2026-12-28T07:38:04Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -609,6 +1175,7 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-21T07:34:04Z"
   },
   {
@@ -706,6 +1273,54 @@
     "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
+    "id": "1da08078f1a17668f008",
+    "category": "economique",
+    "title": "Services à la personne en Île-de-France : une demande… - www.cci-paris-idf.fr",
+    "summary": "Services à la personne en Île-de-France : une demande… www.cci-paris-idf.fr",
+    "publisher": "www.cci-paris-idf.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVJaUDluTmk5V3MtaHdkMXA3c3Y5Vl9LSzhnc0NUb0ZoWGpoR0lLUXRhTmpHTlVvY1RXNU9ndkkxVkMydVhIZS1fYlY2RWktOThsZmYweWR1TFJQcUUwTHlqa2JmS1JnZjl6S19uSHFESmQ0cWJNcG04QTgtMHB2R290dXMyLVBYRlRpbV9yOA?oc=5",
+    "publisher_url": "https://www.cci-paris-idf.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28SMIC%20OR%20inflation%20OR%20recrutement%20OR%20vieillissement%20OR%20financement%20OR%20%22pouvoir%20d%E2%80%99achat%22%20OR%20%22co%C3%BBts%20salariaux%22%20OR%20p%C3%A9nurie%29%20%28France%20OR%20Occitanie%20OR%20H%C3%A9rault%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "Paris",
+    "published_at": "2026-12-15T17:19:31Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "changed": true,
+    "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
     "id": "e7c7c2d88767db969a36",
     "category": "concurrentielle",
     "title": "L'ADMR fête Noël et deux départs à la retraite avec ses salariées à Elne - L'Indépendant",
@@ -765,9 +1380,9 @@
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
-    "published_at": "2026-12-15T04:06:00Z",
+    "published_at": "2026-12-15T08:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-16T15:10:23Z",
+    "collected_at": "2026-12-28T07:38:04Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -797,6 +1412,7 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
@@ -845,53 +1461,6 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
-  },
-  {
-    "id": "1da08078f1a17668f008",
-    "category": "economique",
-    "title": "Services à la personne en Île-de-France : une demande… - www.cci-paris-idf.fr",
-    "summary": "Services à la personne en Île-de-France : une demande… www.cci-paris-idf.fr",
-    "publisher": "www.cci-paris-idf.fr",
-    "author": null,
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVJaUDluTmk5V3MtaHdkMXA3c3Y5Vl9LSzhnc0NUb0ZoWGpoR0lLUXRhTmpHTlVvY1RXNU9ndkkxVkMydVhIZS1fYlY2RWktOThsZmYweWR1TFJQcUUwTHlqa2JmS1JnZjl6S19uSHFESmQ0cWJNcG04QTgtMHB2R290dXMyLVBYRlRpbV9yOA?oc=5",
-    "publisher_url": "https://www.cci-paris-idf.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28SMIC%20OR%20inflation%20OR%20recrutement%20OR%20vieillissement%20OR%20financement%20OR%20%22pouvoir%20d%E2%80%99achat%22%20OR%20%22co%C3%BBts%20salariaux%22%20OR%20p%C3%A9nurie%29%20%28France%20OR%20Occitanie%20OR%20H%C3%A9rault%29&hl=fr&gl=FR&ceid=FR:fr",
-    "feed_name": "Google Actualités RSS (indexation publique)",
-    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
-    "territory": "Paris",
-    "published_at": "2026-12-14T16:08:04Z",
-    "effective_date": null,
-    "collected_at": "2026-12-16T15:08:29Z",
-    "audiences": null,
-    "practical_consequences": null,
-    "reliability": {
-      "score": 5,
-      "criteria": {
-        "Auteur": {
-          "score": 1,
-          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
-        },
-        "Date": {
-          "score": 1,
-          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
-        },
-        "Sources d’origine": {
-          "score": 1,
-          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
-        },
-        "Cohérence": {
-          "score": 1,
-          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
-        },
-        "Intention": {
-          "score": 1,
-          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
-        }
-      },
-      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
-    },
-    "source_metadata_only": true,
-    "first_collected_at": "2026-12-16T15:08:28Z"
   },
   {
     "id": "5a4f45f00a39480c84fa",
@@ -986,6 +1555,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-21T07:34:05Z"
+  },
+  {
+    "id": "5543cf6e80bf0242d38a",
+    "category": "economique",
+    "title": "À Lanester, le service d’aide à domicile Alesi cherche à recruter et veut renforcer le dialogue - Ouest-France",
+    "summary": "À Lanester, le service d’aide à domicile Alesi cherche à recruter et veut renforcer le dialogue Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQU1c0czRxYkFMZVA0N3VmTnVfY0hZRWNnVkpuSGxKN0xfdTU4SEZvcm9sLTE0ZnVpRmdGbjFrenhJQkhpS1hJQmRtUC11cUx1X0VySEdCalNhSC1DZ1ppbFRGekNtOHVOd0JWRmdjMkVjMmdKRXNOQlZxdkRTbW9iSWVJSXBIOVpxNEV3OVppWG9JdUZUWTRQNE94dkVOcEdZQzNYanFaUHBvZHh4dzRqcjNUUEx1NWg5RHNIQmlQeE1VQmtKZEFsaW5vaXo5S09RSDEzSnVmQzVabnpydFpLcnhvV3JCY0wwNFNFSFgxbkFycjhEaC1JQ29hT3p6bVFaV0tOaVY4eWpQU29acEo0?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28SMIC%20OR%20inflation%20OR%20recrutement%20OR%20vieillissement%20OR%20financement%20OR%20%22pouvoir%20d%E2%80%99achat%22%20OR%20%22co%C3%BBts%20salariaux%22%20OR%20p%C3%A9nurie%29%20%28France%20OR%20Occitanie%20OR%20H%C3%A9rault%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-12-10T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:03Z"
   },
   {
     "id": "05dfec41ab5960cd5285",
@@ -1094,9 +1710,9 @@
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": "Doubs",
-    "published_at": "2026-12-06T09:11:58Z",
+    "published_at": "2026-12-06T08:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-16T15:10:23Z",
+    "collected_at": "2026-12-28T07:38:04Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -1126,6 +1742,7 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
@@ -1173,7 +1790,6 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
-    "changed": true,
     "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
@@ -1319,14 +1935,14 @@
   },
   {
     "id": "4c9a45a7bbcdec52e56f",
-    "category": "reglementaire",
+    "category": "technologique",
     "title": "Aide à domicile et autonomie : les six candidats à l'élection présidentielle dévoilent leur programme (salon SAP) - AEF info",
     "summary": "Aide à domicile et autonomie : les six candidats à l'élection présidentielle dévoilent leur programme (salon SAP) AEF info",
     "publisher": "AEF info",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNDhFY0JRVTZ1UmJteEttaHZObEhQNWd3RGxxYlZLdnVlMGRoY2xJQW1nQzJKZmx6NWpEbzdCUzVuWWRIZmJVamN2SlVyYjM2YUJvT2U1VWJjQ09GbzZqSDlYcm0tclo1b2ZjeWUtMU5pZEw1aWtwLWFUS2g5RU9fVUZYMldQQjFVMjB4OUpUTXJwV2NtMjRhZzVlNU5wQkNoX1paQU5LSXFkNUtTNERMTm5RajVmdU5zYjU0ajVGX0VmT2lrYjlETmhHVFplc0JSUGNTb01OZkNqSFZwTjdj?oc=5",
     "publisher_url": "https://www.aefinfo.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
@@ -1565,9 +2181,9 @@
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
-    "published_at": "2026-12-02T09:43:41Z",
+    "published_at": "2026-12-02T08:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-21T07:34:04Z",
+    "collected_at": "2026-12-28T07:38:04Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -1597,6 +2213,7 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-21T07:34:03Z"
   },
   {
@@ -2070,21 +2687,21 @@
     "first_collected_at": "2026-12-18T07:12:14Z"
   },
   {
-    "id": "16743c3dc69e140aa037",
-    "category": "concurrentielle",
-    "title": "ADMR : fuite de données personnelles et médicales confirmée - FrenchBreaches",
-    "summary": "ADMR : fuite de données personnelles et médicales confirmée FrenchBreaches",
-    "publisher": "FrenchBreaches",
+    "id": "ede63acc2840828bd467",
+    "category": "technologique",
+    "title": "Aide à domicile dans les Landes : des besoins toujours plus importants - ici.fr",
+    "summary": "Aide à domicile dans les Landes : des besoins toujours plus importants ici.fr",
+    "publisher": "ici.fr",
     "author": null,
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFV5aGtfVENad1VuTEFNdXRTTDloODdKdzVPX0ZfNVVHenl2ZUNPeXdhb1BweTdXNTFnYk1CM1hCR3lnM2Q3bjNVLU9xY1VzLW11NWR0UENOcTRrdTQydENSR3ZMTWZlNTRhc3dWSUhCbmhkdVJscXUyaF9LTm0tbTJtNzVXYk1PRTJHZFljSkd6MjduQzlZLU53XzM?oc=5",
-    "publisher_url": "https://frenchbreaches.com",
-    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMXZGbDlNNUJfZHBMTzZuNlppMmN1Y3M4N1dfemNEYVhELTBhb0N2UUYwZEpDUWRZaG9xbXRYLTQ0M0p0RFlFQVNiVXo0YXBiOURrdEc1cURLRHd1VkJkLURfQlNNQzJ1VUZ5aEpVMTY2ZEFLWDBvLVJrSTIyNjh2cHFBQTloaVJhY1p3U0FEVEZDbk9JM01fWUdZQlllZWZOMmZmanFDM1BsLTMtMUI2T1BHQktqYmdGTzdDTDRLT2hibVNxTVpiZW0yWXpuQQ?oc=5",
+    "publisher_url": "https://www.ici.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
-    "territory": null,
-    "published_at": "2026-11-29T08:00:00Z",
+    "territory": "Landes",
+    "published_at": "2026-11-30T08:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-16T15:10:23Z",
+    "collected_at": "2026-12-28T07:38:05Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -2114,6 +2731,54 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
+    "id": "16743c3dc69e140aa037",
+    "category": "concurrentielle",
+    "title": "ADMR : fuite de données personnelles et médicales confirmée - French Breaches",
+    "summary": "ADMR : fuite de données personnelles et médicales confirmée French Breaches",
+    "publisher": "French Breaches",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFV5aGtfVENad1VuTEFNdXRTTDloODdKdzVPX0ZfNVVHenl2ZUNPeXdhb1BweTdXNTFnYk1CM1hCR3lnM2Q3bjNVLU9xY1VzLW11NWR0UENOcTRrdTQydENSR3ZMTWZlNTRhc3dWSUhCbmhkdVJscXUyaF9LTm0tbTJtNzVXYk1PRTJHZFljSkd6MjduQzlZLU53XzM?oc=5",
+    "publisher_url": "https://frenchbreaches.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-11-29T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-16T15:10:22Z"
   },
   {
@@ -2866,7 +3531,6 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
-    "changed": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
@@ -3399,9 +4063,9 @@
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
-    "published_at": "2026-11-16T07:28:47Z",
+    "published_at": "2026-11-16T08:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-16T15:09:05Z",
+    "collected_at": "2026-12-28T07:38:03Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -3431,6 +4095,7 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
@@ -4797,6 +5462,53 @@
     "first_collected_at": "2026-12-21T07:34:03Z"
   },
   {
+    "id": "f482e1afca3fd61cc2d1",
+    "category": "concurrentielle",
+    "title": "Vosges. Une agence Shiva ouvre au centre-ville de Saint-Dié - Vosges Matin",
+    "summary": "Vosges. Une agence Shiva ouvre au centre-ville de Saint-Dié Vosges Matin",
+    "publisher": "Vosges Matin",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb2E3TDQ3M21YWVBNY3JMZnB0WGtlWXcyNm5OdWNDU1JGTUl0VmZtajZVa1o3Q095U1d0bzA1ZllTQ2U2MGlXVWdPUjhRMUplU1h0TmhBSXFRazhBVEtIT1ZlRmlpT2Z3ZlZIRmRzRkZzSlhrOS15YVZEM2h1V0RhXzV4aHZEbXpNU2xRaTMzeU84MENQZVo3R1phaUtROUE?oc=5",
+    "publisher_url": "https://www.vosgesmatin.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "Vosges",
+    "published_at": "2026-10-16T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
     "id": "ff7c74f5f7422643be33",
     "category": "reglementaire",
     "title": "Garde d'enfant, aide à domicile...: les députés augmentent le crédit d'impôt pour les familles monoparentales - LCP-Assemblée nationale",
@@ -4936,6 +5648,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "44da935c78e383c63e23",
+    "category": "concurrentielle",
+    "title": "Senior Compagnie : Isabelle et Emmanuel Valard ouvrent une deuxième agence à Pont-à-Marcq et font grandir leur projet entrepreneurial - Toute la Franchise",
+    "summary": "Senior Compagnie : Isabelle et Emmanuel Valard ouvrent une deuxième agence à Pont-à-Marcq et font grandir leur projet entrepreneurial Toute la Franchise",
+    "publisher": "Toute la Franchise",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOERUZ0paMkF1a0M1QnVWakhGSjNoNk1HTmhHVXhBUmFuT1FSN0MzVHV5U1lOdVJmY252d2ZwM0F0Qmpkd3VNa3dSN182c2hhU3pPS1VzMW1XMTZnZklzeVpodGNLX000LWNHSlRMZmtQN205Y1otUThlS1JITThDRXd6Y2J0dTh4R3B5YmY2MDZFeVAtS3l4a0VMcGFEdlNLaHA1QnN3UmVHYlR1eGNr?oc=5",
+    "publisher_url": "https://www.toute-la-franchise.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-15T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
   },
   {
     "id": "cf050180e875e8b32a3f",
@@ -5691,14 +6450,14 @@
   },
   {
     "id": "348a7f96237fe02b2379",
-    "category": "reglementaire",
+    "category": "technologique",
     "title": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" - Le Media Social",
     "summary": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" Le Media Social",
     "publisher": "Le Media Social",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ29ERHlKMnBnVTEybFE1R0hrTkNPbzdYWHphaTJUcVZ1UTI2RkEtYlRCV0RIYXlNUkNna1VISWpQc1RqaEpac0JndTctV0hSZmpfY0pvQjN2NmRtN21pVDlXUGNZc3ZlQ1gyUHltUUt1b3czazRHQ084WVVMT1NsaHVTVUVxOFhOaWFrek80OHBLVUdnRzljVXNRczZGZndtN1dTRVpzRWhnLXZILUQzOFNNRVp3UQ?oc=5",
     "publisher_url": "https://www.lemediasocial.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
@@ -6016,7 +6775,6 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
-    "changed": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
@@ -6629,6 +7387,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:10:22Z"
+  },
+  {
+    "id": "d4e3592ac52db4de1bd8",
+    "category": "concurrentielle",
+    "title": "Prix des carburants : \"Choisir entre manger et rouler\", le cri d'alarme des aides à domicile de l'ADMR de Haute-Saône - ici.fr",
+    "summary": "Prix des carburants : \"Choisir entre manger et rouler\", le cri d'alarme des aides à domicile de l'ADMR de Haute-Saône ici.fr",
+    "publisher": "ici.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV1Q1d1NNOXlNMkF4dEFvcXgzdktpanBXRjMweE5OY3ctRFFwd1hwRkFBR1dtQktxdmVJTjQ1czdIYmxLNFpJUDZpc2QzdWtTNy1CUU5kNEFQUHh0ZGtMM0JQZ19Kdk5TOXVwN0VoMGNBZ01fM0d1THNWWFdKVlotS3pDQk5iQ3R1am9DdzRBMGlXZ3RCMXZ6ZS1STm9KcGJWeDhYaVhZVC1BMHlzR3JPOXVhdnp1dVZ2UWd6Nno3Zll0Zkc0dTVMYkVOQ3ZkZUwtWmNVZEJ4MGZ3VXMzanFSRFNkVjdqRHhvcnlVVXkxWnFUVGF2SGc?oc=5",
+    "publisher_url": "https://www.ici.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28O2%20OR%20Shiva%20OR%20ADMR%20OR%20Vitalliance%20OR%20%22Petits-fils%22%20OR%20APEF%20OR%20%22Senior%20Compagnie%22%29%20%28agence%20OR%20tarif%20OR%20prestation%20OR%20partenariat%20OR%20domicile%20OR%20avis%20OR%20innovation%20OR%20ouverture%20OR%20fermeture%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "Haute-Saône",
+    "published_at": "2026-09-21T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
   },
   {
     "id": "3691dcee92a6fec35ddb",
@@ -7384,6 +8189,53 @@
     "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
+    "id": "9e4d6b7a43c4971d1bb0",
+    "category": "technologique",
+    "title": "Cyberattaque contre Le Lien Autonomie : le service d’aide à domicile victime d’une fuite touchant près de 10 000 personnes et des milliers de documents personnels - French Breaches",
+    "summary": "Cyberattaque contre Le Lien Autonomie : le service d’aide à domicile victime d’une fuite touchant près de 10 000 personnes et des milliers de documents personnels French Breaches",
+    "publisher": "French Breaches",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lMWoyM1N5TURjdkJ1NFpYRGpYV3RPM3hHRFJwX1h2MEhBVUxwQXhjV04xRUJIUHd5WkJRaTBGWmo4cmI2R2tGSmlRQl8wdkoxaW9EZFctNEtkS0M1UHR0NWVFb2UxT1ZjbGNPb1o1dEFPbGY3aC1pSUoyT08?oc=5",
+    "publisher_url": "https://frenchbreaches.com",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-08-07T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:05Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:04Z"
+  },
+  {
     "id": "a61eac9926e233a58f2e",
     "category": "technologique",
     "title": "Aide à domicile : la Cour des comptes invite à simplifier la réforme des SAD - Éditions WEKA",
@@ -7715,9 +8567,9 @@
   {
     "id": "831e9278b97b8185b412",
     "category": "technologique",
-    "title": "Revaloriser le métier d’aide à domicile avec Click&Care - Groupe Caisse des Dépôts",
-    "summary": "Revaloriser le métier d’aide à domicile avec Click&Care Groupe Caisse des Dépôts",
-    "publisher": "Groupe Caisse des Dépôts",
+    "title": "Revaloriser le métier d’aide à domicile avec Click&Care - Caisse des Dépôts",
+    "summary": "Revaloriser le métier d’aide à domicile avec Click&Care Caisse des Dépôts",
+    "publisher": "Caisse des Dépôts",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObVM4RWlmWlgyV2JTZmpPNGw5ZjJSYW5zU0Q0U0x0TXpMdzVGTkFoNVY0QzdybHVFaXh2c2x3T0VCanBrM0kySVZNWHZSdGJ5RVllZTVuM0t2TlNsdUZ1Q2RPckVxcDhTYmVpVk9JejFrcDl5ZVllZWQ4ckQ5NzRkSE9VY3ZzVlVOaWl4dDNMcGFHM3dhRE9XQTJXMmswdVdtMXFMeQ?oc=5",
     "publisher_url": "http://www.caissedesdepots.fr",
@@ -7727,7 +8579,7 @@
     "territory": null,
     "published_at": "2026-07-09T07:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-16T15:10:58Z",
+    "collected_at": "2026-12-28T07:38:05Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -7757,6 +8609,7 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
@@ -8040,6 +8893,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-16T15:08:28Z"
+  },
+  {
+    "id": "ebb43e997fff53366a95",
+    "category": "economique",
+    "title": "Pourquoi le secteur de l’aide à domicile reste sous tension en Occitanie ? - Le Journal Toulousain",
+    "summary": "Pourquoi le secteur de l’aide à domicile reste sous tension en Occitanie ? Le Journal Toulousain",
+    "publisher": "Le Journal Toulousain",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTWp0R0VZbWlLUDQzRXl6aURZZFBEUDlROHpJTGFvbUpYY0Uxa04yX3ZyQjdKVWxadTdPa19rckYtWmctUjdmRno1Q0wzM09XTkZlcFZjYUN6Zko4Vm1GY0tGTDNnNXh6YzR4T2I3dGtfN1BvQVVLYjNqaFRWUGd4V091SnFTelprbW84MjQzVmF4R1N0UlA3eXlmRVFiMEZmVUdKSmdJZEpfZXZ6VG84bTlMMGNVVTEweVBKTXVWUlpvbzYzX1R2YmhSRDVZZ1YzOWVHZFdDWDFwREE?oc=5",
+    "publisher_url": "https://www.lejournaltoulousain.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28SMIC%20OR%20inflation%20OR%20recrutement%20OR%20vieillissement%20OR%20financement%20OR%20%22pouvoir%20d%E2%80%99achat%22%20OR%20%22co%C3%BBts%20salariaux%22%20OR%20p%C3%A9nurie%29%20%28France%20OR%20Occitanie%20OR%20H%C3%A9rault%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-06-30T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:03Z"
   },
   {
     "id": "e8ae7014aedd821f0fd1",
@@ -10815,6 +11715,53 @@
     "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
+    "id": "0f0da73bacf1b89d7fc8",
+    "category": "economique",
+    "title": "Aide à domicile, ADMR de Gourin : deux auxiliaires de vie mises à l’honneur - Ouest-France",
+    "summary": "Aide à domicile, ADMR de Gourin : deux auxiliaires de vie mises à l’honneur Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYmhncjZCOGo4WHZXNF9JNzVTbDR5c1RLNlFfem14V0hRdXJ3c2VicUNoeGF4dkZOVHNpWFlHUXpnYmFYZ2xOVGE4Mm03VVNOSXlDRndWTGxNMDA5bkpmQjFGWW1zUkVzQWNYNXhXWU1uVVVpdlhsM2dxOUVDVnkwSDlPM2Y3YnppNDkxekJsSW9RM2JMQUNDX2l0V09rZ3c4MkU3ZUZLcUhmbkpvdDNsbktWaWFaZ3dpNUo5YllNRUszTG9rMHpDR0tTQ3Jscm45akJVQkU1ekYyNnlnUUtuZ2ZlMlRxYXU4NExicERaaw?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28SMIC%20OR%20inflation%20OR%20recrutement%20OR%20vieillissement%20OR%20financement%20OR%20%22pouvoir%20d%E2%80%99achat%22%20OR%20%22co%C3%BBts%20salariaux%22%20OR%20p%C3%A9nurie%29%20%28France%20OR%20Occitanie%20OR%20H%C3%A9rault%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2024-11-29T08:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:03Z"
+  },
+  {
     "id": "0462a881487a379321eb",
     "category": "technologique",
     "title": "Services à la personne. Fin de parcours pour Bulle d’autonomie, à l'origine d'une application pour soulager les aidants - Ouest-France",
@@ -11473,6 +12420,53 @@
     "first_collected_at": "2026-12-16T15:10:58Z"
   },
   {
+    "id": "d72f9b570f2735d98a34",
+    "category": "economique",
+    "title": "Montpellier : Flavi, la start-up qui réinvente l’aide à domicile - Actu.fr",
+    "summary": "Montpellier : Flavi, la start-up qui réinvente l’aide à domicile Actu.fr",
+    "publisher": "Actu.fr",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQREZPT01FZFdTNjBFMHFia3dvbUltb3pGdjV2eDd5VDBnelBGYTl6UUxHbDV6eFpMV29iOWFTVzlzVWwtZGlOT1lUTE1pNENydW12bjF0eHN5YnphS3hzd3UzVy1SOW5sNW9fUDhLUzJGYnlWZFZWM1RlRlNiVUpGVUJ2cmpidzZUVjVYS0VfTkgxQWJESmNSdmVOeW5qQVIzVUxIRVlra1ZDbGx3NkRHU0Q0SktCWUV1a1pF?oc=5",
+    "publisher_url": "https://actu.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28SMIC%20OR%20inflation%20OR%20recrutement%20OR%20vieillissement%20OR%20financement%20OR%20%22pouvoir%20d%E2%80%99achat%22%20OR%20%22co%C3%BBts%20salariaux%22%20OR%20p%C3%A9nurie%29%20%28France%20OR%20Occitanie%20OR%20H%C3%A9rault%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2023-05-18T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:03Z"
+  },
+  {
     "id": "c0400dc4688d114418d7",
     "category": "economique",
     "title": "Aide à domicile : l'indexation des salaires sur le Smic fait grincer les dents des départements - La Gazette des Communes",
@@ -11847,6 +12841,53 @@
     },
     "source_metadata_only": true,
     "first_collected_at": "2026-12-21T07:34:05Z"
+  },
+  {
+    "id": "ded37a0c5e40d87ff066",
+    "category": "economique",
+    "title": "Dans la Manche, « l’éternel problème du recrutement » pour l’aide à domicile - Ouest-France",
+    "summary": "Dans la Manche, « l’éternel problème du recrutement » pour l’aide à domicile Ouest-France",
+    "publisher": "Ouest-France",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPam1zSlQteEp6THM3ZkVqSDJCWDFheVk0cF9nWUoybW0wOEFfMHFCNWs2NTZWTFlaN1QxNFlTVkhqV0Y5dXFZTEd6a1VoNVpMOW1qR0ZaeGZrOFBwU3hQak5ZUUlwMktQaE1DQUpwVmdmYjhmNi1pQTdMY2cyTzVsUDZvMjdXVGhIOUdoVHM5UGtxY2pNN0JJNHl2ZUxLVGJZU3BIX0VBWm5qdlEwdE1Yb0p0YmNYWkJRSExzVWhDLWxJdko1OEVmM09GSThqM3dDdlNONHNLT2diVldlc3lWdHhzVFBBVldYYkhGOGI2UmRDRmZu?oc=5",
+    "publisher_url": "https://www.ouest-france.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28SMIC%20OR%20inflation%20OR%20recrutement%20OR%20vieillissement%20OR%20financement%20OR%20%22pouvoir%20d%E2%80%99achat%22%20OR%20%22co%C3%BBts%20salariaux%22%20OR%20p%C3%A9nurie%29%20%28France%20OR%20Occitanie%20OR%20H%C3%A9rault%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": "Manche",
+    "published_at": "2022-06-29T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-28T07:38:04Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-28T07:38:03Z"
   },
   {
     "id": "094fd0617140454c1e1c",
