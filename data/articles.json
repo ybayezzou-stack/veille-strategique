@@ -420,7 +420,6 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
-    "changed": true,
     "first_collected_at": "2026-12-25T07:17:12Z"
   },
   {
@@ -1935,14 +1934,14 @@
   },
   {
     "id": "4c9a45a7bbcdec52e56f",
-    "category": "technologique",
+    "category": "reglementaire",
     "title": "Aide à domicile et autonomie : les six candidats à l'élection présidentielle dévoilent leur programme (salon SAP) - AEF info",
     "summary": "Aide à domicile et autonomie : les six candidats à l'élection présidentielle dévoilent leur programme (salon SAP) AEF info",
     "publisher": "AEF info",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNDhFY0JRVTZ1UmJteEttaHZObEhQNWd3RGxxYlZLdnVlMGRoY2xJQW1nQzJKZmx6NWpEbzdCUzVuWWRIZmJVamN2SlVyYjM2YUJvT2U1VWJjQ09GbzZqSDlYcm0tclo1b2ZjeWUtMU5pZEw1aWtwLWFUS2g5RU9fVUZYMldQQjFVMjB4OUpUTXJwV2NtMjRhZzVlNU5wQkNoX1paQU5LSXFkNUtTNERMTm5RajVmdU5zYjU0ajVGX0VmT2lrYjlETmhHVFplc0JSUGNTb01OZkNqSFZwTjdj?oc=5",
     "publisher_url": "https://www.aefinfo.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
@@ -4992,6 +4991,53 @@
     "first_collected_at": "2026-12-21T07:34:04Z"
   },
   {
+    "id": "8b1b85b399a21096437d",
+    "category": "reglementaire",
+    "title": "Handicap : le profil des bénéficiaires de la PCH et les montants perçus - Éditions WEKA",
+    "summary": "Handicap : le profil des bénéficiaires de la PCH et les montants perçus Éditions WEKA",
+    "publisher": "Éditions WEKA",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZE9qZmk3aGJEZ0NVRmR2cVVPWlVTaFEtTUVUckstLVlFbTJxQUt6TFVVMUwzNXdFWEdSVVIwZUlDV0tSM3kyTEJtcFZCOXJZekxfU0ZlMUlqNjN0QXhWRWpKZkJZNWI5MWJLTUlJNEY4UUw3eHNoVW01TngteHI5cWlxNk92bDBYOEhHZ3ZWY2czMXZUR0U3TGJMZmRLeWVreEQzeHFJeEsyYUpFZEdTbXdhaGw5MHRYSndSTlE0NnpjOWUxYnowTjZYVXhBY0hJR3NB?oc=5",
+    "publisher_url": "https://www.weka.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-28T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-29T07:29:41Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-29T07:29:41Z"
+  },
+  {
     "id": "9a5fae347b959dc596ab",
     "category": "reglementaire",
     "title": "Le Crédit d'impôt pourrait augmenter pour les familles monoparentales - Aladom",
@@ -6167,6 +6213,53 @@
     "first_collected_at": "2026-12-21T07:34:04Z"
   },
   {
+    "id": "7702d382c3e2e7f1a38e",
+    "category": "reglementaire",
+    "title": "PCH : qui sont les bénéficiaires et combien perçoivent-ils ? - Aladom",
+    "summary": "PCH : qui sont les bénéficiaires et combien perçoivent-ils ? Aladom",
+    "publisher": "Aladom",
+    "author": null,
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1B5SzFkVFB2TXJXOFBSNkFQX21sZTBnOHF2eVdCUUl1T293aWZRcXVJa3FnQWVicjdha05yTV8xc2I1ODBPaDhnLUtEWndtcmZNdm5rWXVmZFdqUVViX296S3liUFF6RW0xcC03TkUxbG1HdTBCQUxjSzVSOXRtWm1LUTFqRzUzWkFCM0N6bUdVTVVaR3NTRHlfX2xVcWg0Q0VkaHNud3Y2ZElsQU9zYnNR?oc=5",
+    "publisher_url": "https://www.aladom.fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_name": "Google Actualités RSS (indexation publique)",
+    "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
+    "territory": null,
+    "published_at": "2026-10-09T07:00:00Z",
+    "effective_date": null,
+    "collected_at": "2026-12-29T07:29:41Z",
+    "audiences": null,
+    "practical_consequences": null,
+    "reliability": {
+      "score": 5,
+      "criteria": {
+        "Auteur": {
+          "score": 1,
+          "reason": "Auteur ou éditeur nommé dans le flux ; compétence non vérifiée indépendamment."
+        },
+        "Date": {
+          "score": 1,
+          "reason": "Date fournie par le flux RSS ; date originale non vérifiée indépendamment."
+        },
+        "Sources d’origine": {
+          "score": 1,
+          "reason": "Nom et URL d’éditeur rapportés par le flux ; page de publication non vérifiée."
+        },
+        "Cohérence": {
+          "score": 1,
+          "reason": "Titre et résumé présents dans le flux ; pas de recoupement indépendant ni de lecture intégrale."
+        },
+        "Intention": {
+          "score": 1,
+          "reason": "Éditeur nommé ; objectivité et conflits d’intérêts non évalués."
+        }
+      },
+      "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
+    },
+    "source_metadata_only": true,
+    "first_collected_at": "2026-12-29T07:29:41Z"
+  },
+  {
     "id": "e2cc443eec100baf6fb0",
     "category": "reglementaire",
     "title": "Budget : vers un sérieux coup de rabot au crédit d’impôt pour les services à la personne ? - l'Opinion",
@@ -6357,9 +6450,9 @@
   {
     "id": "1ab818af76a48be59bd3",
     "category": "reglementaire",
-    "title": "Budget 2027 : faut-il abaisser le taux de crédit d'impôt de certaines activités de services à la personne - Les Echos",
-    "summary": "Budget 2027 : faut-il abaisser le taux de crédit d'impôt de certaines activités de services à la personne Les Echos",
-    "publisher": "Les Echos",
+    "title": "Budget 2027 : faut-il abaisser le taux de crédit d'impôt de certaines activités de services à la personne - Investir Les Echos",
+    "summary": "Budget 2027 : faut-il abaisser le taux de crédit d'impôt de certaines activités de services à la personne Investir Les Echos",
+    "publisher": "Investir Les Echos",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOGczNzRrNVlfY3N5cjlrS0VCZEpNWkdDYUhRQk5BaFlfdUh1dV9uWVZVVHNVdUFoTUdLUlBvMnh6YVlpQ3hSQ2M2cWZQR2szUXJNcFRPUXNTUkFubGdxNmxPM1ZhSkt6Y0NrSFlZeUZIbWp5Q3RTZ29iM1duN1VZd05vc2MwV2VRSlRVV3czenZpTG5YNHZwaDd5TE5UUHNsWlg5RTU0cVRveXU0aFpsbzZHS1NzLW45WHVud21Md0sxb2JXVjM4b3JyODdhc0g2RXE5Ym1OVko0ZWdBRkRWclVGU3lSZHZ5ekM1OWx3?oc=5",
     "publisher_url": "https://investir.lesechos.fr",
@@ -6369,7 +6462,7 @@
     "territory": null,
     "published_at": "2026-10-07T07:00:00Z",
     "effective_date": null,
-    "collected_at": "2026-12-25T07:17:12Z",
+    "collected_at": "2026-12-29T07:29:41Z",
     "audiences": null,
     "practical_consequences": null,
     "reliability": {
@@ -6399,6 +6492,7 @@
       "disclaimer": "Score indicatif établi à partir des métadonnées RSS consultées ; ne garantit pas la véracité et ne remplace pas la lecture ni le recoupement de la publication."
     },
     "source_metadata_only": true,
+    "changed": true,
     "first_collected_at": "2026-12-16T15:09:05Z"
   },
   {
@@ -6450,14 +6544,14 @@
   },
   {
     "id": "348a7f96237fe02b2379",
-    "category": "technologique",
+    "category": "reglementaire",
     "title": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" - Le Media Social",
     "summary": "Aide à domicile : un décret en préparation pour \"faire 250 M€ d'économies sur l'APA\" Le Media Social",
     "publisher": "Le Media Social",
     "author": null,
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ29ERHlKMnBnVTEybFE1R0hrTkNPbzdYWHphaTJUcVZ1UTI2RkEtYlRCV0RIYXlNUkNna1VISWpQc1RqaEpac0JndTctV0hSZmpfY0pvQjN2NmRtN21pVDlXUGNZc3ZlQ1gyUHltUUt1b3czazRHQ084WVVMT1NsaHVTVUVxOFhOaWFrek80OHBLVUdnRzljVXNRczZGZndtN1dTRVpzRWhnLXZILUQzOFNNRVp3UQ?oc=5",
     "publisher_url": "https://www.lemediasocial.fr",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22services%20%C3%A0%20la%20personne%22%20OR%20%22aide%20%C3%A0%20domicile%22%29%20%28t%C3%A9l%C3%A9gestion%20OR%20t%C3%A9l%C3%A9assistance%20OR%20domotique%20OR%20%22intelligence%20artificielle%22%20OR%20autonomie%20OR%20logiciel%20OR%20digitalisation%20OR%20administratif%29&hl=fr&gl=FR&ceid=FR:fr",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22APA%22%20OR%20%22PCH%22%20OR%20%22cr%C3%A9dit%20d%E2%80%99imp%C3%B4t%22%20OR%20%22IDCC%203127%22%20OR%20%22services%20autonomie%20%C3%A0%20domicile%22%20OR%20%22droit%20du%20travail%22%20OR%20%22obligation%20employeur%22%20OR%20%22formation%20professionnelle%22%20OR%20HAS%29%20%28%22services%20%C3%A0%20la%20personne%22%20OR%20domicile%20OR%20aide%29&hl=fr&gl=FR&ceid=FR:fr",
     "feed_name": "Google Actualités RSS (indexation publique)",
     "source_type": "Médiatique — éditeur rapporté par le flux, à qualifier",
     "territory": null,
